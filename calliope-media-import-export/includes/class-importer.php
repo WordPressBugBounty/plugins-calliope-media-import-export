@@ -19,7 +19,10 @@ class EIM_Importer {
     public function __construct( ?EIM_Filesystem $filesystem = null ) {
         $this->filesystem = $filesystem ? $filesystem : new EIM_Filesystem();
 
-        $csv_translations = [
+        $csv_translations = function() {
+            static $translations = null;
+            if ( null === $translations ) {
+                $translations = [
             'Could not read the uploaded CSV file.' => __( 'Could not read the uploaded CSV file.', 'calliope-media-import-export' ),
             'Could not open the uploaded CSV file.' => __( 'Could not open the uploaded CSV file.', 'calliope-media-import-export' ),
             'The CSV is empty.' => __( 'The CSV is empty.', 'calliope-media-import-export' ),
@@ -43,13 +46,17 @@ class EIM_Importer {
             ' Example rows: %s.' => __( ' Example rows: %s.', 'calliope-media-import-export' ),
             'Only source columns were detected. Media metadata fields will not be updated from this CSV.' => __( 'Only source columns were detected. Media metadata fields will not be updated from this CSV.', 'calliope-media-import-export' ),
             'Invalid CSV. Check for an unclosed quoted field and upload the corrected file.' => __( 'Invalid CSV. Check for an unclosed quoted field and upload the corrected file.', 'calliope-media-import-export' ),
-        ];
+                ];
+            }
+            return $translations;
+        };
 
         $this->csv_reader = new EIM_Csv_Reader(
             [
                 'preview_limit' => max( 1, absint( eim_get_setting( 'import.preview_sample_limit', 5 ) ) ),
                 'translator' => function( $message ) use ( $csv_translations ) {
-                    return isset( $csv_translations[ $message ] ) ? $csv_translations[ $message ] : $message;
+                    $translations = $csv_translations();
+                    return isset( $translations[ $message ] ) ? $translations[ $message ] : $message;
                 },
                 'plural_translator' => function( $single, $plural, $count ) {
                     if ( '%d row is missing both Absolute URL and Relative Path and will fail unless the CSV is corrected.' === $single ) {

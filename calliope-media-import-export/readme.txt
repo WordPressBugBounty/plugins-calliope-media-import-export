@@ -2,8 +2,8 @@
 Contributors: mairaforesto
 Tags: csv import, csv export, media library, media import, media export
 Requires at least: 5.6
-Tested up to: 7.1
-Stable tag: 1.9.0
+Tested up to: 7.2
+Stable tag: 1.9.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,12 @@ Yes. Enable Local Import Mode and provide relative paths for files that already 
 5. Review imported media with title, alt text, caption, and description preserved.
 
 == Changelog ==
+
+= 1.9.1 =
+* Compatibility: Tested with WordPress 7.2 and PHP 8.6.
+* Fix: Prevented premature translation loading during plugin initialization.
+* Fix: Bundled the SVG sanitization dependency for optional SVG imports. SVG imports remain disabled by default.
+* Fix: Exported upload-relative paths consistently on Windows and Linux without exposing absolute filesystem paths.
 
 = 1.9.0 =
 * Compatibility: Safe local replacement of matched uploads files through temporary copies, preserving attachment IDs without a public staging URL.

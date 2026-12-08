@@ -804,8 +804,42 @@ class EIM_Exporter {
     }
 
     public static function resolve_relative_path_column( $attachment ) {
-        $path = (string) get_post_meta( $attachment->ID, '_wp_attached_file', true );
-        return '' !== $path ? '/' . ltrim( $path, '/' ) : '';
+        $path = wp_normalize_path( (string) get_post_meta( $attachment->ID, '_wp_attached_file', true ) );
+        if ( '' === $path || preg_match( '/[\x00-\x1F\x7F]/', $path ) ) {
+            return '';
+        }
+
+        // WordPress may store an absolute attachment path, especially on Windows.
+        if ( preg_match( '#^/[a-zA-Z]:/#', $path ) ) {
+            $path = substr( $path, 1 );
+        }
+
+        if ( '/' === $path[0] || preg_match( '#^[a-zA-Z][a-zA-Z0-9+.-]*:#', $path ) ) {
+            $uploads = wp_get_upload_dir();
+            if ( empty( $uploads['basedir'] ) ) {
+                return '';
+            }
+
+            $base = trailingslashit( wp_normalize_path( $uploads['basedir'] ) );
+            // Windows drive and UNC paths are normally case-insensitive.
+            $windows_path = preg_match( '#^(?:[a-zA-Z]:/|//)#', $base );
+            $matches = $windows_path
+                ? 0 === strncasecmp( $path, $base, strlen( $base ) )
+                : 0 === strncmp( $path, $base, strlen( $base ) );
+
+            // Do not disclose absolute paths outside the current uploads directory.
+            if ( ! $matches ) {
+                return '';
+            }
+
+            $path = substr( $path, strlen( $base ) );
+        }
+
+        if ( '' === $path || '/' === $path[0] || preg_match( '#(?:^|/)\.{1,2}(?:/|$)|^[a-zA-Z][a-zA-Z0-9+.-]*:#', $path ) ) {
+            return '';
+        }
+
+        return '/' . $path;
     }
 
     public static function resolve_file_column( $attachment ) {

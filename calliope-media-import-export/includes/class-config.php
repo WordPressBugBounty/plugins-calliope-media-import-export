@@ -7,6 +7,39 @@ class EIM_Config {
 
     const OPTION_KEY = 'eim_settings';
 
+    private static function translate_text( $text ) {
+        if ( ! function_exists( 'did_action' ) || ! did_action( 'init' ) ) {
+            return $text;
+        }
+
+        static $translations = null;
+        if ( null === $translations ) {
+            $translations = [
+                '10 (Safe)' => __( '10 (Safe)', 'calliope-media-import-export' ),
+                '50 (Local / advanced servers)' => __( '50 (Local / advanced servers)', 'calliope-media-import-export' ),
+                'Local Import Mode' => __( 'Local Import Mode', 'calliope-media-import-export' ),
+                'Use the "Relative Path" column to locate files that already exist in this site\'s uploads folder. No remote download is attempted.' => __( 'Use the "Relative Path" column to locate files that already exist in this site\'s uploads folder. No remote download is attempted.', 'calliope-media-import-export' ),
+                'Honor Relative Path (Keep folders)' => __( 'Honor Relative Path (Keep folders)', 'calliope-media-import-export' ),
+                'Keep the folder structure from "Relative Path" when importing, and reuse files already present in uploads when the same path exists.' => __( 'Keep the folder structure from "Relative Path" when importing, and reuse files already present in uploads when the same path exists.', 'calliope-media-import-export' ),
+                'Skip Thumbnail Generation' => __( 'Skip Thumbnail Generation', 'calliope-media-import-export' ),
+                'Speed up imports by skipping thumbnail generation. Turn this on if you plan to regenerate thumbnails later.' => __( 'Speed up imports by skipping thumbnail generation. Turn this on if you plan to regenerate thumbnails later.', 'calliope-media-import-export' ),
+                'Allow sanitized SVG imports' => __( 'Allow sanitized SVG imports', 'calliope-media-import-export' ),
+                'SVG files can contain active content. Leave this off unless you need SVGs. When enabled, every SVG is sanitized before import, and files that cannot be safely sanitized are rejected.' => __( 'SVG files can contain active content. Leave this off unless you need SVGs. When enabled, every SVG is sanitized before import, and files that cannot be safely sanitized are rejected.', 'calliope-media-import-export' ),
+                'Images' => __( 'Images', 'calliope-media-import-export' ),
+                'All Media' => __( 'All Media', 'calliope-media-import-export' ),
+                'Videos' => __( 'Videos', 'calliope-media-import-export' ),
+                'Audio' => __( 'Audio', 'calliope-media-import-export' ),
+                'Documents (PDF, ZIP, etc.)' => __( 'Documents (PDF, ZIP, etc.)', 'calliope-media-import-export' ),
+                'Unattached (Not used in posts)' => __( 'Unattached (Not used in posts)', 'calliope-media-import-export' ),
+                'Attached to Posts' => __( 'Attached to Posts', 'calliope-media-import-export' ),
+                'Attached to Pages' => __( 'Attached to Pages', 'calliope-media-import-export' ),
+                'Attached to Products (WooCommerce)' => __( 'Attached to Products (WooCommerce)', 'calliope-media-import-export' ),
+            ];
+        }
+
+        return isset( $translations[ $text ] ) ? $translations[ $text ] : $text;
+    }
+
     public static function get_option_key() {
         return (string) apply_filters( 'eim_settings_option_key', self::OPTION_KEY );
     }
@@ -20,36 +53,36 @@ class EIM_Config {
                 'default_batch_size' => '25',
                 'preview_sample_limit' => 5,
                 'batch_size_options' => [
-                    '10'  => __( '10 (Safe)', 'calliope-media-import-export' ),
+                    '10'  => self::translate_text( '10 (Safe)' ),
                     '25'  => '25',
-                    '50'  => __( '50 (Local / advanced servers)', 'calliope-media-import-export' ),
+                    '50'  => self::translate_text( '50 (Local / advanced servers)' ),
                 ],
                 'options'            => [
                     [
                         'id'          => 'eim_local_import',
-                        'label'       => __( 'Local Import Mode', 'calliope-media-import-export' ),
-                        'description' => __( 'Use the "Relative Path" column to locate files that already exist in this site\'s uploads folder. No remote download is attempted.', 'calliope-media-import-export' ),
+                        'label'       => self::translate_text( 'Local Import Mode' ),
+                        'description' => self::translate_text( 'Use the "Relative Path" column to locate files that already exist in this site\'s uploads folder. No remote download is attempted.' ),
                         'checked'     => false,
                         'feature'     => 'local_import',
                     ],
                     [
                         'id'          => 'eim_honor_relative_path',
-                        'label'       => __( 'Honor Relative Path (Keep folders)', 'calliope-media-import-export' ),
-                        'description' => __( 'Keep the folder structure from "Relative Path" when importing, and reuse files already present in uploads when the same path exists.', 'calliope-media-import-export' ),
+                        'label'       => self::translate_text( 'Honor Relative Path (Keep folders)' ),
+                        'description' => self::translate_text( 'Keep the folder structure from "Relative Path" when importing, and reuse files already present in uploads when the same path exists.' ),
                         'checked'     => true,
                         'feature'     => 'relative_path',
                     ],
                     [
                         'id'          => 'eim_skip_thumbnails',
-                        'label'       => __( 'Skip Thumbnail Generation', 'calliope-media-import-export' ),
-                        'description' => __( 'Speed up imports by skipping thumbnail generation. Turn this on if you plan to regenerate thumbnails later.', 'calliope-media-import-export' ),
+                        'label'       => self::translate_text( 'Skip Thumbnail Generation' ),
+                        'description' => self::translate_text( 'Speed up imports by skipping thumbnail generation. Turn this on if you plan to regenerate thumbnails later.' ),
                         'checked'     => false,
                         'feature'     => 'skip_thumbnails',
                     ],
                     [
                         'id'          => 'eim_allow_svg_imports',
-                        'label'       => __( 'Allow sanitized SVG imports', 'calliope-media-import-export' ),
-                        'description' => __( 'SVG files can contain active content. Leave this off unless you need SVGs. When enabled, every SVG is sanitized before import, and files that cannot be safely sanitized are rejected.', 'calliope-media-import-export' ),
+                        'label'       => self::translate_text( 'Allow sanitized SVG imports' ),
+                        'description' => self::translate_text( 'SVG files can contain active content. Leave this off unless you need SVGs. When enabled, every SVG is sanitized before import, and files that cannot be safely sanitized are rejected.' ),
                         'checked'     => false,
                         'feature'     => 'svg_imports',
                     ],
@@ -61,19 +94,19 @@ class EIM_Config {
                     'attachment_filter' => 'all',
                 ],
                 'media_type_options'        => [
-                    'image'       => __( 'Images', 'calliope-media-import-export' ),
-                    'all'         => __( 'All Media', 'calliope-media-import-export' ),
-                    'video'       => __( 'Videos', 'calliope-media-import-export' ),
-                    'audio'       => __( 'Audio', 'calliope-media-import-export' ),
-                    'application' => __( 'Documents (PDF, ZIP, etc.)', 'calliope-media-import-export' ),
+                    'image'       => self::translate_text( 'Images' ),
+                    'all'         => self::translate_text( 'All Media' ),
+                    'video'       => self::translate_text( 'Videos' ),
+                    'audio'       => self::translate_text( 'Audio' ),
+                    'application' => self::translate_text( 'Documents (PDF, ZIP, etc.)' ),
                 ],
                 'attachment_filter_options' => [
-                    'all'        => __( 'All Media', 'calliope-media-import-export' ),
-                    'unattached' => __( 'Unattached (Not used in posts)', 'calliope-media-import-export' ),
-                    'post'       => __( 'Attached to Posts', 'calliope-media-import-export' ),
-                    'page'       => __( 'Attached to Pages', 'calliope-media-import-export' ),
+                    'all'        => self::translate_text( 'All Media' ),
+                    'unattached' => self::translate_text( 'Unattached (Not used in posts)' ),
+                    'post'       => self::translate_text( 'Attached to Posts' ),
+                    'page'       => self::translate_text( 'Attached to Pages' ),
                     'product'    => [
-                        'label'          => __( 'Attached to Products (WooCommerce)', 'calliope-media-import-export' ),
+                        'label'          => self::translate_text( 'Attached to Products (WooCommerce)' ),
                         'requires_class' => 'WooCommerce',
                     ],
                 ],
