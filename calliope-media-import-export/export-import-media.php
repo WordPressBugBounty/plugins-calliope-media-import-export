@@ -2,7 +2,7 @@
 /*
 Plugin Name: Export/Import Media - CSV Media Library Import & Export
 Description: CSV export/import for your media library with preview, batch processing, duplicate prevention, and core metadata columns.
-Version: 1.9.1
+Version: 2.0.0
 Requires at least: 5.6
 Requires PHP: 7.4
 Author: CalliopeWP
@@ -28,7 +28,7 @@ if ( ! defined( 'EIM_FILE' ) ) {
 }
 
 if ( ! defined( 'EIM_VERSION' ) ) {
-    define( 'EIM_VERSION', '1.9.1' );
+    define( 'EIM_VERSION', '2.0.0' );
 }
 
 if ( ! defined( 'EIM_PUBLIC_SLUG' ) ) {
@@ -230,6 +230,8 @@ if ( ! class_exists( 'EIM_Admin', false ) ) {
     require_once EIM_PATH . 'admin/class-admin.php';
 }
 
+require_once EIM_PATH . 'admin/class-setup.php';
+
 if ( ! class_exists( 'EIM_Exporter', false ) ) {
     require_once EIM_PATH . 'includes/class-exporter.php';
 }
@@ -257,6 +259,7 @@ if ( ! function_exists( 'eim_init_plugin' ) ) {
 
         if ( class_exists( 'EIM_Admin' ) ) {
             $services['admin'] = new EIM_Admin();
+            if ( is_admin() ) { new EIM_Setup(); }
         }
 
         if ( class_exists( 'EIM_Importer' ) ) {
@@ -276,6 +279,6 @@ if ( ! function_exists( 'eim_init_plugin' ) ) {
 add_action( 'plugins_loaded', 'eim_init_plugin' );
 
 if ( class_exists( 'EIM_Importer' ) ) {
-    register_activation_hook( EIM_FILE, [ 'EIM_Importer', 'activate_plugin' ] );
+    register_activation_hook( EIM_FILE, [ 'EIM_Setup', 'activate' ] );
     register_deactivation_hook( EIM_FILE, [ 'EIM_Importer', 'deactivate_plugin' ] );
 }

@@ -3,7 +3,7 @@ Contributors: mairaforesto
 Tags: csv import, csv export, media library, media import, media export
 Requires at least: 5.6
 Tested up to: 7.2
-Stable tag: 1.9.1
+Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,7 +47,7 @@ https://youtu.be/YIZX2yUxoZM
 
 1. Upload the plugin folder to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the 'Plugins' menu in WordPress.
-3. Go to **Export/Import Media** in the WordPress admin menu to start using the tool.
+3. Follow the optional setup wizard after first activation, or open **Export/Import Media** in the WordPress admin menu.
 
 == Frequently Asked Questions ==
 
@@ -93,6 +93,18 @@ Yes. Enable Local Import Mode and provide relative paths for files that already 
 5. Review imported media with title, alt text, caption, and description preserved.
 
 == Changelog ==
+
+= 2.0.0 =
+* New: Optional first-run setup wizard with guided export, import and migration workflows, plus an independent documentation screen.
+* New: Local media library and server diagnostics with detected media formats and counts, estimated storage and server capabilities.
+* Export: Dynamic multi-format filters, date and attachment-context filtering, and direct CSV download from setup.
+* Import: Paste direct media URLs in the setup wizard without preparing a CSV; remote and local CSV workflows remain available.
+* Import: Integrated CSV preview, column mapping and batch processing in setup, improved progress visibility and clearer validation errors.
+* Documentation: Built-in manual with a contents menu, CSV examples, migration instructions, safe import guidance and troubleshooting.
+* Pro: Optional comparison of Free and Pro features with direct checkout links for Personal and Agency plans.
+* Compatibility: Existing installations can reopen setup without resetting their settings; the wizard does not automatically reopen on updates.
+* Localization: Updated bundled translations and corrected terminology across supported languages.
+* Compatibility and quality: Tested with WordPress 7.2; corrected setup request sanitization and attachment sampling query.
 
 = 1.9.1 =
 * Compatibility: Tested with WordPress 7.2 and PHP 8.6.

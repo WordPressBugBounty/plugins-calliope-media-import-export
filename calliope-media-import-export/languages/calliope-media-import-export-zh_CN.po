@@ -1,11 +1,12 @@
 # Translations for Export/Import Media.
 # Copyright (C) 2026 Maira Foresto
-# This file is distributed under the same license as the Export/Import Media package.
+# This file is distributed under the same license as the Export/Import Media
+# package.
 msgid ""
 msgstr ""
-"Project-Id-Version: calliope-media-import-export 1.9.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/calliope-media-import-"
-"export/\n"
+"Project-Id-Version: calliope-media-import-export 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/calliope-media-"
+"import-export/\n"
 "POT-Creation-Date: 2026-09-15 22:30+0000\n"
 "PO-Revision-Date: 2026-11-20 21:00+0000\n"
 "Last-Translator: Maira Foresto\n"
@@ -29,11 +30,11 @@ msgstr "第 %1$s 项，共 %2$s 项"
 #: admin/class-admin.php:518
 #, python-format
 msgid "%d existing media items were skipped by Free."
-msgstr "Free 已跳过 %d 个现有媒体项目。"
+msgstr "免费版已跳过 %d 个现有媒体项目。"
 
 #: admin/class-admin.php:516
 msgid "1 existing media item was skipped by Free."
-msgstr "Free 已跳过 1 个现有媒体项目。"
+msgstr "免费版已跳过 1 个现有媒体项目。"
 
 #: includes/class-config.php:23
 msgid "10 (Safe)"
@@ -60,23 +61,23 @@ msgstr "一条 %1$s%3$s%2$s 评价可以帮助插件成长，并持续带来改�
 
 #: admin/class-admin.php:641
 msgid ""
-"A clean CSV workflow for exporting, previewing, and importing media while helping you "
-"avoid duplicate attachments."
+"A clean CSV workflow for exporting, previewing, and importing media while "
+"helping you avoid duplicate attachments."
 msgstr "使用简洁的 CSV 工作流来导出、预览和导入媒体，同时帮助你避免重复附件。"
 
 #: includes/class-importer.php:451
 msgid "A server extension stopped the file upload."
 msgstr "服务器扩展阻止了文件上传。"
 
-#: admin/class-admin.php:505 admin/class-admin.php:707 includes/class-exporter.php:24
-#: includes/class-importer.php:35
+#: admin/class-admin.php:505 admin/class-admin.php:707
+#: includes/class-exporter.php:24 includes/class-importer.php:35
 msgid "Absolute URL"
 msgstr "绝对 URL"
 
 #: includes/class-importer.php:1258
 msgid ""
-"Absolute URL is missing. Provide a URL or enable Local Import Mode for Relative Path "
-"imports."
+"Absolute URL is missing. Provide a URL or enable Local Import Mode for "
+"Relative Path imports."
 msgstr "缺少 Absolute URL。请提供 URL，或为使用 Relative Path 的导入启用本地导入模式。"
 
 #: includes/class-importer.php:331
@@ -115,15 +116,15 @@ msgstr "允许导入经过清理的 SVG"
 msgid "Also available in Pro"
 msgstr "Pro 版也提供"
 
-#: admin/class-admin.php:508 admin/class-admin.php:710 includes/class-exporter.php:36
-#: includes/class-importer.php:38
+#: admin/class-admin.php:508 admin/class-admin.php:710
+#: includes/class-exporter.php:36 includes/class-importer.php:38
 msgid "Alt Text"
 msgstr "替代文本"
 
 #: includes/class-importer.php:186 includes/class-importer.php:540
 msgid ""
-"Another import request is already processing this file. Please wait a moment and try "
-"again."
+"Another import request is already processing this file. Please wait a moment"
+" and try again."
 msgstr "另一个导入请求已在处理该文件。请稍等片刻，然后重试。"
 
 #: admin/class-admin.php:811
@@ -140,7 +141,7 @@ msgstr "附于帖子"
 
 #: includes/class-config.php:76
 msgid "Attached to Products (WooCommerce)"
-msgstr "附加到 Pro 管道 (WooCommerce)"
+msgstr "关联到商品（WooCommerce）"
 
 #: includes/class-config.php:67
 msgid "Audio"
@@ -172,8 +173,8 @@ msgstr "最适合将内容一次性标准导入媒体库。"
 
 #: admin/class-admin.php:961
 msgid ""
-"Bulk-update alt text, titles, captions, and descriptions on existing attachments "
-"without creating duplicate media."
+"Bulk-update alt text, titles, captions, and descriptions on existing "
+"attachments without creating duplicate media."
 msgstr "批量更新现有附件的 ALT 文本、标题、说明和描述，而不会创建重复媒体。"
 
 #: admin/class-admin.php:430 admin/class-admin.php:835 admin/class-admin.php:902
@@ -200,7 +201,8 @@ msgstr "仅 CSV"
 msgid "Cancel"
 msgstr "取消"
 
-#: admin/class-admin.php:711 includes/class-exporter.php:40 includes/class-importer.php:39
+#: admin/class-admin.php:711 includes/class-exporter.php:40
+#: includes/class-importer.php:39
 msgid "Caption"
 msgstr "标题"
 
@@ -236,8 +238,8 @@ msgid "Convert images to WebP or AVIF"
 msgstr "将图片转换为 WebP 或 AVIF"
 
 msgid ""
-"Convert supported JPG and PNG imports to WebP or AVIF when your WordPress image editor "
-"supports the selected format."
+"Convert supported JPG and PNG imports to WebP or AVIF when your WordPress "
+"image editor supports the selected format."
 msgstr "当 WordPress 图片编辑器支持所选格式时，将支持的 JPG 和 PNG 导入转换为 WebP 或 AVIF。"
 
 #: admin/class-admin.php:432
@@ -252,7 +254,8 @@ msgstr "无法创建导出目录。"
 msgid "Could not create the export file."
 msgstr "无法创建导出文件。"
 
-#: includes/class-attachment-writer.php:1155 includes/class-attachment-writer.php:1228
+#: includes/class-attachment-writer.php:1155
+#: includes/class-attachment-writer.php:1228
 msgid "Could not create the target upload folder."
 msgstr "无法创建目标上传文件夹。"
 
@@ -294,7 +297,8 @@ msgstr "无法读取 CSV 标头。"
 msgid "Could not read the uploaded CSV file."
 msgstr "无法读取上传的 CSV 文件。"
 
-#: includes/class-temp-file-manager.php:264 includes/class-temp-file-manager.php:269
+#: includes/class-temp-file-manager.php:264
+#: includes/class-temp-file-manager.php:269
 msgid "Could not reset the import progress log."
 msgstr "无法重置导入进度日志。"
 
@@ -311,8 +315,8 @@ msgid "Could not write the import progress log."
 msgstr "无法写入导入进度日志。"
 
 msgid ""
-"Create restore points before imports so mistaken metadata updates, new imports, and "
-"replace-file runs can be rolled back from Pro history."
+"Create restore points before imports so mistaken metadata updates, new "
+"imports, and replace-file runs can be rolled back from Pro history."
 msgstr "在导入前创建还原点，这样错误的元数据更新、新导入和替换文件操作都可以从 Pro 历史记录中回滚。"
 
 #: admin/class-admin.php:696
@@ -327,15 +331,18 @@ msgstr "日期范围（可选）："
 msgid "Delimiter"
 msgstr "分隔符"
 
-#: admin/class-admin.php:712 includes/class-exporter.php:44 includes/class-importer.php:40
+#: admin/class-admin.php:712 includes/class-exporter.php:44
+#: includes/class-importer.php:40
 msgid "Description"
 msgstr "描述"
 
-#: admin/class-admin.php:509 admin/class-admin.php:714 includes/class-exporter.php:52
+#: admin/class-admin.php:509 admin/class-admin.php:714
+#: includes/class-exporter.php:52
 msgid "Destination URL"
 msgstr "目标 URL"
 
-#: includes/class-attachment-writer.php:729 includes/class-attachment-writer.php:735
+#: includes/class-attachment-writer.php:729
+#: includes/class-attachment-writer.php:735
 #: includes/class-attachment-writer.php:738
 msgid "Destination URL must be a valid HTTP(S) address."
 msgstr "目标 URL 必须是有效的 HTTP(S) 地址。"
@@ -374,7 +381,9 @@ msgstr "下载示例 CSV"
 
 #: includes/class-importer.php:2136 includes/class-importer.php:2154
 #, php-format
-msgid "Downloaded content does not match the expected .%1$s file type (detected: %2$s)."
+msgid ""
+"Downloaded content does not match the expected .%1$s file type (detected: "
+"%2$s)."
 msgstr "下载的内容与预期的 .%1$s 文件类型不匹配（检测到：%2$s）。"
 
 #: admin/class-admin.php:775
@@ -449,8 +458,8 @@ msgstr "错误"
 
 #: admin/class-admin.php:483
 msgid ""
-"Estimate only: remote files and contents are not downloaded. Possible duplicates are "
-"not confirmed; importing may produce different results."
+"Estimate only: remote files and contents are not downloaded. Possible "
+"duplicates are not confirmed; importing may produce different results."
 msgstr "仅供估算：不会下载远程文件或检查其内容。可能的重复项尚未确认；实际导入结果可能不同。"
 
 #: admin/class-admin.php:750
@@ -512,8 +521,9 @@ msgstr "文件准备好。媒体总行数："
 
 #: includes/class-importer.php:1049
 msgid ""
-"Filename matching is ambiguous because multiple existing media items share this "
-"filename. Add Relative Path or Attachment ID to target a single attachment."
+"Filename matching is ambiguous because multiple existing media items share "
+"this filename. Add Relative Path or Attachment ID to target a single "
+"attachment."
 msgstr "文件名匹配不明确，因为多个现有媒体项目共享此文件名。添加相对路径或附件 ID 以定位单个附件。"
 
 #: admin/class-admin.php:681
@@ -526,8 +536,8 @@ msgstr "导出前可按日期、媒体类型或附件上下文进行筛选。"
 
 #: admin/class-admin.php:915
 msgid ""
-"Find existing attachments by Attachment ID, Source URL, Relative Path, or Filename "
-"before deciding whether to skip, update, or replace them."
+"Find existing attachments by Attachment ID, Source URL, Relative Path, or "
+"Filename before deciding whether to skip, update, or replace them."
 msgstr "在决定跳过、更新或替换之前，可先通过附件 ID、来源 URL、相对路径或文件名查找现有附件。"
 
 #: admin/class-admin.php:863
@@ -536,15 +546,16 @@ msgstr "格式"
 
 #: admin/class-admin.php:832
 msgid ""
-"Free covers quick CSV exports. Pro adds saved export profiles, richer packages, and "
-"optional background runs for repeatable migrations and larger media libraries."
+"Free covers quick CSV exports. Pro adds saved export profiles, richer "
+"packages, and optional background runs for repeatable migrations and larger "
+"media libraries."
 msgstr "免费版支持快速 CSV 导出。Pro 版增加已保存的导出配置、更丰富的打包方式，以及适用于可重复迁移和更大媒体库的可选后台运行。"
 
 #: admin/class-admin.php:899
 msgid ""
-"Free handles one-off CSV imports with preview and duplicate prevention. Pro adds saved "
-"workflows for matching existing attachments, refreshing trusted metadata, replacing "
-"files, and reusing advanced rules later."
+"Free handles one-off CSV imports with preview and duplicate prevention. Pro "
+"adds saved workflows for matching existing attachments, refreshing trusted "
+"metadata, replacing files, and reusing advanced rules later."
 msgstr "免费版支持带预览和防重复的一次性 CSV 导入。Pro 版增加已保存工作流，可匹配现有附件、刷新可信元数据、替换文件，并在后续重复使用高级规则。"
 
 #: admin/class-admin.php:620
@@ -557,15 +568,15 @@ msgstr "免费插件亮点"
 
 #: admin/class-admin.php:764
 msgid ""
-"Free safely skips existing matches to avoid duplicates. Pro can match existing "
-"attachments and update alt text, titles, captions, and descriptions without creating "
-"duplicate media."
-msgstr "Free 会安全跳过现有匹配项以避免重复。Pro 可以匹配现有附件，并更新 ALT 文本、标题、说明和描述，而不会创建重复媒体。"
+"Free safely skips existing matches to avoid duplicates. Pro can match "
+"existing attachments and update alt text, titles, captions, and descriptions"
+" without creating duplicate media."
+msgstr "免费版会安全跳过现有匹配项以避免重复。Pro 可以匹配现有附件，并更新 ALT 文本、标题、说明和描述，而不会创建重复媒体。"
 
 #: admin/class-admin.php:655
 msgid ""
-"Generate a clean CSV with media URLs, relative paths, and core fields like alt text, "
-"title, caption, and description."
+"Generate a clean CSV with media URLs, relative paths, and core fields like "
+"alt text, title, caption, and description."
 msgstr "生成干净的 CSV，其中包含媒体 URL、相对路径，以及替代文本、标题、说明和描述等核心字段。"
 
 #: admin/class-admin.php:977
@@ -584,15 +595,18 @@ msgstr "历史"
 msgid "Honor Relative Path (Keep folders)"
 msgstr "使用 Relative Path（保留文件夹）"
 
-#: admin/class-admin.php:706 includes/class-exporter.php:20 includes/class-importer.php:34
+#: admin/class-admin.php:706 includes/class-exporter.php:20
+#: includes/class-importer.php:34
 msgid "ID"
 msgstr "ID"
 
 #: admin/class-admin.php:1073
 msgid ""
-"If Export/Import Media helped you move your WordPress media library with CSV, a quick "
-"rating on WordPress.org would really help the plugin grow."
-msgstr "如果 Export/Import Media 帮助你通过 CSV 迁移 WordPress 媒体库，在 WordPress.org 上快速评分将非常有助于插件成长。"
+"If Export/Import Media helped you move your WordPress media library with "
+"CSV, a quick rating on WordPress.org would really help the plugin grow."
+msgstr ""
+"如果 Export/Import Media 帮助你通过 CSV 迁移 WordPress 媒体库，在 WordPress.org "
+"上快速评分将非常有助于插件成长。"
 
 #: includes/class-config.php:64
 msgid "Images"
@@ -604,7 +618,7 @@ msgstr "导入配置文件"
 
 #: admin/class-admin.php:1034
 msgid "Import Progress:"
-msgstr "导入Progress："
+msgstr "导入进度："
 
 #: admin/class-admin.php:511
 msgid "Import Summary"
@@ -648,7 +662,9 @@ msgid "Insufficient permissions."
 msgstr "权限不足。"
 
 #: includes/class-importer.php:45
-msgid "Invalid CSV. Check for an unclosed quoted field and upload the corrected file."
+msgid ""
+"Invalid CSV. Check for an unclosed quoted field and upload the corrected "
+"file."
 msgstr "CSV 无效。请检查是否有未闭合的引号字段，然后上传修正后的文件。"
 
 #: includes/class-importer.php:26 includes/class-importer.php:587
@@ -672,7 +688,8 @@ msgstr "本地路径无效。"
 msgid "Invalid response from server."
 msgstr "来自服务器的无效响应。"
 
-#: includes/class-attachment-writer.php:1151 includes/class-attachment-writer.php:1218
+#: includes/class-attachment-writer.php:1151
+#: includes/class-attachment-writer.php:1218
 msgid "Invalid target folder."
 msgstr "目标文件夹无效。"
 
@@ -682,15 +699,16 @@ msgstr "临时文件名无效。"
 
 #: includes/class-config.php:38
 msgid ""
-"Keep the folder structure from \"Relative Path\" when importing, and reuse files "
-"already present in uploads when the same path exists."
+"Keep the folder structure from \"Relative Path\" when importing, and reuse "
+"files already present in uploads when the same path exists."
 msgstr "导入时保留 “Relative Path” 的文件夹结构，并在相同路径已存在时复用 uploads 中已有的文件。"
 
 #: admin/class-admin.php:978
 msgid ""
-"Keep the simple Free workflow for everyday CSV moves, then use Pro when you need to "
-"update existing media, make safer file changes, or repeat the same workflow at scale."
-msgstr "日常 CSV 操作继续使用简洁的 Free 流程；当需要更新现有媒体、更安全地修改文件或大规模重复同一流程时，再使用 Pro。"
+"Keep the simple Free workflow for everyday CSV moves, then use Pro when you "
+"need to update existing media, make safer file changes, or repeat the same "
+"workflow at scale."
+msgstr "日常 CSV 操作继续使用简洁的免费版流程；当需要更新现有媒体、更安全地修改文件或大规模重复同一流程时，再使用 Pro。"
 
 #: admin/class-admin.php:1040
 msgid "Keep this tab open while the current import is running."
@@ -714,8 +732,8 @@ msgstr "在 uploads 中找不到本地文件。"
 
 #: includes/class-importer.php:1196
 msgid ""
-"Local file not found in uploads. Copy the media files into wp-content/uploads or use a "
-"reachable Absolute URL."
+"Local file not found in uploads. Copy the media files into wp-"
+"content/uploads or use a reachable Absolute URL."
 msgstr "在 uploads 中找不到本地文件。请将媒体文件复制到 wp-content/uploads，或使用可访问的绝对 URL。"
 
 #: includes/class-attachment-writer.php:56
@@ -763,13 +781,15 @@ msgid "Map CSV columns"
 msgstr "映射 CSV 列"
 
 #: admin/class-admin.php:808
-msgid "Match each CSV column to a WordPress media field. Ignore columns you do not need."
+msgid ""
+"Match each CSV column to a WordPress media field. Ignore columns you do not "
+"need."
 msgstr "将每个 CSV 列映射到 WordPress 媒体字段。不需要的列可忽略。"
 
 #: admin/class-admin.php:709
 msgid ""
-"Match existing attachments and refresh trusted fields like alt text, title, caption, "
-"and description."
+"Match existing attachments and refresh trusted fields like alt text, title, "
+"caption, and description."
 msgstr "匹配现有附件，并刷新替代文本、标题、说明和描述等可信字段。"
 
 #: admin/class-admin.php:914
@@ -784,8 +804,8 @@ msgstr "匹配的现有附件（ID %d）"
 #: includes/class-attachment-writer.php:411
 #, php-format, python-format
 msgid ""
-"Matched the same attachment ID from the CSV/source (ID %d). File content was not "
-"downloaded again."
+"Matched the same attachment ID from the CSV/source (ID %d). File content was"
+" not downloaded again."
 msgstr "CSV/来源中的附件 ID 与现有附件相同（ID %d）。未再次下载文件内容。"
 
 #: includes/class-attachment-writer.php:153
@@ -814,8 +834,8 @@ msgstr "混合"
 
 #: admin/class-admin.php:446
 msgid ""
-"Need controlled updates for media that already exists in the library? That workflow "
-"lives in Pro."
+"Need controlled updates for media that already exists in the library? That "
+"workflow lives in Pro."
 msgstr "需要对媒体库中已存在的媒体进行受控更新吗？这个工作流在 Pro 版中提供。"
 
 #: admin/class-admin.php:763
@@ -824,8 +844,8 @@ msgstr "需要更新媒体库中已有的媒体吗？"
 
 #: admin/class-admin.php:519
 msgid ""
-"Need to update those items instead? Pro can update selected metadata or replace "
-"existing files while keeping the attachment record intact."
+"Need to update those items instead? Pro can update selected metadata or "
+"replace existing files while keeping the attachment record intact."
 msgstr "想改为更新这些项目吗？Pro 可以更新选定的元数据或替换现有文件，同时保留附件记录不变。"
 
 #: admin/class-admin.php:480
@@ -842,8 +862,8 @@ msgstr "网络错误。正在重试..."
 
 #: includes/class-importer.php:1152
 msgid ""
-"No existing media matched the selected criteria, and the row does not include source "
-"data for a new import."
+"No existing media matched the selected criteria, and the row does not "
+"include source data for a new import."
 msgstr "没有现有媒体与所选条件匹配，并且该行不包含新导入的源数据。"
 
 #: includes/class-importer.php:133 includes/class-importer.php:448
@@ -852,14 +872,14 @@ msgstr "没有上传文件。"
 
 #: admin/class-admin.php:447 includes/class-importer.php:33
 msgid ""
-"No importable media rows were found. The CSV may only contain headers, or your export "
-"filters may have matched no media items."
+"No importable media rows were found. The CSV may only contain headers, or "
+"your export filters may have matched no media items."
 msgstr "未找到可导入的媒体行。CSV 可能只包含表头，或者你的导出筛选条件没有匹配到任何媒体项目。"
 
 #: admin/class-admin.php:223
 msgid ""
-"No media matched the selected export filters. Try exporting All Media or clearing "
-"date/attachment filters."
+"No media matched the selected export filters. Try exporting All Media or "
+"clearing date/attachment filters."
 msgstr "没有媒体符合所选导出筛选条件。请尝试导出“所有媒体”，或清除日期/附件筛选条件。"
 
 #: admin/class-admin.php:510
@@ -868,18 +888,20 @@ msgstr "未提供"
 
 #: includes/class-importer.php:44
 msgid ""
-"Only source columns were detected. Media metadata fields will not be updated from this "
-"CSV."
+"Only source columns were detected. Media metadata fields will not be updated"
+" from this CSV."
 msgstr "仅检测到源列。媒体元数据字段不会从此 CSV 更新。"
 
 #: admin/class-admin.php:482
-msgid "Only the first %1$s of %2$s rows were checked. Counts are not totals for the whole CSV."
+msgid ""
+"Only the first %1$s of %2$s rows were checked. Counts are not totals for the"
+" whole CSV."
 msgstr "仅检查了 %2$s 行中的前 %1$s 行。统计数量不代表整个 CSV 文件。"
 
 #: admin/class-admin.php:751
 msgid ""
-"Optional Destination URL stores a click-through link for new media; galleries need "
-"separate support to use it."
+"Optional Destination URL stores a click-through link for new media; "
+"galleries need separate support to use it."
 msgstr "可选的目标 URL 会为新媒体保存点击跳转链接；图库需要另行支持才能使用它。"
 
 #: admin/class-admin.php:870
@@ -888,7 +910,7 @@ msgstr "套餐"
 
 #: includes/class-importer.php:31
 msgid "Pipe (|)"
-msgstr "管道 (|)"
+msgstr "竖线 (|)"
 
 #: admin/class-admin.php:442
 msgid "Please select a CSV file."
@@ -911,7 +933,9 @@ msgid "Pre-import check (sample)"
 msgstr "导入前检查（样本）"
 
 #: admin/class-admin.php:484
-msgid "Pre-import check was unavailable. CSV validation and importing are unaffected."
+msgid ""
+"Pre-import check was unavailable. CSV validation and importing are "
+"unaffected."
 msgstr "无法进行导入前检查。CSV 验证和导入不受影响。"
 
 #: admin/class-admin.php:430
@@ -948,8 +972,8 @@ msgstr "Pro停止介质行..."
 
 #: admin/class-admin.php:692
 msgid ""
-"Quick option for the standard CSV export. Custom column selection below takes "
-"precedence when enabled."
+"Quick option for the standard CSV export. Custom column selection below "
+"takes precedence when enabled."
 msgstr "这是标准 CSV 导出的快捷选项。启用下方自定义列选择后，将优先使用自定义设置。"
 
 #: admin/class-admin.php:1101
@@ -962,12 +986,12 @@ msgstr "认可的专栏"
 
 #: admin/class-admin.php:920
 msgid ""
-"Refresh only the fields you trust, or replace an outdated file while keeping the "
-"attachment record intact."
+"Refresh only the fields you trust, or replace an outdated file while keeping"
+" the attachment record intact."
 msgstr "仅刷新你信任的字段，或者在保持附件记录不变的情况下替换过时文件。"
 
-#: admin/class-admin.php:506 admin/class-admin.php:708 includes/class-exporter.php:28
-#: includes/class-importer.php:36
+#: admin/class-admin.php:506 admin/class-admin.php:708
+#: includes/class-exporter.php:28 includes/class-importer.php:36
 msgid "Relative Path"
 msgstr "相对路径"
 
@@ -993,14 +1017,14 @@ msgstr "安全替换文件并查看历史记录"
 
 #: admin/class-admin.php:965
 msgid ""
-"Replace files, convert supported images, and use restore points so heavier media-"
-"library changes are easier to review and recover."
+"Replace files, convert supported images, and use restore points so heavier "
+"media-library changes are easier to review and recover."
 msgstr "替换文件、转换受支持的图片并使用还原点，让媒体库中的较大改动更易于检查和恢复。"
 
 #: admin/class-admin.php:721
 msgid ""
-"Replace outdated media more carefully and keep a record of what happened during heavier"
-" runs."
+"Replace outdated media more carefully and keep a record of what happened "
+"during heavier runs."
 msgstr "更谨慎地替换过时媒体，并保留较重任务运行时发生情况的记录。"
 
 #: includes/class-attachment-writer.php:386
@@ -1013,7 +1037,9 @@ msgid "Reusable import profiles"
 msgstr "可复用的导入配置"
 
 #: admin/class-admin.php:713
-msgid "Reuse export and import setups without rebuilding the same workflow every time."
+msgid ""
+"Reuse export and import setups without rebuilding the same workflow every "
+"time."
 msgstr "无需每次重新搭建相同流程，即可复用导出和导入设置。"
 
 #: admin/class-admin.php:487 admin/class-admin.php:1025
@@ -1034,8 +1060,8 @@ msgstr "第 %s 行"
 
 #: includes/class-importer.php:1021
 msgid ""
-"Row is missing Absolute URL and Relative Path, and it does not provide a usable "
-"Attachment ID or Filename match."
+"Row is missing Absolute URL and Relative Path, and it does not provide a "
+"usable Attachment ID or Filename match."
 msgstr "行缺少绝对 URL 和相对路径，并且不提供可用的附件 ID 或文件名匹配。"
 
 #: admin/class-admin.php:478
@@ -1071,19 +1097,25 @@ msgid "Run Background Import"
 msgstr "运行后台导入"
 
 #: admin/class-admin.php:717
-msgid "Run workflows from trusted CSV sources without manually uploading a file every time."
+msgid ""
+"Run workflows from trusted CSV sources without manually uploading a file "
+"every time."
 msgstr "使用可信的 CSV 来源运行工作流，无需每次都手动上传文件。"
 
-#: includes/class-svg-import-validator.php:94 includes/class-svg-import-validator.php:102
-#: includes/class-svg-import-validator.php:106 includes/class-svg-import-validator.php:123
+#: includes/class-svg-import-validator.php:94
+#: includes/class-svg-import-validator.php:102
+#: includes/class-svg-import-validator.php:106
+#: includes/class-svg-import-validator.php:123
 msgid "SVG file contains potentially unsafe content."
 msgstr "SVG 文件包含潜在不安全内容。"
 
-#: includes/class-svg-import-validator.php:81 includes/class-svg-import-validator.php:86
+#: includes/class-svg-import-validator.php:81
+#: includes/class-svg-import-validator.php:86
 msgid "SVG file could not be read."
 msgstr "无法读取 SVG 文件。"
 
-#: includes/class-svg-import-validator.php:115 includes/class-svg-import-validator.php:133
+#: includes/class-svg-import-validator.php:115
+#: includes/class-svg-import-validator.php:133
 #: includes/class-svg-import-validator.php:155
 msgid "SVG file does not contain valid SVG markup."
 msgstr "SVG 文件不包含有效的 SVG 标记。"
@@ -1094,16 +1126,18 @@ msgstr "SVG 文件为空。"
 
 #: includes/class-config.php:52
 msgid ""
-"SVG files can contain active content. Leave this off unless you need SVGs. When "
-"enabled, every SVG is sanitized before import, and files that cannot be safely "
-"sanitized are rejected."
+"SVG files can contain active content. Leave this off unless you need SVGs. "
+"When enabled, every SVG is sanitized before import, and files that cannot be"
+" safely sanitized are rejected."
 msgstr "SVG 文件可能包含活动内容。除非确实需要 SVG，否则请保持此选项关闭。启用后，每个 SVG 都会在导入前进行安全清理，无法安全清理的文件将被拒绝。"
 
 msgid "SVG imports are disabled."
 msgstr "SVG 导入已禁用。"
 
 #: includes/class-svg-import-validator.php:70
-msgid "SVG imports are disabled. Enable \"Allow sanitized SVG imports\" to import SVG files."
+msgid ""
+"SVG imports are disabled. Enable \"Allow sanitized SVG imports\" to import "
+"SVG files."
 msgstr "SVG 导入已禁用。请启用“允许导入经过清理的 SVG”以导入 SVG 文件。"
 
 #: admin/class-admin.php:493
@@ -1116,14 +1150,14 @@ msgstr "将当前导出设置保存为配置文件"
 
 #: admin/class-admin.php:910
 msgid ""
-"Save repeatable remote CSV, server-file, mapping, and background import settings for "
-"future runs."
+"Save repeatable remote CSV, server-file, mapping, and background import "
+"settings for future runs."
 msgstr "保存可重复使用的远程 CSV、服务器文件、映射和后台导入设置，供后续运行使用。"
 
 #: admin/class-admin.php:969
 msgid ""
-"Save reusable profiles and run larger or repeatable export/import workflows without "
-"rebuilding the same setup every time."
+"Save reusable profiles and run larger or repeatable export/import workflows "
+"without rebuilding the same setup every time."
 msgstr "保存可重复使用的配置，并运行更大规模或可重复的导出/导入流程，无需每次重新设置。"
 
 #: admin/class-admin.php:842
@@ -1164,9 +1198,9 @@ msgstr "选择导出配置文件"
 
 #: admin/class-admin.php:703
 msgid ""
-"Select the columns to include, then enable “Use my selected columns”. Leave it off for "
-"the original eight-column CSV. File size is in bytes; dimensions may be blank for non-"
-"image files."
+"Select the columns to include, then enable “Use my selected columns”. Leave "
+"it off for the original eight-column CSV. File size is in bytes; dimensions "
+"may be blank for non-image files."
 msgstr "选择要包含的列，然后启用“使用我选择的列”。保持关闭则使用原来的八列 CSV。文件大小单位为字节；非图像文件的尺寸可能为空。"
 
 #: admin/class-admin.php:919
@@ -1202,8 +1236,8 @@ msgstr "CSV 样本中来源重复。"
 
 #: includes/class-config.php:45
 msgid ""
-"Speed up imports by skipping thumbnail generation. Turn this on if you plan to "
-"regenerate thumbnails later."
+"Speed up imports by skipping thumbnail generation. Turn this on if you plan "
+"to regenerate thumbnails later."
 msgstr "通过跳过缩略图生成来加快导入速度。如果您打算稍后重新生成缩略图，请打开此选项。"
 
 #: admin/class-admin.php:815
@@ -1270,7 +1304,8 @@ msgstr "无法读取临时导入元数据。请重新上传 CSV。"
 msgid "Temporary import metadata could not be rebuilt. Please upload the CSV again."
 msgstr "无法重建临时导入元数据。请重新上传 CSV。"
 
-#: includes/class-temp-file-manager.php:217 includes/class-temp-file-manager.php:222
+#: includes/class-temp-file-manager.php:217
+#: includes/class-temp-file-manager.php:222
 #: includes/class-temp-file-manager.php:234
 msgid "Temporary import metadata is invalid. Please upload the CSV again."
 msgstr "临时导入元数据无效。请再次上传CSV。"
@@ -1297,8 +1332,8 @@ msgstr "CSV 文件为空。"
 
 #: includes/class-importer.php:27
 msgid ""
-"The CSV has headers but no data rows to import. Export or upload a CSV with at least "
-"one media row below the header."
+"The CSV has headers but no data rows to import. Export or upload a CSV with "
+"at least one media row below the header."
 msgstr "CSV 包含表头，但没有可导入的数据行。请导出或上传一个在表头下至少包含一条媒体记录的 CSV。"
 
 #: includes/class-importer.php:25
@@ -1309,7 +1344,8 @@ msgstr "CSV 为空。"
 msgid "The CSV row could not be written."
 msgstr "无法写入 CSV 行。"
 
-#: includes/class-attachment-writer.php:1165 includes/class-attachment-writer.php:1268
+#: includes/class-attachment-writer.php:1165
+#: includes/class-attachment-writer.php:1268
 msgid "The SVG file could not be copied into uploads."
 msgstr "无法将 SVG 文件复制到 uploads。"
 
@@ -1399,39 +1435,45 @@ msgstr "无法重新定位文件流。"
 
 #: admin/class-admin.php:428
 msgid ""
-"The free plugin stays focused on straightforward CSV export/import with preview and "
-"duplicate prevention. Pro adds reusable profiles, background workflows, and controlled "
-"rules for matching and updating existing media."
+"The free plugin stays focused on straightforward CSV export/import with "
+"preview and duplicate prevention. Pro adds reusable profiles, background "
+"workflows, and controlled rules for matching and updating existing media."
 msgstr "免费插件仍专注于直接的 CSV 导出/导入，带预览和防重复功能。Pro 版增加可复用配置、后台工作流，以及用于匹配和更新现有媒体的受控规则。"
 
 #: admin/class-admin.php:944
 msgid ""
-"The free plugin stays intentionally focused on clean one-off CSV import and export. Pro"
-" adds controlled matching against existing attachments, rollback restore points before "
-"imports, image conversion to WebP or AVIF where supported, safer replace-file "
-"workflows, and reusable setups for larger libraries."
+"The free plugin stays intentionally focused on clean one-off CSV import and "
+"export. Pro adds controlled matching against existing attachments, rollback "
+"restore points before imports, image conversion to WebP or AVIF where "
+"supported, safer replace-file workflows, and reusable setups for larger "
+"libraries."
 msgstr ""
 "免费插件专注于清晰的一次性 CSV 导入和导出。Pro 增加了与现有附件的受控匹配、导入前的回滚还原点、在支持的环境中将图片转换为 WebP 或 "
 "AVIF、更安全的替换文件流程，以及适合大型媒体库的可复用设置。"
 
 #: admin/class-admin.php:692
 msgid ""
-"The free plugin stays intentionally focused on clean one-off CSV import and export. Pro"
-" adds controlled matching against existing attachments, selective metadata refreshes, "
-"safer replace-file workflows, and reusable setups for larger libraries."
-msgstr "免费插件有意保持专注于干净的一次性 CSV 导入和导出。Pro 版增加与现有附件的受控匹配、选择性元数据刷新、更安全的替换文件工作流，以及适用于更大媒体库的可复用设置。"
+"The free plugin stays intentionally focused on clean one-off CSV import and "
+"export. Pro adds controlled matching against existing attachments, selective"
+" metadata refreshes, safer replace-file workflows, and reusable setups for "
+"larger libraries."
+msgstr ""
+"免费插件有意保持专注于干净的一次性 CSV 导入和导出。Pro "
+"版增加与现有附件的受控匹配、选择性元数据刷新、更安全的替换文件工作流，以及适用于更大媒体库的可复用设置。"
 
 #: admin/class-admin.php:730
 msgid ""
-"The free version stays clean on purpose. Pro adds a few stronger tools when you need "
-"controlled updates, repeatable workflows, and more operational confidence."
+"The free version stays clean on purpose. Pro adds a few stronger tools when "
+"you need controlled updates, repeatable workflows, and more operational "
+"confidence."
 msgstr "免费版刻意保持简洁。当你需要受控更新、可重复工作流和更高操作把握时，Pro 版会增加几项更强大的工具。"
 
 #: includes/class-importer.php:2052
 msgid "The remote file could not be downloaded."
 msgstr "无法下载远程文件。"
 
-#: includes/class-attachment-writer.php:594 includes/class-attachment-writer.php:603
+#: includes/class-attachment-writer.php:594
+#: includes/class-attachment-writer.php:603
 msgid "The replacement file could not be copied into uploads."
 msgstr "无法将替换文件复制到上传中。"
 
@@ -1441,8 +1483,8 @@ msgstr "替换源文件丢失。"
 
 #: includes/class-importer.php:28
 msgid ""
-"The selected file is a ZIP archive. The simple import tool expects a plain CSV file, "
-"not a ZIP or export bundle."
+"The selected file is a ZIP archive. The simple import tool expects a plain "
+"CSV file, not a ZIP or export bundle."
 msgstr "所选文件是 ZIP 压缩包。简单导入工具需要的是普通 CSV 文件，而不是 ZIP 或导出包。"
 
 #: includes/class-importer.php:449
@@ -1474,23 +1516,27 @@ msgid "The uploaded file was only partially uploaded."
 msgstr "文件只上传了一部分。"
 
 #: admin/class-admin.php:473
-msgid "These CSV headers are not recognized automatically. Assign a source column to continue."
+msgid ""
+"These CSV headers are not recognized automatically. Assign a source column "
+"to continue."
 msgstr "这些 CSV 表头无法自动识别。请先指定来源列。"
 
 #: includes/class-importer.php:41
 msgid ""
-"This CSV relies on Relative Path. Use Local Import Mode or make sure the referenced "
-"files already exist in uploads."
+"This CSV relies on Relative Path. Use Local Import Mode or make sure the "
+"referenced files already exist in uploads."
 msgstr "此 CSV 依赖于 Relative Path。使用本地导入模式或确保引用的文件已存在于上传中。"
 
 #: includes/class-importer.php:1151
 msgid ""
-"This import action requires Absolute URL or Relative Path when no existing media match "
-"is found."
+"This import action requires Absolute URL or Relative Path when no existing "
+"media match is found."
 msgstr "当未找到现有媒体匹配时，此导入操作需要绝对 URL 或相对路径。"
 
 #: includes/class-importer.php:200
-msgid "This import has already started. Upload the CSV again to change its column mapping."
+msgid ""
+"This import has already started. Upload the CSV again to change its column "
+"mapping."
 msgstr "此导入已经开始。若要更改列映射，请重新上传 CSV。"
 
 #: includes/class-importer.php:260
@@ -1505,8 +1551,8 @@ msgstr "Export/Import Media Pro 中提供了此高级工作区。"
 msgid "This row did not pass import validation."
 msgstr "该行未通过导入验证。"
 
-#: admin/class-admin.php:507 admin/class-admin.php:713 includes/class-exporter.php:48
-#: includes/class-importer.php:37
+#: admin/class-admin.php:507 admin/class-admin.php:713
+#: includes/class-exporter.php:48 includes/class-importer.php:37
 msgid "Title"
 msgstr "标题"
 
@@ -1554,8 +1600,8 @@ msgstr "当你需要处理现有媒体，而不仅仅是导入新行时，再升
 
 #: admin/class-admin.php:745
 msgid ""
-"Upload a CSV, validate it first, review the preview, and import media in batches while "
-"the free workflow skips existing matches it detects."
+"Upload a CSV, validate it first, review the preview, and import media in "
+"batches while the free workflow skips existing matches it detects."
 msgstr "上传 CSV，先进行验证，查看预览，然后分批导入媒体；免费版工作流会跳过它检测到的现有匹配项。"
 
 #: admin/class-admin.php:700
@@ -1564,8 +1610,8 @@ msgstr "使用我选择的列"
 
 #: includes/class-config.php:31
 msgid ""
-"Use the \"Relative Path\" column to locate files that already exist in this site's "
-"uploads folder. No remote download is attempted."
+"Use the \"Relative Path\" column to locate files that already exist in this "
+"site's uploads folder. No remote download is attempted."
 msgstr "使用 “Relative Path” 列来定位本网站 uploads 文件夹中已存在的文件。不会尝试远程下载。"
 
 #: admin/class-admin.php:659
@@ -1601,7 +1647,9 @@ msgid "View History"
 msgstr "查看历史记录"
 
 #: admin/class-admin.php:521
-msgid "Want to refresh alt text, title, caption, or description on media that already exists?"
+msgid ""
+"Want to refresh alt text, title, caption, or description on media that "
+"already exists?"
 msgstr "想刷新已存在媒体的替代文本、标题、说明或描述吗？"
 
 #: admin/class-admin.php:465
@@ -1614,7 +1662,7 @@ msgstr "警告"
 
 #: admin/class-admin.php:976
 msgid "When Free is not enough"
-msgstr "当 Free 不再足够"
+msgstr "当免费版不再足够"
 
 #: admin/class-admin.php:717 includes/class-exporter.php:64
 msgid "Width (px)"
@@ -1628,7 +1676,8 @@ msgstr "WordPress 无法初始化文件系统访问。"
 msgid "You do not have permission to dismiss this notice."
 msgstr "你没有权限关闭此通知。"
 
-#: admin/class-admin.php:449 includes/class-importer.php:197 includes/class-importer.php:257
+#: admin/class-admin.php:449 includes/class-importer.php:197
+#: includes/class-importer.php:257
 msgid "You do not have permission to run this import."
 msgstr "您没有运行此导入的权限。"
 
@@ -1648,7 +1697,843 @@ msgstr "到"
 msgid "unknown content"
 msgstr "未知内容"
 
-
 #: QA maintenance
 msgid "The local replacement file could not be prepared."
 msgstr "无法准备本地替换文件。"
+
+#: admin/class-setup.php
+msgid "Setup wizard"
+msgstr "设置向导"
+
+#: admin/class-setup.php
+msgid "Your goal"
+msgstr "您的目标"
+
+#: admin/class-setup.php
+msgid "Site analysis"
+msgstr "站点分析"
+
+#: admin/class-setup.php
+msgid "Your workflow"
+msgstr "您的工作流程"
+
+#: admin/class-setup.php
+msgid "Discover Pro"
+msgstr "了解 Pro"
+
+#: admin/class-setup.php
+msgid "Ready to go"
+msgstr "准备就绪"
+
+#: admin/class-setup.php
+msgid "Choose what you want to do."
+msgstr "选择您想要执行的操作。"
+
+#: admin/class-setup.php
+msgid "Check your library and server."
+msgstr "检查媒体库和服务器。"
+
+#: admin/class-setup.php
+msgid "Prepare your first operation."
+msgstr "准备首次操作。"
+
+#: admin/class-setup.php
+msgid "See what else is possible."
+msgstr "探索更多功能。"
+
+#: admin/class-setup.php
+msgid "Open the right tool."
+msgstr "打开相应工具。"
+
+#: admin/class-setup.php
+msgid "Your WordPress media library, made easier."
+msgstr "轻松管理 WordPress 媒体库。"
+
+#: admin/class-setup.php
+msgid "Initial setup"
+msgstr "初始设置"
+
+#: admin/class-setup.php
+msgid "GETTING STARTED"
+msgstr "快速入门"
+
+#: admin/class-setup.php
+msgid "Setup progress"
+msgstr "设置进度"
+
+#: admin/class-setup.php
+msgid "Your media stays yours."
+msgstr "您的媒体始终由您掌控。"
+
+#: admin/class-setup.php
+msgid "This assistant does not change files, send data or start an import."
+msgstr "此向导不会修改文件、发送数据或启动导入。"
+
+#: admin/class-setup.php
+#, php-format
+msgid "STEP %1$d OF %2$d"
+msgstr "第 %1$d 步，共 %2$d 步"
+
+#: admin/class-setup.php
+msgid "Welcome! What would you like to do?"
+msgstr "欢迎！您想做什么？"
+
+#: admin/class-setup.php
+msgid "Let us prepare the right workflow for your media library in just a few steps."
+msgstr "只需几个步骤，即可为您的媒体库准备合适的工作流程。"
+
+#: admin/class-setup.php
+msgid "Export my media"
+msgstr "导出我的媒体"
+
+#: admin/class-setup.php
+msgid "Create a CSV with URLs, paths and metadata."
+msgstr "创建包含 URL、路径和元数据的 CSV。"
+
+#: admin/class-setup.php
+msgid "Import new media"
+msgstr "导入新媒体"
+
+#: admin/class-setup.php
+msgid "Add files from a CSV without unnecessary duplicates."
+msgstr "从 CSV 添加文件，避免不必要的重复项。"
+
+#: admin/class-setup.php
+msgid "Move to another WordPress site"
+msgstr "迁移到另一个 WordPress 站点"
+
+#: admin/class-setup.php
+msgid "Prepare a source export or a destination import."
+msgstr "准备从源站导出或向目标站导入。"
+
+#: admin/class-setup.php
+msgid "Explore the plugin"
+msgstr "探索插件"
+
+#: admin/class-setup.php
+msgid "Discover the tools before making changes."
+msgstr "在进行更改之前了解各项工具。"
+
+#: admin/class-setup.php
+msgid "Let us check your media library."
+msgstr "检查您的媒体库。"
+
+#: admin/class-setup.php
+msgid ""
+"A quick, local check helps you understand your files and server limits "
+"before you start."
+msgstr "快速进行本地检查，了解文件及服务器限制。"
+
+#: admin/class-setup.php
+msgid "Local, read-only analysis"
+msgstr "本地只读分析"
+
+#: admin/class-setup.php
+msgid ""
+"Count attachments, check image formats, sample local file sizes and inspect "
+"server limits. No full disk scan is performed."
+msgstr "统计附件、检查图像格式、抽样测量本地文件大小并检查服务器限制。不会扫描整个磁盘。"
+
+#: admin/class-setup.php
+msgid "Analyze my site"
+msgstr "分析我的站点"
+
+#: admin/class-setup.php
+msgid "Media attachments"
+msgstr "媒体附件"
+
+#: admin/class-setup.php
+msgid "Measured attached files"
+msgstr "已测量的附件文件"
+
+#: admin/class-setup.php
+msgid "Unavailable"
+msgstr "不可用"
+
+#: admin/class-setup.php
+msgid "Free space on volume"
+msgstr "存储卷可用空间"
+
+#: admin/class-setup.php
+#, php-format
+msgid ""
+"Measured %1$s of %2$s attachments (up to 100 recent records). Thumbnails, "
+"unregistered files and remote storage are excluded. Volume free space is not"
+" your hosting account quota."
+msgstr "已测量 %2$s 个附件中的 %1$s 个（最多 100 条近期记录）。不包括缩略图、未注册文件和远程存储。存储卷可用空间并非您的主机账户配额。"
+
+#: admin/class-setup.php
+#, php-format, python-format
+msgid ""
+"Rough size estimate: %s if the measured sample is representative. Actual "
+"usage may be very different."
+msgstr "粗略估计：若样本具有代表性，约为 %s。实际使用量可能有很大差异。"
+
+#: admin/class-setup.php
+msgid "Image formats"
+msgstr "图像格式"
+
+#: admin/class-setup.php
+msgid "Server readiness"
+msgstr "服务器状态"
+
+#: admin/class-setup.php
+msgid "PHP memory"
+msgstr "PHP 内存"
+
+#: admin/class-setup.php
+msgid "Upload limit"
+msgstr "上传限制"
+
+#: admin/class-setup.php
+msgid "Available"
+msgstr "可用"
+
+#: admin/class-setup.php
+msgid "Not detected"
+msgstr "未检测到"
+
+#: admin/class-setup.php
+msgid "Your library is empty. Importing new media may be the best starting point."
+msgstr "您的媒体库为空。导入新媒体可能是最佳起点。"
+
+#: admin/class-setup.php
+msgid "Check again"
+msgstr "重新检查"
+
+#: admin/class-setup.php
+msgid "Prepare your first workflow."
+msgstr "准备您的首次工作流程。"
+
+#: admin/class-setup.php
+msgid ""
+"We will preselect your choices in the main tool. You can still change them "
+"before running anything."
+msgstr "我们将在主工具中预选您的选项。执行任何操作前，您仍可修改这些选项。"
+
+#: admin/class-setup.php
+msgid "Which site is this?"
+msgstr "这是哪个站点？"
+
+#: admin/class-setup.php
+msgid "Source site — export CSV"
+msgstr "源站点 — 导出 CSV"
+
+#: admin/class-setup.php
+msgid "Destination site — import CSV"
+msgstr "目标站点 — 导入 CSV"
+
+#: admin/class-setup.php
+msgid ""
+"A CSV contains media data, not the files themselves. Keep source URLs "
+"reachable or copy the files to the destination uploads folder first."
+msgstr "CSV 包含媒体数据，而非文件本身。请确保源 URL 可访问，或先将文件复制到目标站点的 uploads 文件夹。"
+
+#: admin/class-setup.php
+msgid "Export scope"
+msgstr "导出范围"
+
+#: admin/class-setup.php
+msgid ""
+"The standard CSV includes URLs, relative paths, titles, alt text, captions "
+"and descriptions."
+msgstr "标准 CSV 包含 URL、相对路径、标题、替代文本、说明文字和描述。"
+
+#: admin/class-setup.php
+msgid "Import source"
+msgstr "导入来源"
+
+#: admin/class-setup.php
+msgid "Download from media URLs"
+msgstr "从媒体 URL 下载"
+
+#: admin/class-setup.php
+msgid "Files already exist in this site’s uploads folder."
+msgstr "文件已存在于本站的 uploads 文件夹中。"
+
+#: admin/class-setup.php
+msgid ""
+"Start with small batches on shared hosting. Preview the CSV before importing"
+" and keep the browser tab open in Free."
+msgstr "共享主机请从小批次开始。导入前预览 CSV，使用免费版时保持浏览器标签页打开。"
+
+#: admin/class-setup.php
+msgid "No configuration required."
+msgstr "无需配置。"
+
+#: admin/class-setup.php
+msgid ""
+"Explore export, CSV validation, column mapping and duplicate prevention in "
+"the main workspace."
+msgstr "在主工作区探索导出、CSV 验证、列映射和重复项预防功能。"
+
+#: admin/class-setup.php
+msgid "You are ready to go!"
+msgstr "一切就绪！"
+
+#: admin/class-setup.php
+msgid "Your workflow is prepared. Nothing has been imported or changed yet."
+msgstr "工作流程已准备好。尚未导入或修改任何内容。"
+
+#: admin/class-setup.php
+msgid "Next: upload a CSV and review its preview."
+msgstr "下一步：上传 CSV 并查看预览。"
+
+#: admin/class-setup.php
+msgid "Next: review your export filters and download the CSV."
+msgstr "下一步：检查导出筛选条件并下载 CSV。"
+
+#: admin/class-setup.php
+msgid "Next: explore your media workspace."
+msgstr "下一步：探索媒体工作区。"
+
+#: admin/class-setup.php
+msgid "Back"
+msgstr "返回"
+
+#: admin/class-setup.php
+msgid "Skip setup"
+msgstr "跳过设置"
+
+#: admin/class-setup.php
+msgid "Open my workspace"
+msgstr "打开工作区"
+
+#: admin/class-setup.php
+msgid "Continue with Free"
+msgstr "继续使用免费版"
+
+#: admin/class-setup.php
+msgid "Continue"
+msgstr "继续"
+
+#: admin/class-setup.php
+msgid "Update existing media and selected metadata fields"
+msgstr "更新现有媒体及选定的元数据字段"
+
+#: admin/class-setup.php
+msgid "Replace files while keeping attachment IDs"
+msgstr "替换文件并保留附件 ID"
+
+#: admin/class-setup.php
+msgid "Restore points and rollback for supported operations"
+msgstr "为受支持的操作提供还原点及回滚功能"
+
+#: admin/class-setup.php
+msgid "Background processing for larger jobs"
+msgstr "大型任务后台处理"
+
+#: admin/class-setup.php
+msgid "WebP and AVIF conversion where supported"
+msgstr "支持时转换为 WebP 和 AVIF"
+
+#: admin/class-setup.php
+msgid "Saved workflows, remote CSV sources and history"
+msgstr "已保存的工作流程、远程 CSV 来源及历史记录"
+
+#: admin/class-setup.php
+msgid "Move larger libraries with background jobs and restore points."
+msgstr "借助后台任务和还原点迁移更大的媒体库。"
+
+#: admin/class-setup.php
+msgid "Turn your CSV into a powerful way to update existing media and SEO metadata."
+msgstr "使用 CSV 高效更新现有媒体和 SEO 元数据。"
+
+#: admin/class-setup.php
+msgid "Handle larger media jobs with more control and fewer repetitive steps."
+msgstr "更好地掌控大型媒体任务，减少重复操作。"
+
+#: admin/class-setup.php
+msgid "More control. Less manual work."
+msgstr "更多掌控，更少手动操作。"
+
+#: admin/class-setup.php
+msgid "One WordPress site"
+msgstr "一个 WordPress 站点"
+
+#: admin/class-setup.php
+msgid "Get Personal Pro"
+msgstr "获取 Personal Pro"
+
+#: admin/class-setup.php
+msgid "Unlimited WordPress sites"
+msgstr "不限 WordPress 站点数量"
+
+#: admin/class-setup.php
+msgid "Get Agency Pro"
+msgstr "获取 Agency Pro"
+
+#: admin/class-setup.php
+msgid ""
+"365 days of updates and support. Manual renewal only. No recurring charges. "
+"7-day money-back guarantee."
+msgstr "365 天更新和支持。仅手动续订，无定期扣费。7 天退款保证。"
+
+#: admin/class-setup.php
+msgid "Compare Free and Pro"
+msgstr "比较免费版和 Pro"
+
+#: admin/class-setup.php
+msgid ""
+"Free remains fully available for CSV exports and new media imports. "
+"Upgrading is optional."
+msgstr "免费版仍可完整用于 CSV 导出及新媒体导入。升级完全可选。"
+
+#: admin/class-setup.php
+msgid "Optional scheduled automations"
+msgstr "可选定时自动化"
+
+#: admin/class-setup.php
+msgid "Priority email support"
+msgstr "优先电子邮件支持"
+
+msgid "Export is temporarily unavailable."
+msgstr "导出暂时不可用。"
+
+msgid "Need help?"
+msgstr "需要帮助？"
+
+msgid "Visit CalliopeWP"
+msgstr "访问 CalliopeWP"
+
+msgid ""
+"Choose your filters now. You can download your CSV at the end or open the "
+"main tool to continue."
+msgstr "选择筛选条件。完成后可下载 CSV 或打开主工具继续。"
+
+msgid "Start date"
+msgstr "开始日期"
+
+msgid "End date"
+msgstr "结束日期"
+
+msgid "The end date must be on or after the start date."
+msgstr "结束日期必须等于或晚于开始日期。"
+
+msgid "Your export selection"
+msgstr "你的导出选择"
+
+msgid ""
+"Download your filtered CSV and import it on the destination WordPress site. "
+"The CSV contains media URLs and metadata, not the binary files."
+msgstr "下载筛选后的 CSV 并将其导入目标 WordPress 站点。CSV 包含媒体 URL 和元数据，而非实际文件。"
+
+msgid "No media match these filters. Go back to change your selection."
+msgstr "没有媒体符合这些筛选条件。请返回修改选择。"
+
+msgid "Download CSV"
+msgstr "下载 CSV"
+
+msgid "Specific file formats (optional)"
+msgstr "特定文件格式（可选）"
+
+msgid ""
+"Select one or more formats to include only matching media in the CSV. These "
+"selections override the media type above."
+msgstr "选择一种或多种格式，以便 CSV 仅包含匹配的媒体。此选择优先于上方的媒体类型。"
+
+msgid ""
+"Choose how to import. At the end you can upload your CSV, preview it and "
+"start the import."
+msgstr "选择导入方式。最后可以上传 CSV、预览并开始导入。"
+
+msgid "Detected file formats"
+msgstr "检测到的文件格式"
+
+msgid ""
+"Edit existing media in bulk instead of opening files one by one. Replace "
+"images without losing their attachment IDs, and use supported restore points"
+" before risky changes."
+msgstr "批量编辑现有媒体，无需逐个打开文件。替换图片时保留附件 ID，并在高风险更改前使用受支持的还原点。"
+
+msgid "Export CSV and import new media"
+msgstr "导出 CSV 和导入新媒体"
+
+msgid "Get all Pro tools from US$19"
+msgstr "全部 Pro 工具低至 19 美元"
+
+msgid "Import your CSV"
+msgstr "导入你的 CSV"
+
+msgid "Included"
+msgstr "已包含"
+
+msgid "Make every media task easier with Pro."
+msgstr "使用 Pro 简化每项媒体任务。"
+
+msgid "No files of this media type were found in your library."
+msgstr "媒体库中未找到此类型的文件。"
+
+msgid "Not included"
+msgstr "未包含"
+
+msgid "One upgrade, many hours saved."
+msgstr "一次升级，节省大量时间。"
+
+msgid ""
+"Only formats found in your library are listed. Leave all unchecked to export"
+" every format in the selected media type."
+msgstr "仅列出媒体库中已有的格式。不勾选任何选项即可导出所选媒体类型的所有格式。"
+
+msgid "Preview CSV, map columns and skip duplicates"
+msgstr "预览 CSV、映射列并跳过重复项"
+
+msgid "See what you can do with Free and Pro"
+msgstr "比较免费版和 Pro 的功能"
+
+msgid "Start again"
+msgstr "重新开始"
+
+msgid "Update alt text, titles and descriptions on existing media"
+msgstr "更新现有媒体的替代文本、标题和描述"
+
+msgid ""
+"Upload your CSV below, review its preview, then start importing when you are"
+" ready."
+msgstr "在下方上传 CSV，查看预览，准备好后开始导入。"
+
+msgid "What you can do"
+msgstr "可用功能"
+
+msgid "Select CSV file"
+msgstr "选择 CSV 文件"
+
+msgid "Add files from a CSV or a list of direct URLs."
+msgstr "从 CSV 或直接 URL 列表添加文件。"
+
+msgid "Learn how to use the tools with a practical guide and sample CSV."
+msgstr "通过实用指南和示例 CSV 学习使用工具。"
+
+msgid ""
+"Choose how you will provide your media. Preview the selection before "
+"importing."
+msgstr "选择提供媒体的方式，并在导入前预览。"
+
+msgid "Discover how to use the tools with a practical guide."
+msgstr "通过实用指南了解如何使用工具。"
+
+msgid "Choose whether this is the source or destination site."
+msgstr "选择当前站点是源站点还是目标站点。"
+
+msgid "Upload a CSV with remote URLs"
+msgstr "上传包含远程 URL 的 CSV"
+
+msgid "Download files listed in your CSV from another website."
+msgstr "从其他网站下载 CSV 中列出的文件。"
+
+msgid "Paste direct media URLs"
+msgstr "粘贴媒体直接 URL"
+
+msgid "Enter one direct file URL per line. No CSV needed."
+msgstr "每行输入一个文件直接 URL，无需 CSV。"
+
+msgid "Upload a CSV for local files"
+msgstr "上传本地文件的 CSV"
+
+msgid ""
+"Start with small batches on shared hosting. Review the preview before "
+"importing and keep the browser tab open in Free."
+msgstr "共享主机请从小批次开始。导入前检查预览，免费版请保持标签页打开。"
+
+msgid ""
+"Choose a media type, narrow by format or date, and download a CSV of URLs "
+"and metadata."
+msgstr "选择媒体类型，按格式或日期筛选，并下载包含 URL 和元数据的 CSV。"
+
+msgid ""
+"Upload a CSV, check its column mapping and preview, then import in batches. "
+"Free skips existing matches."
+msgstr "上传 CSV，检查列映射和预览，然后分批导入。免费版跳过已匹配的媒体。"
+
+msgid ""
+"Export on the source site, install this plugin on the destination, and "
+"import the CSV while source URLs are reachable."
+msgstr "在源站导出，在目标站安装插件，并在源 URL 可访问时导入 CSV。"
+
+msgid "Read the product documentation before making changes."
+msgstr "更改前请阅读产品文档。"
+
+msgid "Import from direct URLs"
+msgstr "从直接 URL 导入"
+
+msgid "Paste direct media URLs below and review the preview before importing."
+msgstr "在下方粘贴直接 URL，并在导入前检查预览。"
+
+msgid "Direct media URLs (one per line)"
+msgstr "媒体直接 URL（每行一个）"
+
+msgid ""
+"Use direct HTTP or HTTPS file addresses, not web pages. Up to 500 URLs per "
+"list."
+msgstr "使用直接指向文件的 HTTP 或 HTTPS 地址，而非网页。每个列表最多 500 个 URL。"
+
+msgid "Enter 1 to 500 valid HTTP or HTTPS URLs, one per line, without credentials."
+msgstr "输入 1 至 500 个有效的 HTTP 或 HTTPS URL，每行一个，不含凭据。"
+
+msgid "This browser cannot prepare a URL list. Go back and choose CSV import."
+msgstr "此浏览器无法准备 URL 列表。请返回并选择 CSV 导入。"
+
+msgid "Validate URLs and preview"
+msgstr "验证 URL 并预览"
+
+#: admin/class-setup.php
+msgid "Open the user guide without continuing setup."
+msgstr "打开使用指南，无需继续设置。"
+
+#: admin/class-setup.php:274
+msgid "Your guide to the media library"
+msgstr "媒体库使用指南"
+
+#: admin/class-setup.php:274
+msgid ""
+"Learn how to export, import and move media between WordPress sites, with "
+"practical examples and answers to common problems."
+msgstr "通过实用示例和常见问题解答，学习如何在 WordPress 站点之间导出、导入和迁移媒体。"
+
+#: admin/class-setup.php:274
+msgid "On this page"
+msgstr "本页目录"
+
+#: admin/class-setup.php:274
+msgid "Before you start"
+msgstr "开始之前"
+
+#: admin/class-setup.php:274
+msgid ""
+"A CSV is a spreadsheet of media records, not a ZIP backup. It contains "
+"addresses and metadata. Remote import downloads the actual files; local "
+"import registers files already present in uploads."
+msgstr "CSV 是媒体记录表，而不是 ZIP 备份。它包含地址和元数据。远程导入下载实际文件；本地导入登记 uploads 中已有的文件。"
+
+#: admin/class-setup.php:274
+msgid ""
+"Make a backup before a large import. Check that the destination has enough "
+"storage and that you have permission to use the source files."
+msgstr "大量导入前请备份。确认目标站点有足够空间，并且您有权使用源文件。"
+
+#: admin/class-setup.php:274
+msgid ""
+"Open Export/Import Media and choose the export section. Select the media "
+"category and, where available, the formats detected in your library. Leave "
+"the format selection empty to include the entire selected category."
+msgstr "打开 Export/Import Media 的导出区。选择媒体类别及媒体库中检测到的格式（如有）。不勾选格式即可包含所选类别的全部媒体。"
+
+#: admin/class-setup.php:274
+msgid ""
+"Optionally narrow the results by upload date or attachment context. Product "
+"attachment filters are available when WooCommerce is active. Download the "
+"CSV and keep it for the destination site or your own audit."
+msgstr "可按上传日期或附件关联进一步筛选。启用 WooCommerce 后可使用产品附件筛选。下载 CSV，供目标站点或审核使用。"
+
+#: admin/class-setup.php:274
+msgid ""
+"Example: choose Images, select PNG and WebP if present, and download only "
+"those records. The CSV does not contain the image binaries."
+msgstr "示例：选择图片，勾选存在的 PNG 和 WebP，仅下载这些记录。CSV 不包含图片二进制文件。"
+
+#: admin/class-setup.php:274
+msgid "Choose the right import method"
+msgstr "选择合适的导入方式"
+
+#: admin/class-setup.php:274
+msgid ""
+"For a CSV exported from another website, choose remote CSV import. Upload "
+"the file, map its URL column to Absolute URL and review the preview before "
+"starting. The source files must be accessible from the destination server."
+msgstr "对于从其他站点导出的 CSV，选择远程 CSV 导入。上传文件，将 URL 列映射到 Absolute URL 并检查预览。目标服务器必须能够访问源文件。"
+
+#: admin/class-setup.php:274
+msgid ""
+"For a list of file addresses without a spreadsheet, select direct URLs and "
+"paste one HTTP or HTTPS file address per line (up to 500). Validate the list"
+" and review the generated preview. Use file URLs, not gallery pages."
+msgstr ""
+"没有电子表格时，选择直接 URL，每行粘贴一个 HTTP 或 HTTPS 文件地址（最多 500 个）。验证列表并检查预览。使用文件 "
+"URL，而非图库页面。"
+
+#: admin/class-setup.php:274
+msgid ""
+"For files already copied to the destination uploads directory, enable Local "
+"Import Mode and map Relative Path. For example, a path of /2026/12/photo.png"
+" refers to that file inside uploads. No remote download is attempted."
+msgstr ""
+"如果文件已复制到目标站点 uploads 目录，请启用本地导入并映射 Relative Path。例如 /2026/12/photo.png 指向 "
+"uploads 内的该文件。不会尝试远程下载。"
+
+#: admin/class-setup.php:274
+msgid "Prepare and map your CSV"
+msgstr "准备并映射 CSV"
+
+#: admin/class-setup.php:274
+msgid ""
+"Keep the header row. Map unfamiliar column names to the corresponding fields"
+" in the preview. The following are examples; not every optional field is "
+"required."
+msgstr "保留标题行。在预览中将未知列名映射到对应字段。以下为示例，并非所有可选字段都必填。"
+
+#: admin/class-setup.php:274
+msgid "CSV column"
+msgstr "CSV 列"
+
+#: admin/class-setup.php:274
+msgid "Example value"
+msgstr "示例值"
+
+#: admin/class-setup.php:274
+msgid "Purpose"
+msgstr "用途"
+
+#: admin/class-setup.php:274
+msgid "Source file address for remote import."
+msgstr "远程导入的源文件地址。"
+
+#: admin/class-setup.php:274
+msgid "Path within uploads for local import or folder preservation."
+msgstr "uploads 内的路径，用于本地导入或保留目录。"
+
+#: admin/class-setup.php:274
+msgid "Attachment title and descriptive alternative text."
+msgstr "附件标题与描述性替代文本。"
+
+#: admin/class-setup.php:274
+msgid "Optional caption and longer description."
+msgstr "可选说明与较长描述。"
+
+#: admin/class-setup.php:274
+msgid "Import safely"
+msgstr "安全导入"
+
+#: admin/class-setup.php:274
+msgid ""
+"Review the preview and sample-based checks. Choose a small batch (10 rows is"
+" a conservative starting point on shared hosting). Start the import and keep"
+" the browser tab open in Free until processing finishes."
+msgstr "检查预览和抽样检查结果。选择较小批次（共享主机上建议从 10 行开始）。启动导入，免费版处理完成前请保持浏览器标签页打开。"
+
+#: admin/class-setup.php:274
+msgid ""
+"Keep folder paths if needed, skip thumbnail generation only if you plan to "
+"regenerate thumbnails later, and leave SVG import disabled unless you need "
+"it. Enabled SVGs must pass sanitization."
+msgstr "按需保留路径，仅在计划稍后重新生成缩略图时跳过生成；除非需要，否则禁用 SVG 导入。启用的 SVG 必须通过净化检查。"
+
+#: admin/class-setup.php:274
+msgid ""
+"Check imported, skipped and failed rows in the final summary and download "
+"the import log. Free skips detected duplicates; it does not update existing "
+"attachments or provide rollback."
+msgstr "在最终摘要中检查已导入、已跳过和失败的行，并下载日志。免费版跳过检测到的重复项，不更新现有附件，也不支持回滚。"
+
+#: admin/class-setup.php:274
+msgid ""
+"On the source site, export the media you need. On the destination, install "
+"the plugin and import that CSV in remote mode while the source URLs remain "
+"reachable, or copy the files first and use local mode."
+msgstr "在源站点导出所需媒体。在目标站点安装插件，只要源 URL 仍可访问即可远程导入 CSV，或先复制文件再使用本地模式。"
+
+#: admin/class-setup.php:274
+msgid ""
+"Verify the new attachments and metadata before taking the old site offline. "
+"Media import is not a full website migration: it does not migrate posts, "
+"recreate galleries or assign imported images to WooCommerce products."
+msgstr "关闭旧站点前验证新附件和元数据。媒体导入不等于整站迁移：不会迁移文章、重建图库或将导入图片分配给 WooCommerce 产品。"
+
+#: admin/class-setup.php:274
+msgid "Troubleshooting"
+msgstr "故障排查"
+
+#: admin/class-setup.php:274
+msgid "No files in the export?"
+msgstr "导出没有文件？"
+
+#: admin/class-setup.php:274
+msgid ""
+"Check the selected category, formats, dates and attachment context. Try "
+"removing filters to confirm that the library contains matching records."
+msgstr "检查类别、格式、日期和附件关联。尝试移除筛选，确认媒体库存在匹配记录。"
+
+#: admin/class-setup.php:274
+msgid "Remote files fail to download?"
+msgstr "远程下载失败？"
+
+#: admin/class-setup.php:274
+msgid ""
+"Verify the direct URL, access permissions and source availability. Check the"
+" import log for HTTP errors, unsupported file types or server limits. Do not"
+" bypass access restrictions."
+msgstr "确认直接 URL、访问权限和源站可用性。查看日志中的 HTTP 错误、不支持的类型或服务器限制。不要绕过访问限制。"
+
+#: admin/class-setup.php:274
+msgid "Import stops or runs slowly?"
+msgstr "导入停止或速度缓慢？"
+
+#: admin/class-setup.php:274
+msgid ""
+"Reduce the batch size, check storage and PHP limits, and inspect the log "
+"before retrying. Confirm the imported attachments before restarting a large "
+"job."
+msgstr "缩小批次，检查存储和 PHP 限制，重试前查看日志。重新运行大型任务前确认已导入的附件。"
+
+#: admin/class-setup.php:274
+msgid "Why were rows skipped?"
+msgstr "为什么跳过了某些行？"
+
+#: admin/class-setup.php:274
+msgid ""
+"Free skips detected matches to prevent duplicates. Review the summary and "
+"log to distinguish skipped duplicates from errors. Updating existing records"
+" is a Pro workflow."
+msgstr "免费版跳过检测到的匹配项以避免重复。查看摘要和日志以区分重复项与错误。更新现有记录属于 Pro 功能。"
+
+#: admin/class-setup.php:274
+msgid "Back to setup wizard"
+msgstr "返回设置向导"
+
+#: admin/class-admin.php
+msgid "CSV validation timed out. Try a smaller file or try again later."
+msgstr "CSV 验证超时。请尝试较小的文件或稍后重试。"
+
+#: admin/class-admin.php
+msgid ""
+"No response was received from the server. Check your connection and try "
+"again."
+msgstr "未收到服务器响应。请检查连接后重试。"
+
+#: admin/class-admin.php
+msgid ""
+"The server denied the validation request. Refresh this page, check your "
+"session and permissions, and try again."
+msgstr "服务器拒绝了验证请求。请刷新页面，检查会话和权限后重试。"
+
+#: admin/class-admin.php
+msgid ""
+"The server rejected the upload because it is too large. Check the upload "
+"limit or split the CSV."
+msgstr "服务器因文件过大而拒绝上传。请检查上传限制或拆分 CSV。"
+
+#: admin/class-admin.php
+msgid "The server is limiting requests. Wait a moment and retry validation."
+msgstr "服务器正在限制请求。请稍候重新验证。"
+
+#: admin/class-admin.php
+msgid ""
+"The server could not complete CSV validation. Retry and check the hosting "
+"error logs if the problem persists."
+msgstr "服务器未能完成 CSV 验证。请重试；若问题持续，请检查主机错误日志。"
+
+#: admin/class-admin.php
+msgid ""
+"The server returned an unexpected response instead of CSV validation "
+"results. Refresh the page and try again."
+msgstr "服务器返回了意外响应，而非 CSV 验证结果。请刷新页面后重试。"
+
+#: admin/class-admin.php
+msgid ""
+"The server rejected the validation request without providing details. Check "
+"the CSV and upload limits, then retry."
+msgstr "服务器拒绝验证且未提供详细原因。请检查 CSV 和上传限制后重试。"
+
+#: admin/class-setup.php
+msgid "Free"
+msgstr "免费版"
+

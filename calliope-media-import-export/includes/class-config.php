@@ -236,6 +236,76 @@ class EIM_Config {
         return apply_filters( 'eim_export_media_type_options', $options );
     }
 
+    /** Common file formats plus any other MIME types present in this site's library. */
+    public static function get_export_file_format_options() {
+        $options = [
+            'image/jpeg' => 'JPEG / JPG', 'image/png' => 'PNG', 'image/webp' => 'WebP',
+            'image/avif' => 'AVIF', 'image/gif' => 'GIF', 'image/svg+xml' => 'SVG',
+            'image/tiff' => 'TIFF', 'image/bmp' => 'BMP', 'image/x-icon' => 'ICO',
+            'application/pdf' => 'PDF', 'application/zip' => 'ZIP',
+            'application/msword' => 'DOC', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' => 'DOCX',
+            'application/vnd.ms-excel' => 'XLS', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' => 'XLSX',
+            'application/vnd.ms-powerpoint' => 'PPT', 'application/vnd.openxmlformats-officedocument.presentationml.presentation' => 'PPTX',
+            'text/plain' => 'TXT', 'text/csv' => 'CSV', 'video/mp4' => 'MP4',
+            'video/webm' => 'WebM', 'video/quicktime' => 'MOV', 'audio/mpeg' => 'MP3',
+            'audio/wav' => 'WAV', 'audio/ogg' => 'OGG', 'audio/flac' => 'FLAC',
+            'application/x-font-ttf' => 'TTF', 'font/ttf' => 'TTF', 'font/otf' => 'OTF', 'font/woff' => 'WOFF', 'font/woff2' => 'WOFF2',
+        ];
+        foreach ( self::detected_format_counts() as $mime => $count ) {
+            if ( $count > 0 && ! isset( $options[ $mime ] ) && self::is_exact_mime_type( $mime ) ) {
+                $options[ $mime ] = $mime;
+            }
+        }
+        return $options;
+    }
+
+    /** Read attachment counts once per request; never scan files for these filters. */
+    public static function detected_format_counts() {
+        static $counts = null;
+        if ( null === $counts ) {
+            $counts = [];
+            foreach ( (array) wp_count_attachments() as $mime => $count ) {
+                if ( self::is_exact_mime_type( $mime ) && (int) $count > 0 ) { $counts[ $mime ] = (int) $count; }
+            }
+            arsort( $counts );
+        }
+        return $counts;
+    }
+
+    public static function format_category( $mime ) {
+        $category = explode( '/', $mime, 2 )[0];
+        return 'text' === $category ? 'application' : $category;
+    }
+
+    /** Dynamic UI selection. Explicit incompatible/stale selections fail closed. */
+    public static function resolve_detected_export_formats( $media, $selected ) {
+        $counts = self::detected_format_counts();
+        $allowed = array_keys( array_filter( $counts, static function( $mime ) use ( $media ) {
+            return 'all' === $media || self::format_category( $mime ) === $media;
+        }, ARRAY_FILTER_USE_KEY ) );
+        $selected = self::normalize_export_file_formats( $selected );
+        if ( $selected ) {
+            return array_diff( $selected, $allowed ) ? [ 'invalid/selection' ] : $selected;
+        }
+        if ( 'all' === $media ) { return []; }
+        return $allowed ?: [ 'invalid/selection' ];
+    }
+
+    public static function is_exact_mime_type( $value ) {
+        return is_string( $value ) && strlen( $value ) <= 150 && (bool) preg_match( '~^[a-z0-9][a-z0-9.-]*/[a-z0-9][a-z0-9.+-]*$~D', $value );
+    }
+
+    /** Empty selection means the category filter applies; invalid explicit input fails closed. */
+    public static function normalize_export_file_formats( $values ) {
+        if ( ! is_array( $values ) ) { return [ 'invalid/selection' ]; }
+        $formats = [];
+        foreach ( array_slice( $values, 0, 200 ) as $value ) {
+            if ( self::is_exact_mime_type( $value ) ) { $formats[] = $value; }
+        }
+        if ( $values && ! $formats ) { return [ 'invalid/selection' ]; }
+        return array_values( array_unique( $formats ) );
+    }
+
     public static function get_export_attachment_filter_options() {
         $options = self::get( 'export.attachment_filter_options', [] );
         $options = is_array( $options ) ? $options : [];

@@ -318,6 +318,7 @@ jQuery(document).ready(function($) {
             return;
         }
         isValidating = true;
+        $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', true);
         mappingStatus.text(t('mapping_saving'));
         applyMappingButton.prop('disabled', true);
         startButton.prop('disabled', true);
@@ -352,6 +353,7 @@ jQuery(document).ready(function($) {
             mappingStatus.text(extractAjaxError(xhr || null, error || status || t('server_error')));
         }).always(function() {
             isValidating = false;
+            $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', false);
             applyMappingButton.prop('disabled', false);
         });
     });
@@ -394,6 +396,7 @@ jQuery(document).ready(function($) {
         batchRetryCount = 0;
         isImportStopped = false;
         isValidating = false;
+        $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', false);
         autoStartAfterValidation = false;
         activeImportOptions = null;
 
@@ -412,6 +415,7 @@ jQuery(document).ready(function($) {
 
     function setProgressState(state) {
         progressBar.removeClass('is-info is-running is-error is-finished');
+        progressContainer.find('.eim-warning-message').prop('hidden', state !== 'running');
 
         if (state) {
             progressBar.addClass(`is-${state}`);
@@ -873,11 +877,30 @@ jQuery(document).ready(function($) {
 
     function resetStateOnError() {
         isValidating = false;
+        $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', false);
         autoStartAfterValidation = false;
         currentFile = '';
         batchRetryCount = 0;
         startButton.prop('disabled', true);
         resetPreviewUI();
+    }
+
+    function describeValidationFailure(xhr, status) {
+        const payload = xhr && xhr.responseJSON;
+        const data = payload && payload.data;
+        if (data && typeof data.message === 'string' && data.message.trim()) {
+            return data.message;
+        }
+        const code = Number(xhr && xhr.status) || 0;
+        if (status === 'timeout') { return t('validation_timeout'); }
+        if (!code) { return t('validation_connection'); }
+        const prefix = `HTTP ${code}: `;
+        if (code === 401 || code === 403) { return prefix + t('validation_access'); }
+        if (code === 413) { return prefix + t('validation_upload_limit'); }
+        if (code === 429) { return prefix + t('validation_rate_limit'); }
+        if (code >= 500) { return prefix + t('validation_server_failure'); }
+        if (status === 'parsererror') { return prefix + t('validation_bad_response'); }
+        return prefix + t('validation_rejected');
     }
 
     function validateCsvFile() {
@@ -886,6 +909,7 @@ jQuery(document).ready(function($) {
         }
 
         isValidating = true;
+        $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', true);
         autoStartAfterValidation = !!autoStartAfterValidation;
         currentFile = '';
         totalRows = 0;
@@ -931,6 +955,7 @@ jQuery(document).ready(function($) {
                     setProgressState('info');
                     currentFile = '';
                     isValidating = false;
+                    $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', false);
                     autoStartAfterValidation = false;
                     startButton.prop('disabled', true);
 
@@ -970,6 +995,7 @@ jQuery(document).ready(function($) {
                 }
 
                 isValidating = false;
+                $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', false);
                 startButton.prop('disabled', mappingRequired);
 
                 if (autoStartAfterValidation && !mappingRequired) {
@@ -977,21 +1003,10 @@ jQuery(document).ready(function($) {
                     startBatchProcess();
                 }
             })
-            .fail(function(xhr, status, error) {
-                logMessage(
-                    t('validation_failed'),
-                    'ERROR',
-                    extractAjaxError(
-                        xhr || null,
-                        error || status || t('server_error')
-                    )
-                );
-                $(document).trigger('eim:validationFailed', [{
-                    error: extractAjaxError(
-                        xhr || null,
-                        error || status || t('server_error')
-                    )
-                }]);
+            .fail(function(xhr, status) {
+                const detail = describeValidationFailure(xhr, status);
+                logMessage(t('validation_failed'), 'ERROR', detail);
+                $(document).trigger('eim:validationFailed', [{ error: detail }]);
                 resetStateOnError();
             });
     }
@@ -1033,6 +1048,11 @@ jQuery(document).ready(function($) {
         showProgressUI();
         updateProgress(0);
         setProgressState('running');
+        $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', true);
+        if (progressContainer[0] && typeof progressContainer[0].scrollIntoView === 'function') {
+            const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            progressContainer[0].scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'});
+        }
         resultSummaryContainer.hide().empty();
         startButton.hide().prop('disabled', false);
         stopButton.show().prop('disabled', false);
@@ -1245,6 +1265,7 @@ jQuery(document).ready(function($) {
 
     function finishImport(isError) {
         stopProgressPolling();
+        progressContainer.find('.eim-warning-message').prop('hidden', true);
         startButton.show().prop('disabled', false);
         stopButton.hide().prop('disabled', false);
         downloadLogBtn.show();
@@ -1270,6 +1291,7 @@ jQuery(document).ready(function($) {
 
         currentFile = '';
         isValidating = false;
+        $('#eim-direct-url-list, #eim-prepare-urls').prop('disabled', false);
         autoStartAfterValidation = false;
         activeImportOptions = null;
         batchRetryCount = 0;
@@ -1333,6 +1355,34 @@ jQuery(document).ready(function($) {
             autoStartAfterValidation = false;
             validateCsvFile();
         }
+    });
+
+    $('#eim-prepare-urls').on('click', function() {
+        if (isValidating || stopButton.is(':visible')) { return; }
+        const button = $(this);
+        const feedback = $('#eim-url-feedback');
+        const urls = String($('#eim-direct-url-list').val() || '').split(/\r?\n/).map(v => v.trim()).filter(Boolean);
+        const valid = urls.length > 0 && urls.length <= 500 && urls.every(v => {
+            try {
+                const parsed = new URL(v);
+                return /^https?:\/\//i.test(v) && !/\s/.test(v) && !parsed.username && !parsed.password;
+            } catch (e) { return false; }
+        });
+        resetFileUI();
+        if (!valid) { feedback.text(button.data('invalid')); return; }
+        try {
+            const csv = 'Absolute URL\r\n' + Array.from(new Set(urls)).map(v => '"' + v.replace(/"/g, '""') + '"').join('\r\n') + '\r\n';
+            const transfer = new DataTransfer();
+            transfer.items.add(new File([csv], 'media-urls.csv', {type: 'text/csv'}));
+            fileInput[0].files = transfer.files;
+            if (!fileInput[0].files.length) { throw new Error('File assignment failed'); }
+        } catch (e) { feedback.text(button.data('unsupported')); return; }
+        feedback.empty();
+        fileInput.trigger('change');
+    });
+    $('#eim-direct-url-list').on('input', function() {
+        if (!isValidating && !stopButton.is(':visible')) { resetFileUI(); }
+        $('#eim-url-feedback').empty();
     });
 
     fileInput.on('change', function() {

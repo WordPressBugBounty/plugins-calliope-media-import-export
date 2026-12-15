@@ -66,7 +66,8 @@ class EIM_Admin {
     }
 
     public function enqueue_assets( $hook ) {
-        if ( ! $this->is_admin_page_request( $hook ) ) {
+        $setup_import = EIM_Setup::is_import_screen();
+        if ( ! $this->is_admin_page_request( $hook ) && ! $setup_import ) {
             return;
         }
 
@@ -84,6 +85,7 @@ class EIM_Admin {
             return;
         }
 
+        wp_enqueue_script( 'eim-format-filters', EIM_URL . 'assets/js/format-filters.js', [], EIM_VERSION, true );
         wp_enqueue_script(
             'eim-importer-js',
             EIM_URL . 'assets/js/importer.js',
@@ -173,6 +175,22 @@ class EIM_Admin {
         }
 
         $context = $this->get_page_context();
+        $prefill = EIM_Setup::prefill();
+        if ( 'export' === ( $prefill['route'] ?? '' ) && isset( $context['export_media_types'][ $prefill['media'] ] ) ) {
+            $context['export_defaults']['media_type'] = $prefill['media'];
+            $context['export_defaults']['file_formats'] = $prefill['formats'] ?? [];
+            $context['export_defaults']['start_date'] = $prefill['start_date'] ?? '';
+            $context['export_defaults']['end_date'] = $prefill['end_date'] ?? '';
+            $context['export_defaults']['attachment_filter'] = $prefill['attachment'] ?? 'all';
+        } elseif ( 'import' === ( $prefill['route'] ?? '' ) ) {
+            if ( isset( $context['import_batch_sizes'][ $prefill['batch'] ] ) ) { $context['setup_batch'] = $prefill['batch']; }
+            foreach ( $context['import_options'] as &$option ) {
+                if ( 'eim_local_import' === ( $option['id'] ?? '' ) && empty( $option['pro_only'] ) ) {
+                    $option['checked'] = 'local' === $prefill['source'];
+                }
+            }
+            unset( $option );
+        }
 
         do_action( 'eim_admin_before_page', $context );
         ?>
@@ -442,6 +460,14 @@ class EIM_Admin {
             'select_csv'                  => esc_html__( 'Please select a CSV file.', 'calliope-media-import-export' ),
             'validating'                  => esc_html__( 'Validating file...', 'calliope-media-import-export' ),
             'validation_failed'           => esc_html__( 'Validation failed:', 'calliope-media-import-export' ),
+            'validation_timeout' => esc_html__( 'CSV validation timed out. Try a smaller file or try again later.', 'calliope-media-import-export' ),
+            'validation_connection' => esc_html__( 'No response was received from the server. Check your connection and try again.', 'calliope-media-import-export' ),
+            'validation_access' => esc_html__( 'The server denied the validation request. Refresh this page, check your session and permissions, and try again.', 'calliope-media-import-export' ),
+            'validation_upload_limit' => esc_html__( 'The server rejected the upload because it is too large. Check the upload limit or split the CSV.', 'calliope-media-import-export' ),
+            'validation_rate_limit' => esc_html__( 'The server is limiting requests. Wait a moment and retry validation.', 'calliope-media-import-export' ),
+            'validation_server_failure' => esc_html__( 'The server could not complete CSV validation. Retry and check the hosting error logs if the problem persists.', 'calliope-media-import-export' ),
+            'validation_bad_response' => esc_html__( 'The server returned an unexpected response instead of CSV validation results. Refresh the page and try again.', 'calliope-media-import-export' ),
+            'validation_rejected' => esc_html__( 'The server rejected the validation request without providing details. Check the CSV and upload limits, then retry.', 'calliope-media-import-export' ),
             'validation_success'          => esc_html__( 'Validation successful.', 'calliope-media-import-export' ),
             'file_ready'                  => esc_html__( 'File ready. Total media rows:', 'calliope-media-import-export' ),
             'empty_csv'                   => esc_html__( 'No importable media rows were found. The CSV may only contain headers, or your export filters may have matched no media items.', 'calliope-media-import-export' ),
@@ -538,6 +564,14 @@ class EIM_Admin {
             'select_csv'                  => 'Please select a CSV file.',
             'validating'                  => 'Validating file...',
             'validation_failed'           => 'Validation failed:',
+            'validation_timeout' => 'CSV validation timed out. Try a smaller file or try again later.',
+            'validation_connection' => 'No response was received from the server. Check your connection and try again.',
+            'validation_access' => 'The server denied the validation request. Refresh this page, check your session and permissions, and try again.',
+            'validation_upload_limit' => 'The server rejected the upload because it is too large. Check the upload limit or split the CSV.',
+            'validation_rate_limit' => 'The server is limiting requests. Wait a moment and retry validation.',
+            'validation_server_failure' => 'The server could not complete CSV validation. Retry and check the hosting error logs if the problem persists.',
+            'validation_bad_response' => 'The server returned an unexpected response instead of CSV validation results. Refresh the page and try again.',
+            'validation_rejected' => 'The server rejected the validation request without providing details. Check the CSV and upload limits, then retry.',
             'validation_success'          => 'Validation successful.',
             'file_ready'                  => 'File ready. Total media rows:',
             'empty_csv'                   => 'No importable media rows were found. The CSV may only contain headers, or your export filters may have matched no media items.',
@@ -617,11 +651,18 @@ class EIM_Admin {
         ?>
         <div class="<?php echo esc_attr( $banner_classes ); ?>">
             <div class="eim-banner-main">
+                <div class="eim-banner-content">
+                    <div class="eim-banner-text">
+                        <h1><?php esc_html_e( 'Export/Import Media', 'calliope-media-import-export' ); ?></h1>
+                        <p><?php esc_html_e( 'A clean CSV workflow for exporting, previewing, and importing media while helping you avoid duplicate attachments.', 'calliope-media-import-export' ); ?></p>
+                    </div>
+                </div>
                 <div class="eim-banner-topbar">
                     <?php if ( empty( $context['is_pro_active'] ) ) : ?>
                         <span class="eim-banner-kicker"><?php esc_html_e( 'Free plugin', 'calliope-media-import-export' ); ?></span>
                     <?php endif; ?>
                     <div class="eim-banner-actions">
+                        <a href="<?php echo esc_url( EIM_Setup::url() ); ?>" class="eim-banner-link"><?php esc_html_e( 'Setup wizard', 'calliope-media-import-export' ); ?></a>
                         <?php if ( ! empty( $context['documentation_url'] ) ) : ?>
                             <a href="<?php echo esc_url( $this->get_tracking_url( $context['documentation_url'], 'eim_free_navigation', 'documentation' ) ); ?>" target="_blank" rel="noopener noreferrer" class="eim-banner-link"><?php esc_html_e( 'Documentation', 'calliope-media-import-export' ); ?></a>
                         <?php endif; ?>
@@ -637,12 +678,7 @@ class EIM_Admin {
                         <?php do_action( 'eim_admin_banner_actions', $context ); ?>
                     </div>
                 </div>
-                <div class="eim-banner-content">
-                    <div class="eim-banner-text">
-                        <h1><?php esc_html_e( 'Export/Import Media', 'calliope-media-import-export' ); ?></h1>
-                        <p><?php esc_html_e( 'A clean CSV workflow for exporting, previewing, and importing media while helping you avoid duplicate attachments.', 'calliope-media-import-export' ); ?></p>
-                    </div>
-                </div>
+
             </div>
         </div>
         <?php
@@ -667,9 +703,9 @@ class EIM_Admin {
 
                 <p>
                     <label><strong><?php esc_html_e( 'Date Range (Optional):', 'calliope-media-import-export' ); ?></strong></label><br>
-                    <input type="date" name="eim_start_date" id="eim_start_date" />
+                    <input type="date" name="eim_start_date" id="eim_start_date" value="<?php echo esc_attr( $context['export_defaults']['start_date'] ?? '' ); ?>" />
                     <?php esc_html_e( 'to', 'calliope-media-import-export' ); ?>
-                    <input type="date" name="eim_end_date" id="eim_end_date" />
+                    <input type="date" name="eim_end_date" id="eim_end_date" value="<?php echo esc_attr( $context['export_defaults']['end_date'] ?? '' ); ?>" />
                 </p>
 
                     <p>
@@ -678,6 +714,11 @@ class EIM_Admin {
                             <?php echo $this->build_select_options( $context['export_media_types'], isset( $context['export_defaults']['media_type'] ) ? $context['export_defaults']['media_type'] : 'image' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
                         </select>
                     </p>
+
+                    <details class="eim-export-column-options" <?php if ( ! empty( $context['export_defaults']['file_formats'] ) ) { echo 'open'; } ?>>
+                        <summary><?php esc_html_e( 'Specific file formats (optional)', 'calliope-media-import-export' ); ?></summary>
+                        <?php EIM_Setup::render_format_choices( $context['export_defaults']['file_formats'] ?? [], $context['export_defaults']['media_type'] ?? 'image' ); ?>
+                    </details>
 
                     <p>
                         <label for="eim_attachment_filter"><strong><?php esc_html_e( 'Filter by Attachment:', 'calliope-media-import-export' ); ?></strong></label><br>
@@ -738,13 +779,32 @@ class EIM_Admin {
         <?php
     }
 
+    /** Reuse the real importer UI in the final wizard step; no nested forms or second import engine. */
+    public function render_setup_import( $state ) {
+        if ( ! eim_current_user_can_manage() ) { return; }
+        $context = $this->get_page_context();
+        $context['setup_import'] = true;
+        $context['setup_direct_urls'] = 'direct' === $state['source'];
+        if ( isset( $context['import_batch_sizes'][ $state['batch'] ] ) ) { $context['setup_batch'] = $state['batch']; }
+        foreach ( $context['import_options'] as &$option ) {
+            if ( 'eim_local_import' === ( $option['id'] ?? '' ) && empty( $option['pro_only'] ) ) { $option['checked'] = 'local' === $state['source']; }
+        }
+        unset( $option );
+        echo '<div class="eim-setup-import-workspace">';
+        $this->render_import_section( $context );
+        do_action( 'eim_admin_after_import_section', $context );
+        $this->render_import_preview_panel();
+        $this->render_progress_panel();
+        echo '</div>';
+    }
+
     private function render_import_section( $context ) {
         ?>
         <div id="eim-import-section" class="eim-card">
             <div class="eim-section-heading">
-                <span class="eim-step-pill"><?php esc_html_e( 'Step 2', 'calliope-media-import-export' ); ?></span>
-                <h2><?php esc_html_e( 'Import from CSV', 'calliope-media-import-export' ); ?></h2>
-                <p><?php esc_html_e( 'Upload a CSV, validate it first, review the preview, and import media in batches while the free workflow skips existing matches it detects.', 'calliope-media-import-export' ); ?></p>
+                <?php if ( empty( $context['setup_import'] ) ) : ?><span class="eim-step-pill"><?php esc_html_e( 'Step 2', 'calliope-media-import-export' ); ?></span><?php endif; ?>
+                <h2><?php echo ! empty( $context['setup_direct_urls'] ) ? esc_html__( 'Import from direct URLs', 'calliope-media-import-export' ) : esc_html__( 'Import from CSV', 'calliope-media-import-export' ); ?></h2>
+                <p><?php echo ! empty( $context['setup_direct_urls'] ) ? esc_html__( 'Paste direct media URLs below and review the preview before importing.', 'calliope-media-import-export' ) : esc_html__( 'Upload a CSV, validate it first, review the preview, and import media in batches while the free workflow skips existing matches it detects.', 'calliope-media-import-export' ); ?></p>
             </div>
 
             <div class="eim-inline-hints">
@@ -771,7 +831,10 @@ class EIM_Admin {
             </div>
 
             <form id="eim-import-form" method="post" enctype="multipart/form-data">
-                <div id="eim-drop-zone" class="eim-drop-zone">
+                <?php if ( ! empty( $context['setup_direct_urls'] ) ) : ?>
+                <div class="eim-direct-urls"><label for="eim-direct-url-list"><strong><?php esc_html_e( 'Direct media URLs (one per line)', 'calliope-media-import-export' ); ?></strong></label><textarea id="eim-direct-url-list" rows="6" spellcheck="false" placeholder="https://example.com/image.png"></textarea><p><?php esc_html_e( 'Use direct HTTP or HTTPS file addresses, not web pages. Up to 500 URLs per list.', 'calliope-media-import-export' ); ?></p><button type="button" class="eim-s-btn primary" id="eim-prepare-urls" data-invalid="<?php esc_attr_e( 'Enter 1 to 500 valid HTTP or HTTPS URLs, one per line, without credentials.', 'calliope-media-import-export' ); ?>" data-unsupported="<?php esc_attr_e( 'This browser cannot prepare a URL list. Go back and choose CSV import.', 'calliope-media-import-export' ); ?>"><?php esc_html_e( 'Validate URLs and preview', 'calliope-media-import-export' ); ?></button><p id="eim-url-feedback" role="status"></p></div>
+                <?php endif; ?>
+                <div id="eim-drop-zone" class="eim-drop-zone" <?php if ( ! empty( $context['setup_direct_urls'] ) ) { echo 'hidden'; } ?>>
                     <div id="eim-drop-content-default">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
                         <p><?php esc_html_e( 'Drag and drop a CSV file here or click to upload', 'calliope-media-import-export' ); ?></p>
@@ -787,20 +850,21 @@ class EIM_Admin {
                 </div>
 
                 <input type="file" name="eim_csv" id="eim_csv" accept=".csv" />
+                <?php if ( ! empty( $context['setup_import'] ) && empty( $context['setup_direct_urls'] ) ) : ?><button type="button" class="eim-s-btn primary eim-setup-select-csv" data-eim-pick-csv><?php esc_html_e( 'Select CSV file', 'calliope-media-import-export' ); ?></button><?php endif; ?>
 
                 <div class="eim-inline-options">
                     <div>
                         <label for="batch_size"><strong><?php esc_html_e( 'Rows per batch:', 'calliope-media-import-export' ); ?></strong></label><br>
                         <select name="batch_size" id="batch_size">
                             <?php foreach ( $context['import_batch_sizes'] as $value => $label ) : ?>
-                                <option value="<?php echo esc_attr( $value ); ?>" <?php selected( (string) $value, (string) eim_get_setting( 'import.default_batch_size', '25' ) ); ?>><?php echo esc_html( $label ); ?></option>
+                                <option value="<?php echo esc_attr( $value ); ?>" <?php selected( (string) $value, (string) ( $context['setup_batch'] ?? eim_get_setting( 'import.default_batch_size', '25' ) ) ); ?>><?php echo esc_html( $label ); ?></option>
                             <?php endforeach; ?>
                         </select>
                     </div>
                 </div>
 
                 <?php foreach ( $context['import_options'] as $option ) : ?>
-                    <?php $this->render_import_option( $option ); ?>
+                    <?php if ( empty( $context['setup_direct_urls'] ) || 'eim_local_import' !== ( $option['id'] ?? '' ) ) { $this->render_import_option( $option ); } ?>
                 <?php endforeach; ?>
 
                 <?php do_action( 'eim_import_form_fields_after', $context ); ?>
@@ -1039,7 +1103,7 @@ class EIM_Admin {
                 <div id="eimp-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</div>
             </div>
 
-            <div class="eim-warning-message"><?php esc_html_e( 'Keep this tab open while the current import is running.', 'calliope-media-import-export' ); ?></div>
+            <div class="eim-warning-message" hidden><?php esc_html_e( 'Keep this tab open while the current import is running.', 'calliope-media-import-export' ); ?></div>
 
             <div id="eim-import-result-summary" aria-live="polite"></div>
 

@@ -165,11 +165,20 @@ class EIM_Exporter {
             }
         }
 
+        $this->download_csv( $context );
+    }
+
+    /** Stream an export after the caller has verified its own action nonce. */
+    public function download_csv( $context, $empty_url = '', $on_ready = null ) {
+        if ( ! eim_current_user_can_manage() ) {
+            wp_die( esc_html__( 'You do not have sufficient permissions.', 'calliope-media-import-export' ), '', [ 'response' => 403 ] );
+        }
+        $column_keys = $context['column_keys'] ?? null;
         $filename    = $this->get_export_filename( $context );
 
         if ( ! $this->export_has_matching_rows( $context ) ) {
             wp_safe_redirect(
-                add_query_arg(
+                $empty_url ? $empty_url : add_query_arg(
                     [
                         'page'       => defined( 'EIM_ADMIN_PAGE_SLUG' ) ? EIM_ADMIN_PAGE_SLUG : 'export-import-media',
                         'eim_notice' => 'empty_export',
@@ -179,6 +188,8 @@ class EIM_Exporter {
             );
             exit;
         }
+
+        if ( is_callable( $on_ready ) ) { call_user_func( $on_ready ); }
 
         ignore_user_abort( true );
         // phpcs:ignore Squiz.PHP.DiscouragedFunctions.Discouraged -- Long exports may need additional execution time.
@@ -216,6 +227,7 @@ class EIM_Exporter {
             'start_date'        => $this->get_context_string( $request, 'eim_start_date', 'start_date' ),
             'end_date'          => $this->get_context_string( $request, 'eim_end_date', 'end_date' ),
             'media_type'        => $this->get_context_string( $request, 'eim_media_type', 'media_type' ),
+            'file_formats'      => EIM_Config::normalize_export_file_formats( isset( $request['eim_file_formats'] ) ? wp_unslash( $request['eim_file_formats'] ) : ( $request['file_formats'] ?? [] ) ),
             'attachment_filter' => $this->get_context_string( $request, 'eim_attachment_filter', 'attachment_filter' ),
             'template'          => $this->get_context_string( $request, 'eim_template', 'template' ),
             'format'            => $this->get_context_string( $request, 'eim_export_format', 'format', 'csv' ),
@@ -249,7 +261,10 @@ class EIM_Exporter {
             $context['media_type'] = isset( $defaults['media_type'] ) ? (string) $defaults['media_type'] : 'image';
         }
 
-        $context['media_type'] = $this->normalize_media_type( $context['media_type'] );
+        if ( ! empty( $request['eim_dynamic_formats'] ) ) {
+            $context['file_formats'] = EIM_Config::resolve_detected_export_formats( $this->normalize_media_type( $context['media_type'] ), $context['file_formats'] );
+        }
+        $context['media_type'] = $context['file_formats'] ? 'all' : $this->normalize_media_type( $context['media_type'] );
 
         if ( '' === $context['attachment_filter'] ) {
             $context['attachment_filter'] = isset( $defaults['attachment_filter'] ) ? (string) $defaults['attachment_filter'] : 'all';
@@ -530,6 +545,9 @@ class EIM_Exporter {
     }
 
     private function attachment_matches_media_type( $attachment_id, $context ) {
+        if ( ! empty( $context['file_formats'] ) ) {
+            return in_array( (string) get_post_mime_type( $attachment_id ), $context['file_formats'], true );
+        }
         $media_type = $this->normalize_media_type( isset( $context['media_type'] ) ? $context['media_type'] : 'image' );
         if ( 'all' === $media_type ) {
             return true;
@@ -613,6 +631,9 @@ class EIM_Exporter {
     }
 
     public function get_post_mime_types_from_context( $context ) {
+        if ( ! empty( $context['file_formats'] ) ) {
+            return EIM_Config::normalize_export_file_formats( $context['file_formats'] );
+        }
         $media_type = $this->normalize_media_type( isset( $context['media_type'] ) ? $context['media_type'] : 'image' );
 
         if ( 'all' === $media_type ) {
@@ -757,7 +778,7 @@ class EIM_Exporter {
     public function get_export_filename( $context ) {
         $context    = is_array( $context ) ? $context : [];
         $media_type = $this->normalize_media_type( isset( $context['media_type'] ) ? $context['media_type'] : 'all' );
-        $suffix     = 'all' !== $media_type ? '-' . $media_type : '';
+        $suffix     = ! empty( $context['file_formats'] ) ? '-filtered' : ( 'all' !== $media_type ? '-' . $media_type : '' );
         $filename   = 'media-export' . $suffix . '-' . gmdate( 'Y-m-d' ) . '.csv';
 
         return sanitize_file_name( (string) apply_filters( 'eim_export_filename', $filename, $context ) );

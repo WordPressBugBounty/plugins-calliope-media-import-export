@@ -1,11 +1,12 @@
 # Translations for Export/Import Media.
 # Copyright (C) 2026 Maira Foresto
-# This file is distributed under the same license as the Export/Import Media package.
+# This file is distributed under the same license as the Export/Import Media
+# package.
 msgid ""
 msgstr ""
-"Project-Id-Version: calliope-media-import-export 1.9.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/calliope-media-import-"
-"export/\n"
+"Project-Id-Version: calliope-media-import-export 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/calliope-media-"
+"import-export/\n"
 "POT-Creation-Date: 2026-09-15 22:30+0000\n"
 "PO-Revision-Date: 2026-11-20 21:00+0000\n"
 "Last-Translator: Maira Foresto\n"
@@ -29,11 +30,11 @@ msgstr "N° %1$s sur %2$s"
 #: admin/class-admin.php:518
 #, python-format
 msgid "%d existing media items were skipped by Free."
-msgstr "Free a ignoré %d médias existants."
+msgstr "La version gratuite a ignoré %d médias existants."
 
 #: admin/class-admin.php:516
 msgid "1 existing media item was skipped by Free."
-msgstr "Free a ignoré 1 média existant."
+msgstr "La version gratuite a ignoré 1 média existant."
 
 #: includes/class-config.php:23
 msgid "10 (Safe)"
@@ -53,38 +54,40 @@ msgstr "500 (turbo)"
 
 #: admin/class-admin.php:1098
 msgid "A %1$s%3$s%2$s review helps the plugin grow and keeps improvements coming."
-msgstr "Un avis %1$s%3$s%2$s aide le plugin à grandir et permet aux améliorations de continuer."
+msgstr ""
+"Un avis %1$s%3$s%2$s aide le plugin à grandir et permet aux améliorations de"
+" continuer."
 
 #: admin/class-admin.php:641
 msgid ""
-"A clean CSV workflow for exporting, previewing, and importing media while helping you "
-"avoid duplicate attachments."
+"A clean CSV workflow for exporting, previewing, and importing media while "
+"helping you avoid duplicate attachments."
 msgstr ""
-"Un flux CSV propre pour exporter, prévisualiser et importer des médias tout en vous "
-"aidant à éviter les pièces jointes en double."
+"Un flux CSV propre pour exporter, prévisualiser et importer des médias tout "
+"en vous aidant à éviter les pièces jointes en double."
 
 #: includes/class-importer.php:451
 msgid "A server extension stopped the file upload."
 msgstr "Une extension du serveur a interrompu le téléversement du fichier."
 
-#: admin/class-admin.php:505 admin/class-admin.php:707 includes/class-exporter.php:24
-#: includes/class-importer.php:35
+#: admin/class-admin.php:505 admin/class-admin.php:707
+#: includes/class-exporter.php:24 includes/class-importer.php:35
 msgid "Absolute URL"
 msgstr "URL absolue"
 
 #: includes/class-importer.php:1258
 msgid ""
-"Absolute URL is missing. Provide a URL or enable Local Import Mode for Relative Path "
-"imports."
+"Absolute URL is missing. Provide a URL or enable Local Import Mode for "
+"Relative Path imports."
 msgstr ""
-"Absolute URL est manquant. Provide une URL ou activez le mode d'importation locale pour"
-" les importations Relative Path."
+"Absolute URL est manquant. Provide une URL ou activez le mode d'importation "
+"locale pour les importations Relative Path."
 
 #: includes/class-importer.php:331
 msgid "Absolute URL missing: enable Local Import Mode if files are in uploads."
 msgstr ""
-"URL absolue manquante : activez le mode d’importation locale si les fichiers se "
-"trouvent dans uploads."
+"URL absolue manquante : activez le mode d’importation locale si les fichiers"
+" se trouvent dans uploads."
 
 #: includes/class-importer.php:339
 msgid "Absolute URL must be a valid HTTP(S) address."
@@ -105,8 +108,8 @@ msgstr "Flux d’importation avancés"
 #: admin/class-admin.php:729
 msgid "Advanced workflows for teams managing larger or messier media libraries"
 msgstr ""
-"Flux avancés pour les équipes qui gèrent des bibliothèques de médias plus volumineuses "
-"ou plus désordonnées."
+"Flux avancés pour les équipes qui gèrent des bibliothèques de médias plus "
+"volumineuses ou plus désordonnées."
 
 #: includes/class-config.php:65 includes/class-config.php:71
 msgid "All Media"
@@ -120,18 +123,18 @@ msgstr "Autoriser les imports SVG assainis"
 msgid "Also available in Pro"
 msgstr "Également disponible dans Pro"
 
-#: admin/class-admin.php:508 admin/class-admin.php:710 includes/class-exporter.php:36
-#: includes/class-importer.php:38
+#: admin/class-admin.php:508 admin/class-admin.php:710
+#: includes/class-exporter.php:36 includes/class-importer.php:38
 msgid "Alt Text"
 msgstr "Texte alternatif"
 
 #: includes/class-importer.php:186 includes/class-importer.php:540
 msgid ""
-"Another import request is already processing this file. Please wait a moment and try "
-"again."
+"Another import request is already processing this file. Please wait a moment"
+" and try again."
 msgstr ""
-"Une autre demande d'importation est déjà en train de traiter ce fichier. Veuillez "
-"patienter un moment et réessayer."
+"Une autre demande d'importation est déjà en train de traiter ce fichier. "
+"Veuillez patienter un moment et réessayer."
 
 #: admin/class-admin.php:811
 msgid "Apply column mapping"
@@ -147,7 +150,7 @@ msgstr "Attaché aux messages"
 
 #: includes/class-config.php:76
 msgid "Attached to Products (WooCommerce)"
-msgstr "Attaché aux conduits Pro (WooCommerce)"
+msgstr "Associés aux produits (WooCommerce)"
 
 #: includes/class-config.php:67
 msgid "Audio"
@@ -168,8 +171,8 @@ msgstr "Traitement par lots"
 #: admin/class-admin.php:462
 msgid "Batch stopped early by the time limit; continuing with the next batch."
 msgstr ""
-"Le lot s’est arrêté plus tôt à cause de la limite de temps ; poursuite avec le lot "
-"suivant."
+"Le lot s’est arrêté plus tôt à cause de la limite de temps ; poursuite avec "
+"le lot suivant."
 
 #: admin/class-admin.php:461
 msgid "Batch summary"
@@ -177,15 +180,17 @@ msgstr "Résumé du lot"
 
 #: admin/class-admin.php:749
 msgid "Best for standard one-off imports into the media library."
-msgstr "Idéal pour des importations ponctuelles standard dans la bibliothèque de médias."
+msgstr ""
+"Idéal pour des importations ponctuelles standard dans la bibliothèque de "
+"médias."
 
 #: admin/class-admin.php:961
 msgid ""
-"Bulk-update alt text, titles, captions, and descriptions on existing attachments "
-"without creating duplicate media."
+"Bulk-update alt text, titles, captions, and descriptions on existing "
+"attachments without creating duplicate media."
 msgstr ""
-"Mettez à jour en masse le texte ALT, les titres, les légendes et les descriptions des "
-"pièces jointes existantes sans créer de doublons."
+"Mettez à jour en masse le texte ALT, les titres, les légendes et les "
+"descriptions des pièces jointes existantes sans créer de doublons."
 
 #: admin/class-admin.php:430 admin/class-admin.php:835 admin/class-admin.php:902
 msgid "Buy Pro Version"
@@ -201,7 +206,9 @@ msgstr "CSV Aperçu"
 
 #: includes/class-importer.php:276 includes/class-importer.php:580
 msgid "CSV headers changed after column mapping. Upload the file again."
-msgstr "Les en-têtes CSV ont changé après la correspondance. Téléversez de nouveau le fichier."
+msgstr ""
+"Les en-têtes CSV ont changé après la correspondance. Téléversez de nouveau "
+"le fichier."
 
 #: admin/class-admin.php:872
 msgid "CSV only"
@@ -211,7 +218,8 @@ msgstr "CSV uniquement"
 msgid "Cancel"
 msgstr "Annuler"
 
-#: admin/class-admin.php:711 includes/class-exporter.php:40 includes/class-importer.php:39
+#: admin/class-admin.php:711 includes/class-exporter.php:40
+#: includes/class-importer.php:39
 msgid "Caption"
 msgstr "Légende"
 
@@ -247,11 +255,11 @@ msgid "Convert images to WebP or AVIF"
 msgstr "Convertir les images en WebP ou AVIF"
 
 msgid ""
-"Convert supported JPG and PNG imports to WebP or AVIF when your WordPress image editor "
-"supports the selected format."
+"Convert supported JPG and PNG imports to WebP or AVIF when your WordPress "
+"image editor supports the selected format."
 msgstr ""
-"Convertit les imports JPG et PNG pris en charge en WebP ou AVIF lorsque l’éditeur "
-"d’images WordPress prend en charge le format sélectionné."
+"Convertit les imports JPG et PNG pris en charge en WebP ou AVIF lorsque "
+"l’éditeur d’images WordPress prend en charge le format sélectionné."
 
 #: admin/class-admin.php:432
 msgid "Core metadata columns"
@@ -265,7 +273,8 @@ msgstr "Impossible de créer le dossier d’exportation."
 msgid "Could not create the export file."
 msgstr "Impossible de créer le fichier d'exportation."
 
-#: includes/class-attachment-writer.php:1155 includes/class-attachment-writer.php:1228
+#: includes/class-attachment-writer.php:1155
+#: includes/class-attachment-writer.php:1228
 msgid "Could not create the target upload folder."
 msgstr "Impossible de créer le dossier de téléchargement cible."
 
@@ -307,7 +316,8 @@ msgstr "Impossible de lire les en-têtes CSV."
 msgid "Could not read the uploaded CSV file."
 msgstr "Impossible de lire le fichier CSV téléchargé."
 
-#: includes/class-temp-file-manager.php:264 includes/class-temp-file-manager.php:269
+#: includes/class-temp-file-manager.php:264
+#: includes/class-temp-file-manager.php:269
 msgid "Could not reset the import progress log."
 msgstr "Impossible de réinitialiser le journal de progression de l’importation."
 
@@ -324,12 +334,12 @@ msgid "Could not write the import progress log."
 msgstr "Impossible d’écrire le journal de progression de l’importation."
 
 msgid ""
-"Create restore points before imports so mistaken metadata updates, new imports, and "
-"replace-file runs can be rolled back from Pro history."
+"Create restore points before imports so mistaken metadata updates, new "
+"imports, and replace-file runs can be rolled back from Pro history."
 msgstr ""
-"Crée des points de restauration avant les imports afin que les mises à jour de "
-"métadonnées erronées, les nouveaux imports et les remplacements de fichiers puissent "
-"être annulés depuis l’historique Pro."
+"Crée des points de restauration avant les imports afin que les mises à jour "
+"de métadonnées erronées, les nouveaux imports et les remplacements de "
+"fichiers puissent être annulés depuis l’historique Pro."
 
 #: admin/class-admin.php:696
 msgid "Customize CSV columns (optional)"
@@ -343,15 +353,18 @@ msgstr "Plage de dates (facultatif) :"
 msgid "Delimiter"
 msgstr "Délimiteur"
 
-#: admin/class-admin.php:712 includes/class-exporter.php:44 includes/class-importer.php:40
+#: admin/class-admin.php:712 includes/class-exporter.php:44
+#: includes/class-importer.php:40
 msgid "Description"
 msgstr "Descriptif"
 
-#: admin/class-admin.php:509 admin/class-admin.php:714 includes/class-exporter.php:52
+#: admin/class-admin.php:509 admin/class-admin.php:714
+#: includes/class-exporter.php:52
 msgid "Destination URL"
 msgstr "URL de destination"
 
-#: includes/class-attachment-writer.php:729 includes/class-attachment-writer.php:735
+#: includes/class-attachment-writer.php:729
+#: includes/class-attachment-writer.php:735
 #: includes/class-attachment-writer.php:738
 msgid "Destination URL must be a valid HTTP(S) address."
 msgstr "L’URL de destination doit être une adresse HTTP(S) valide."
@@ -390,10 +403,12 @@ msgstr "Télécharger l'exemple CSV"
 
 #: includes/class-importer.php:2136 includes/class-importer.php:2154
 #, php-format
-msgid "Downloaded content does not match the expected .%1$s file type (detected: %2$s)."
-msgstr ""
-"Le contenu téléchargé ne correspond pas au type de fichier .%1$s attendu (détecté : "
+msgid ""
+"Downloaded content does not match the expected .%1$s file type (detected: "
 "%2$s)."
+msgstr ""
+"Le contenu téléchargé ne correspond pas au type de fichier .%1$s attendu "
+"(détecté : %2$s)."
 
 #: admin/class-admin.php:775
 msgid "Drag and drop a CSV file here or click to upload"
@@ -417,7 +432,9 @@ msgstr "Essai à sec : le média existant (ID %d) verrait ses métadonnées mis
 #: includes/class-attachment-writer.php:275
 #, python-format
 msgid "Dry run: existing media (ID %d) would have its selected fields updated."
-msgstr "Essai à sec : le média existant (ID %d) verrait ses champs sélectionnés mis à jour."
+msgstr ""
+"Essai à sec : le média existant (ID %d) verrait ses champs sélectionnés mis "
+"à jour."
 
 #: includes/class-importer.php:1232
 msgid "Dry run: local file is ready to import."
@@ -429,7 +446,9 @@ msgstr "Essai à sec : le média semble prêt à être importé."
 
 #: includes/class-importer.php:1292
 msgid "Dry run: media would reuse the existing file from uploads."
-msgstr "Essai à sec : le média réutiliserait le fichier existant à partir des téléchargements."
+msgstr ""
+"Essai à sec : le média réutiliserait le fichier existant à partir des "
+"téléchargements."
 
 #: includes/class-attachment-writer.php:417
 #, php-format, python-format
@@ -467,18 +486,18 @@ msgstr "Erreurs"
 
 #: admin/class-admin.php:483
 msgid ""
-"Estimate only: remote files and contents are not downloaded. Possible duplicates are "
-"not confirmed; importing may produce different results."
+"Estimate only: remote files and contents are not downloaded. Possible "
+"duplicates are not confirmed; importing may produce different results."
 msgstr ""
-"Estimation uniquement : les fichiers distants et leur contenu ne sont pas téléchargés. "
-"Les doublons possibles ne sont pas confirmés ; l’importation peut donner d’autres "
-"résultats."
+"Estimation uniquement : les fichiers distants et leur contenu ne sont pas "
+"téléchargés. Les doublons possibles ne sont pas confirmés ; l’importation "
+"peut donner d’autres résultats."
 
 #: admin/class-admin.php:750
 msgid "Existing matches are skipped in free instead of being updated in place."
 msgstr ""
-"Dans la version gratuite, les correspondances existantes sont ignorées au lieu d’être "
-"mises à jour sur place."
+"Dans la version gratuite, les correspondances existantes sont ignorées au "
+"lieu d’être mises à jour sur place."
 
 #: admin/class-admin.php:633 admin/class-admin.php:947
 msgid "Explore Pro"
@@ -535,12 +554,13 @@ msgstr "Fichier prêt. Nombre total de lignes multimédia :"
 
 #: includes/class-importer.php:1049
 msgid ""
-"Filename matching is ambiguous because multiple existing media items share this "
-"filename. Add Relative Path or Attachment ID to target a single attachment."
+"Filename matching is ambiguous because multiple existing media items share "
+"this filename. Add Relative Path or Attachment ID to target a single "
+"attachment."
 msgstr ""
-"La correspondance des noms de fichiers est ambiguë car plusieurs éléments multimédias "
-"existants partagent ce nom de fichier. Ajoutez un chemin relatif ou un ID de pièce "
-"jointe pour cibler une seule pièce jointe."
+"La correspondance des noms de fichiers est ambiguë car plusieurs éléments "
+"multimédias existants partagent ce nom de fichier. Ajoutez un chemin relatif"
+" ou un ID de pièce jointe pour cibler une seule pièce jointe."
 
 #: admin/class-admin.php:681
 msgid "Filter by Attachment:"
@@ -552,12 +572,12 @@ msgstr "Filtrez par date, type de média ou contexte de pièce jointe avant d’
 
 #: admin/class-admin.php:915
 msgid ""
-"Find existing attachments by Attachment ID, Source URL, Relative Path, or Filename "
-"before deciding whether to skip, update, or replace them."
+"Find existing attachments by Attachment ID, Source URL, Relative Path, or "
+"Filename before deciding whether to skip, update, or replace them."
 msgstr ""
-"Recherchez les pièces jointes existantes par ID de pièce jointe, URL source, chemin "
-"relatif ou nom de fichier avant de décider si vous devez les ignorer, les mettre à jour"
-" ou les remplacer."
+"Recherchez les pièces jointes existantes par ID de pièce jointe, URL source,"
+" chemin relatif ou nom de fichier avant de décider si vous devez les "
+"ignorer, les mettre à jour ou les remplacer."
 
 #: admin/class-admin.php:863
 msgid "Format"
@@ -565,24 +585,26 @@ msgstr "Formater"
 
 #: admin/class-admin.php:832
 msgid ""
-"Free covers quick CSV exports. Pro adds saved export profiles, richer packages, and "
-"optional background runs for repeatable migrations and larger media libraries."
+"Free covers quick CSV exports. Pro adds saved export profiles, richer "
+"packages, and optional background runs for repeatable migrations and larger "
+"media libraries."
 msgstr ""
-"La version gratuite couvre les exportations CSV rapides. Pro ajoute des profils "
-"d’exportation enregistrés, des packages plus riches et des exécutions optionnelles en "
-"arrière-plan pour des migrations répétables et des bibliothèques de médias plus "
-"importantes."
+"La version gratuite couvre les exportations CSV rapides. Pro ajoute des "
+"profils d’exportation enregistrés, des packages plus riches et des "
+"exécutions optionnelles en arrière-plan pour des migrations répétables et "
+"des bibliothèques de médias plus importantes."
 
 #: admin/class-admin.php:899
 msgid ""
-"Free handles one-off CSV imports with preview and duplicate prevention. Pro adds saved "
-"workflows for matching existing attachments, refreshing trusted metadata, replacing "
-"files, and reusing advanced rules later."
+"Free handles one-off CSV imports with preview and duplicate prevention. Pro "
+"adds saved workflows for matching existing attachments, refreshing trusted "
+"metadata, replacing files, and reusing advanced rules later."
 msgstr ""
-"La version gratuite gère les importations CSV ponctuelles avec prévisualisation et "
-"prévention des doublons. Pro ajoute des flux enregistrés pour faire correspondre des "
-"pièces jointes existantes, actualiser des métadonnées fiables, remplacer des fichiers "
-"et réutiliser ensuite des règles avancées."
+"La version gratuite gère les importations CSV ponctuelles avec "
+"prévisualisation et prévention des doublons. Pro ajoute des flux enregistrés"
+" pour faire correspondre des pièces jointes existantes, actualiser des "
+"métadonnées fiables, remplacer des fichiers et réutiliser ensuite des règles"
+" avancées."
 
 #: admin/class-admin.php:620
 msgid "Free plugin"
@@ -594,21 +616,23 @@ msgstr "Points forts du plugin gratuit"
 
 #: admin/class-admin.php:764
 msgid ""
-"Free safely skips existing matches to avoid duplicates. Pro can match existing "
-"attachments and update alt text, titles, captions, and descriptions without creating "
-"duplicate media."
+"Free safely skips existing matches to avoid duplicates. Pro can match "
+"existing attachments and update alt text, titles, captions, and descriptions"
+" without creating duplicate media."
 msgstr ""
-"Free ignore en toute sécurité les correspondances existantes pour éviter les doublons. "
-"Pro peut retrouver les pièces jointes existantes et mettre à jour le texte ALT, les "
-"titres, les légendes et les descriptions sans créer de médias en double."
+"La version gratuite ignore en toute sécurité les correspondances existantes "
+"pour éviter les doublons. Pro peut retrouver les pièces jointes existantes "
+"et mettre à jour le texte ALT, les titres, les légendes et les descriptions "
+"sans créer de médias en double."
 
 #: admin/class-admin.php:655
 msgid ""
-"Generate a clean CSV with media URLs, relative paths, and core fields like alt text, "
-"title, caption, and description."
+"Generate a clean CSV with media URLs, relative paths, and core fields like "
+"alt text, title, caption, and description."
 msgstr ""
-"Générez un CSV propre avec des URL de médias, des chemins relatifs et des champs "
-"principaux comme le texte alternatif, le titre, la légende et la description."
+"Générez un CSV propre avec des URL de médias, des chemins relatifs et des "
+"champs principaux comme le texte alternatif, le titre, la légende et la "
+"description."
 
 #: admin/class-admin.php:977
 msgid "Go further when your media library needs more than a one-off import"
@@ -626,17 +650,19 @@ msgstr "Histoire"
 msgid "Honor Relative Path (Keep folders)"
 msgstr "Utiliser Relative Path (conserver les dossiers)"
 
-#: admin/class-admin.php:706 includes/class-exporter.php:20 includes/class-importer.php:34
+#: admin/class-admin.php:706 includes/class-exporter.php:20
+#: includes/class-importer.php:34
 msgid "ID"
 msgstr "ID"
 
 #: admin/class-admin.php:1073
 msgid ""
-"If Export/Import Media helped you move your WordPress media library with CSV, a quick "
-"rating on WordPress.org would really help the plugin grow."
+"If Export/Import Media helped you move your WordPress media library with "
+"CSV, a quick rating on WordPress.org would really help the plugin grow."
 msgstr ""
-"Si Export/Import Media vous a aidé à déplacer votre médiathèque WordPress avec CSV, une"
-" note rapide sur WordPress.org aiderait vraiment le plugin à grandir."
+"Si Export/Import Media vous a aidé à déplacer votre médiathèque WordPress "
+"avec CSV, une note rapide sur WordPress.org aiderait vraiment le plugin à "
+"grandir."
 
 #: includes/class-config.php:64
 msgid "Images"
@@ -648,7 +674,7 @@ msgstr "Importer des profils"
 
 #: admin/class-admin.php:1034
 msgid "Import Progress:"
-msgstr "Importez Progress :"
+msgstr "Progression de l’importation :"
 
 #: admin/class-admin.php:511
 msgid "Import Summary"
@@ -692,10 +718,12 @@ msgid "Insufficient permissions."
 msgstr "Autorisations insuffisantes."
 
 #: includes/class-importer.php:45
-msgid "Invalid CSV. Check for an unclosed quoted field and upload the corrected file."
+msgid ""
+"Invalid CSV. Check for an unclosed quoted field and upload the corrected "
+"file."
 msgstr ""
-"CSV non valide. Vérifiez qu’aucun champ entre guillemets n’est resté ouvert, puis "
-"téléversez le fichier corrigé."
+"CSV non valide. Vérifiez qu’aucun champ entre guillemets n’est resté ouvert,"
+" puis téléversez le fichier corrigé."
 
 #: includes/class-importer.php:26 includes/class-importer.php:587
 #: includes/class-importer.php:797
@@ -718,7 +746,8 @@ msgstr "Chemin local non valide."
 msgid "Invalid response from server."
 msgstr "Réponse invalide du serveur."
 
-#: includes/class-attachment-writer.php:1151 includes/class-attachment-writer.php:1218
+#: includes/class-attachment-writer.php:1151
+#: includes/class-attachment-writer.php:1218
 msgid "Invalid target folder."
 msgstr "Dossier cible invalide."
 
@@ -728,20 +757,23 @@ msgstr "Nom de fichier temporaire invalide."
 
 #: includes/class-config.php:38
 msgid ""
-"Keep the folder structure from \"Relative Path\" when importing, and reuse files "
-"already present in uploads when the same path exists."
+"Keep the folder structure from \"Relative Path\" when importing, and reuse "
+"files already present in uploads when the same path exists."
 msgstr ""
-"Conservez la structure des dossiers de \"Relative Path\" lors de l’importation et "
-"réutilisez les fichiers déjà présents dans uploads lorsque le même chemin existe."
+"Conservez la structure des dossiers de \"Relative Path\" lors de "
+"l’importation et réutilisez les fichiers déjà présents dans uploads lorsque "
+"le même chemin existe."
 
 #: admin/class-admin.php:978
 msgid ""
-"Keep the simple Free workflow for everyday CSV moves, then use Pro when you need to "
-"update existing media, make safer file changes, or repeat the same workflow at scale."
+"Keep the simple Free workflow for everyday CSV moves, then use Pro when you "
+"need to update existing media, make safer file changes, or repeat the same "
+"workflow at scale."
 msgstr ""
-"Gardez le flux simple de Free pour les opérations CSV courantes, puis utilisez Pro pour"
-" mettre à jour les médias existants, modifier les fichiers plus sûrement ou répéter le "
-"même flux à grande échelle."
+"Gardez le flux simple de la version gratuite pour les opérations CSV "
+"courantes, puis utilisez Pro pour mettre à jour les médias existants, "
+"modifier les fichiers plus sûrement ou répéter le même flux à grande "
+"échelle."
 
 #: admin/class-admin.php:1040
 msgid "Keep this tab open while the current import is running."
@@ -765,11 +797,11 @@ msgstr "Fichier local introuvable dans uploads."
 
 #: includes/class-importer.php:1196
 msgid ""
-"Local file not found in uploads. Copy the media files into wp-content/uploads or use a "
-"reachable Absolute URL."
+"Local file not found in uploads. Copy the media files into wp-"
+"content/uploads or use a reachable Absolute URL."
 msgstr ""
-"Fichier local introuvable dans uploads. Copiez les médias dans wp-content/uploads ou "
-"utilisez une URL absolue accessible."
+"Fichier local introuvable dans uploads. Copiez les médias dans wp-"
+"content/uploads ou utilisez une URL absolue accessible."
 
 #: includes/class-attachment-writer.php:56
 msgid "Local file not found."
@@ -816,16 +848,20 @@ msgid "Map CSV columns"
 msgstr "Associer les colonnes CSV"
 
 #: admin/class-admin.php:808
-msgid "Match each CSV column to a WordPress media field. Ignore columns you do not need."
-msgstr "Associez chaque colonne CSV à un champ média WordPress. Ignorez les colonnes inutiles."
+msgid ""
+"Match each CSV column to a WordPress media field. Ignore columns you do not "
+"need."
+msgstr ""
+"Associez chaque colonne CSV à un champ média WordPress. Ignorez les colonnes"
+" inutiles."
 
 #: admin/class-admin.php:709
 msgid ""
-"Match existing attachments and refresh trusted fields like alt text, title, caption, "
-"and description."
+"Match existing attachments and refresh trusted fields like alt text, title, "
+"caption, and description."
 msgstr ""
-"Faites correspondre les pièces jointes existantes et actualisez des champs fiables "
-"comme le texte alternatif, le titre, la légende et la description."
+"Faites correspondre les pièces jointes existantes et actualisez des champs "
+"fiables comme le texte alternatif, le titre, la légende et la description."
 
 #: admin/class-admin.php:914
 msgid "Match existing media + refresh metadata"
@@ -839,11 +875,11 @@ msgstr "Pièce jointe existante correspondante (ID %d)"
 #: includes/class-attachment-writer.php:411
 #, php-format, python-format
 msgid ""
-"Matched the same attachment ID from the CSV/source (ID %d). File content was not "
-"downloaded again."
+"Matched the same attachment ID from the CSV/source (ID %d). File content was"
+" not downloaded again."
 msgstr ""
-"Le même ID de pièce jointe a été trouvé dans le CSV/la source (ID %d). Le contenu du "
-"fichier n’a pas été téléchargé à nouveau."
+"Le même ID de pièce jointe a été trouvé dans le CSV/la source (ID %d). Le "
+"contenu du fichier n’a pas été téléchargé à nouveau."
 
 #: includes/class-attachment-writer.php:153
 msgid "Media"
@@ -871,11 +907,11 @@ msgstr "Mixte"
 
 #: admin/class-admin.php:446
 msgid ""
-"Need controlled updates for media that already exists in the library? That workflow "
-"lives in Pro."
+"Need controlled updates for media that already exists in the library? That "
+"workflow lives in Pro."
 msgstr ""
-"Besoin de mises à jour contrôlées pour des médias déjà présents dans la bibliothèque ? "
-"Ce flux est disponible dans Pro."
+"Besoin de mises à jour contrôlées pour des médias déjà présents dans la "
+"bibliothèque ? Ce flux est disponible dans Pro."
 
 #: admin/class-admin.php:763
 msgid "Need to update media already in your library?"
@@ -883,12 +919,12 @@ msgstr "Besoin de mettre à jour des médias déjà présents dans votre bibliot
 
 #: admin/class-admin.php:519
 msgid ""
-"Need to update those items instead? Pro can update selected metadata or replace "
-"existing files while keeping the attachment record intact."
+"Need to update those items instead? Pro can update selected metadata or "
+"replace existing files while keeping the attachment record intact."
 msgstr ""
-"Besoin de mettre à jour ces éléments ? Pro peut mettre à jour les métadonnées "
-"sélectionnées ou remplacer des fichiers existants tout en conservant l’enregistrement "
-"de la pièce jointe."
+"Besoin de mettre à jour ces éléments ? Pro peut mettre à jour les "
+"métadonnées sélectionnées ou remplacer des fichiers existants tout en "
+"conservant l’enregistrement de la pièce jointe."
 
 #: admin/class-admin.php:480
 msgid "Needs attention"
@@ -904,11 +940,11 @@ msgstr "Erreur réseau. Nouvelle tentative..."
 
 #: includes/class-importer.php:1152
 msgid ""
-"No existing media matched the selected criteria, and the row does not include source "
-"data for a new import."
+"No existing media matched the selected criteria, and the row does not "
+"include source data for a new import."
 msgstr ""
-"Aucun média existant ne correspond aux critères sélectionnés et la ligne n'inclut pas "
-"les données source pour une nouvelle importation."
+"Aucun média existant ne correspond aux critères sélectionnés et la ligne "
+"n'inclut pas les données source pour une nouvelle importation."
 
 #: includes/class-importer.php:133 includes/class-importer.php:448
 msgid "No file uploaded."
@@ -916,19 +952,20 @@ msgstr "Aucun fichier téléchargé."
 
 #: admin/class-admin.php:447 includes/class-importer.php:33
 msgid ""
-"No importable media rows were found. The CSV may only contain headers, or your export "
-"filters may have matched no media items."
+"No importable media rows were found. The CSV may only contain headers, or "
+"your export filters may have matched no media items."
 msgstr ""
-"Aucune ligne de média importable n’a été trouvée. Le CSV peut ne contenir que des en-"
-"têtes, ou vos filtres d’exportation peuvent n’avoir trouvé aucun média."
+"Aucune ligne de média importable n’a été trouvée. Le CSV peut ne contenir "
+"que des en-têtes, ou vos filtres d’exportation peuvent n’avoir trouvé aucun "
+"média."
 
 #: admin/class-admin.php:223
 msgid ""
-"No media matched the selected export filters. Try exporting All Media or clearing "
-"date/attachment filters."
+"No media matched the selected export filters. Try exporting All Media or "
+"clearing date/attachment filters."
 msgstr ""
-"Aucun média ne correspond aux filtres d’exportation sélectionnés. Essayez d’exporter "
-"Tous les médias ou de supprimer les filtres de date/pièce jointe."
+"Aucun média ne correspond aux filtres d’exportation sélectionnés. Essayez "
+"d’exporter Tous les médias ou de supprimer les filtres de date/pièce jointe."
 
 #: admin/class-admin.php:510
 msgid "Not provided"
@@ -936,25 +973,27 @@ msgstr "Non fourni"
 
 #: includes/class-importer.php:44
 msgid ""
-"Only source columns were detected. Media metadata fields will not be updated from this "
-"CSV."
+"Only source columns were detected. Media metadata fields will not be updated"
+" from this CSV."
 msgstr ""
-"Seules les colonnes sources ont été détectées. Les champs de métadonnées multimédia ne "
-"seront pas mis à jour à partir de ce CSV."
+"Seules les colonnes sources ont été détectées. Les champs de métadonnées "
+"multimédia ne seront pas mis à jour à partir de ce CSV."
 
 #: admin/class-admin.php:482
-msgid "Only the first %1$s of %2$s rows were checked. Counts are not totals for the whole CSV."
+msgid ""
+"Only the first %1$s of %2$s rows were checked. Counts are not totals for the"
+" whole CSV."
 msgstr ""
 "Seules les %1$s premières lignes sur %2$s ont été vérifiées. Ces nombres ne "
 "représentent pas la totalité du CSV."
 
 #: admin/class-admin.php:751
 msgid ""
-"Optional Destination URL stores a click-through link for new media; galleries need "
-"separate support to use it."
+"Optional Destination URL stores a click-through link for new media; "
+"galleries need separate support to use it."
 msgstr ""
-"L’URL de destination facultative enregistre un lien pour les nouveaux médias ; les "
-"galeries doivent être compatibles pour l’utiliser."
+"L’URL de destination facultative enregistre un lien pour les nouveaux médias"
+" ; les galeries doivent être compatibles pour l’utiliser."
 
 #: admin/class-admin.php:870
 msgid "Package"
@@ -962,7 +1001,7 @@ msgstr "Forfait"
 
 #: includes/class-importer.php:31
 msgid "Pipe (|)"
-msgstr "Tuyau (|)"
+msgstr "Barre verticale (|)"
 
 #: admin/class-admin.php:442
 msgid "Please select a CSV file."
@@ -985,10 +1024,12 @@ msgid "Pre-import check (sample)"
 msgstr "Vérification avant importation (échantillon)"
 
 #: admin/class-admin.php:484
-msgid "Pre-import check was unavailable. CSV validation and importing are unaffected."
+msgid ""
+"Pre-import check was unavailable. CSV validation and importing are "
+"unaffected."
 msgstr ""
-"La vérification préalable n’était pas disponible. La validation du CSV et l’importation"
-" restent possibles."
+"La vérification préalable n’était pas disponible. La validation du CSV et "
+"l’importation restent possibles."
 
 #: admin/class-admin.php:430
 msgid "Preview before import"
@@ -1024,11 +1065,11 @@ msgstr "Processing des lignes multimédias..."
 
 #: admin/class-admin.php:692
 msgid ""
-"Quick option for the standard CSV export. Custom column selection below takes "
-"precedence when enabled."
+"Quick option for the standard CSV export. Custom column selection below "
+"takes precedence when enabled."
 msgstr ""
-"Option rapide pour l’exportation CSV standard. La sélection personnalisée des colonnes "
-"ci-dessous est prioritaire lorsqu’elle est activée."
+"Option rapide pour l’exportation CSV standard. La sélection personnalisée "
+"des colonnes ci-dessous est prioritaire lorsqu’elle est activée."
 
 #: admin/class-admin.php:1101
 msgid "Rate 5 stars"
@@ -1040,14 +1081,15 @@ msgstr "Colonnes reconnues"
 
 #: admin/class-admin.php:920
 msgid ""
-"Refresh only the fields you trust, or replace an outdated file while keeping the "
-"attachment record intact."
+"Refresh only the fields you trust, or replace an outdated file while keeping"
+" the attachment record intact."
 msgstr ""
-"Actualisez uniquement les champs auxquels vous faites confiance, ou remplacez un "
-"fichier obsolète tout en conservant intact l’enregistrement de la pièce jointe."
+"Actualisez uniquement les champs auxquels vous faites confiance, ou "
+"remplacez un fichier obsolète tout en conservant intact l’enregistrement de "
+"la pièce jointe."
 
-#: admin/class-admin.php:506 admin/class-admin.php:708 includes/class-exporter.php:28
-#: includes/class-importer.php:36
+#: admin/class-admin.php:506 admin/class-admin.php:708
+#: includes/class-exporter.php:28 includes/class-importer.php:36
 msgid "Relative Path"
 msgstr "Relative Path"
 
@@ -1073,20 +1115,20 @@ msgstr "Remplacez les fichiers en toute sécurité et consultez l’historique"
 
 #: admin/class-admin.php:965
 msgid ""
-"Replace files, convert supported images, and use restore points so heavier media-"
-"library changes are easier to review and recover."
+"Replace files, convert supported images, and use restore points so heavier "
+"media-library changes are easier to review and recover."
 msgstr ""
-"Remplacez des fichiers, convertissez les images compatibles et utilisez des points de "
-"restauration pour faciliter la vérification et la récupération des changements "
-"importants."
+"Remplacez des fichiers, convertissez les images compatibles et utilisez des "
+"points de restauration pour faciliter la vérification et la récupération des"
+" changements importants."
 
 #: admin/class-admin.php:721
 msgid ""
-"Replace outdated media more carefully and keep a record of what happened during heavier"
-" runs."
+"Replace outdated media more carefully and keep a record of what happened "
+"during heavier runs."
 msgstr ""
-"Remplacez les médias obsolètes plus prudemment et conservez une trace de ce qui s’est "
-"passé pendant les exécutions plus lourdes."
+"Remplacez les médias obsolètes plus prudemment et conservez une trace de ce "
+"qui s’est passé pendant les exécutions plus lourdes."
 
 #: includes/class-attachment-writer.php:386
 #, python-format
@@ -1098,10 +1140,12 @@ msgid "Reusable import profiles"
 msgstr "Profils d’importation réutilisables"
 
 #: admin/class-admin.php:713
-msgid "Reuse export and import setups without rebuilding the same workflow every time."
+msgid ""
+"Reuse export and import setups without rebuilding the same workflow every "
+"time."
 msgstr ""
-"Réutilisez les configurations d’exportation et d’importation sans reconstruire le même "
-"flux à chaque fois."
+"Réutilisez les configurations d’exportation et d’importation sans "
+"reconstruire le même flux à chaque fois."
 
 #: admin/class-admin.php:487 admin/class-admin.php:1025
 msgid "Review the file before starting the import."
@@ -1121,11 +1165,12 @@ msgstr "Ligne %s"
 
 #: includes/class-importer.php:1021
 msgid ""
-"Row is missing Absolute URL and Relative Path, and it does not provide a usable "
-"Attachment ID or Filename match."
+"Row is missing Absolute URL and Relative Path, and it does not provide a "
+"usable Attachment ID or Filename match."
 msgstr ""
-"Il manque une URL absolue et un chemin relatif dans la ligne, et elle ne fournit pas "
-"d'ID de pièce jointe ou de correspondance de nom de fichier utilisable."
+"Il manque une URL absolue et un chemin relatif dans la ligne, et elle ne "
+"fournit pas d'ID de pièce jointe ou de correspondance de nom de fichier "
+"utilisable."
 
 #: admin/class-admin.php:478
 msgid "Rows checked"
@@ -1160,21 +1205,27 @@ msgid "Run Background Import"
 msgstr "Lancer l’importation en arrière-plan"
 
 #: admin/class-admin.php:717
-msgid "Run workflows from trusted CSV sources without manually uploading a file every time."
+msgid ""
+"Run workflows from trusted CSV sources without manually uploading a file "
+"every time."
 msgstr ""
-"Exécutez des flux à partir de sources CSV fiables sans téléverser manuellement un "
-"fichier à chaque fois."
+"Exécutez des flux à partir de sources CSV fiables sans téléverser "
+"manuellement un fichier à chaque fois."
 
-#: includes/class-svg-import-validator.php:94 includes/class-svg-import-validator.php:102
-#: includes/class-svg-import-validator.php:106 includes/class-svg-import-validator.php:123
+#: includes/class-svg-import-validator.php:94
+#: includes/class-svg-import-validator.php:102
+#: includes/class-svg-import-validator.php:106
+#: includes/class-svg-import-validator.php:123
 msgid "SVG file contains potentially unsafe content."
 msgstr "Le fichier SVG contient du contenu potentiellement dangereux."
 
-#: includes/class-svg-import-validator.php:81 includes/class-svg-import-validator.php:86
+#: includes/class-svg-import-validator.php:81
+#: includes/class-svg-import-validator.php:86
 msgid "SVG file could not be read."
 msgstr "Le fichier SVG n’a pas pu être lu."
 
-#: includes/class-svg-import-validator.php:115 includes/class-svg-import-validator.php:133
+#: includes/class-svg-import-validator.php:115
+#: includes/class-svg-import-validator.php:133
 #: includes/class-svg-import-validator.php:155
 msgid "SVG file does not contain valid SVG markup."
 msgstr "Le fichier SVG ne contient pas de balisage SVG valide."
@@ -1185,23 +1236,25 @@ msgstr "Le fichier SVG est vide."
 
 #: includes/class-config.php:52
 msgid ""
-"SVG files can contain active content. Leave this off unless you need SVGs. When "
-"enabled, every SVG is sanitized before import, and files that cannot be safely "
-"sanitized are rejected."
+"SVG files can contain active content. Leave this off unless you need SVGs. "
+"When enabled, every SVG is sanitized before import, and files that cannot be"
+" safely sanitized are rejected."
 msgstr ""
-"Les fichiers SVG peuvent contenir du contenu actif. Laissez cette option désactivée "
-"sauf si vous avez besoin de fichiers SVG. Lorsqu’elle est activée, chaque SVG est "
-"assaini avant l’import et les fichiers qui ne peuvent pas être assainis en toute "
-"sécurité sont rejetés."
+"Les fichiers SVG peuvent contenir du contenu actif. Laissez cette option "
+"désactivée sauf si vous avez besoin de fichiers SVG. Lorsqu’elle est "
+"activée, chaque SVG est assaini avant l’import et les fichiers qui ne "
+"peuvent pas être assainis en toute sécurité sont rejetés."
 
 msgid "SVG imports are disabled."
 msgstr "Les imports SVG sont désactivés."
 
 #: includes/class-svg-import-validator.php:70
-msgid "SVG imports are disabled. Enable \"Allow sanitized SVG imports\" to import SVG files."
+msgid ""
+"SVG imports are disabled. Enable \"Allow sanitized SVG imports\" to import "
+"SVG files."
 msgstr ""
-"Les imports SVG sont désactivés. Activez « Autoriser les imports SVG assainis » pour "
-"importer des fichiers SVG."
+"Les imports SVG sont désactivés. Activez « Autoriser les imports SVG "
+"assainis » pour importer des fichiers SVG."
 
 #: admin/class-admin.php:493
 msgid "Sample rows"
@@ -1213,19 +1266,20 @@ msgstr "Enregistrer la configuration d'exportation actuelle en tant que profil"
 
 #: admin/class-admin.php:910
 msgid ""
-"Save repeatable remote CSV, server-file, mapping, and background import settings for "
-"future runs."
+"Save repeatable remote CSV, server-file, mapping, and background import "
+"settings for future runs."
 msgstr ""
-"Enregistrez des paramètres réutilisables de CSV distant, de fichier serveur, de mappage"
-" et d’importation en arrière-plan pour de futures exécutions."
+"Enregistrez des paramètres réutilisables de CSV distant, de fichier serveur,"
+" de mappage et d’importation en arrière-plan pour de futures exécutions."
 
 #: admin/class-admin.php:969
 msgid ""
-"Save reusable profiles and run larger or repeatable export/import workflows without "
-"rebuilding the same setup every time."
+"Save reusable profiles and run larger or repeatable export/import workflows "
+"without rebuilding the same setup every time."
 msgstr ""
-"Enregistrez des profils réutilisables et exécutez des flux d’export/import plus "
-"importants ou répétables sans recréer la même configuration à chaque fois."
+"Enregistrez des profils réutilisables et exécutez des flux d’export/import "
+"plus importants ou répétables sans recréer la même configuration à chaque "
+"fois."
 
 #: admin/class-admin.php:842
 msgid "Saved export profile"
@@ -1265,14 +1319,14 @@ msgstr "Sélectionnez un profil d'exportation"
 
 #: admin/class-admin.php:703
 msgid ""
-"Select the columns to include, then enable “Use my selected columns”. Leave it off for "
-"the original eight-column CSV. File size is in bytes; dimensions may be blank for non-"
-"image files."
+"Select the columns to include, then enable “Use my selected columns”. Leave "
+"it off for the original eight-column CSV. File size is in bytes; dimensions "
+"may be blank for non-image files."
 msgstr ""
-"Choisissez les colonnes à inclure, puis activez « Utiliser mes colonnes sélectionnées "
-"». Laissez cette option désactivée pour conserver les huit colonnes du CSV d’origine. "
-"La taille est en octets ; les dimensions peuvent être vides pour les fichiers autres "
-"que des images."
+"Choisissez les colonnes à inclure, puis activez « Utiliser mes colonnes "
+"sélectionnées ». Laissez cette option désactivée pour conserver les huit "
+"colonnes du CSV d’origine. La taille est en octets ; les dimensions peuvent "
+"être vides pour les fichiers autres que des images."
 
 #: admin/class-admin.php:919
 msgid "Selective metadata refresh + file replacement"
@@ -1307,11 +1361,11 @@ msgstr "Source répétée dans l’échantillon CSV."
 
 #: includes/class-config.php:45
 msgid ""
-"Speed up imports by skipping thumbnail generation. Turn this on if you plan to "
-"regenerate thumbnails later."
+"Speed up imports by skipping thumbnail generation. Turn this on if you plan "
+"to regenerate thumbnails later."
 msgstr ""
-"Accélérez les importations en ignorant la génération de vignettes. Activez cette option"
-" si vous prévoyez de régénérer les vignettes plus tard."
+"Accélérez les importations en ignorant la génération de vignettes. Activez "
+"cette option si vous prévoyez de régénérer les vignettes plus tard."
 
 #: admin/class-admin.php:815
 msgid "Start Import"
@@ -1336,8 +1390,8 @@ msgstr "Arrêt du processus..."
 #: includes/class-filesystem.php:298
 msgid "Streaming file access requires the direct WordPress filesystem method."
 msgstr ""
-"L’accès aux fichiers en flux nécessite la méthode directe du système de fichiers "
-"WordPress."
+"L’accès aux fichiers en flux nécessite la méthode directe du système de "
+"fichiers WordPress."
 
 msgid "Sugerencias"
 msgstr "Suggestions"
@@ -1374,27 +1428,28 @@ msgstr "Fichier temporaire introuvable. Veuillez télécharger à nouveau le CSV
 #: includes/class-temp-file-manager.php:152
 msgid "Temporary import metadata could not be read. Please upload the CSV again."
 msgstr ""
-"Impossible de lire les métadonnées temporaires d’importation. Téléversez de nouveau le "
-"CSV."
+"Impossible de lire les métadonnées temporaires d’importation. Téléversez de "
+"nouveau le CSV."
 
 #: includes/class-temp-file-manager.php:239
 msgid "Temporary import metadata could not be rebuilt. Please upload the CSV again."
 msgstr ""
-"Impossible de reconstruire les métadonnées temporaires d’importation. Téléversez de "
-"nouveau le CSV."
+"Impossible de reconstruire les métadonnées temporaires d’importation. "
+"Téléversez de nouveau le CSV."
 
-#: includes/class-temp-file-manager.php:217 includes/class-temp-file-manager.php:222
+#: includes/class-temp-file-manager.php:217
+#: includes/class-temp-file-manager.php:222
 #: includes/class-temp-file-manager.php:234
 msgid "Temporary import metadata is invalid. Please upload the CSV again."
 msgstr ""
-"Les métadonnées d'importation temporaire ne sont pas valides. Veuillez télécharger à "
-"nouveau le CSV."
+"Les métadonnées d'importation temporaire ne sont pas valides. Veuillez "
+"télécharger à nouveau le CSV."
 
 #: includes/class-temp-file-manager.php:147
 msgid "Temporary import metadata not found. Please upload the CSV again."
 msgstr ""
-"Métadonnées d'importation temporaire introuvables. Veuillez télécharger à nouveau le "
-"CSV."
+"Métadonnées d'importation temporaire introuvables. Veuillez télécharger à "
+"nouveau le CSV."
 
 #: admin/class-admin.php:522
 msgid "That controlled update workflow is available in Export/Import Media Pro."
@@ -1414,11 +1469,12 @@ msgstr "Le fichier CSV est vide."
 
 #: includes/class-importer.php:27
 msgid ""
-"The CSV has headers but no data rows to import. Export or upload a CSV with at least "
-"one media row below the header."
+"The CSV has headers but no data rows to import. Export or upload a CSV with "
+"at least one media row below the header."
 msgstr ""
-"Le CSV contient des en-têtes, mais aucune ligne de données à importer. Exportez ou "
-"téléversez un CSV avec au moins une ligne de média sous l’en-tête."
+"Le CSV contient des en-têtes, mais aucune ligne de données à importer. "
+"Exportez ou téléversez un CSV avec au moins une ligne de média sous l’en-"
+"tête."
 
 #: includes/class-importer.php:25
 msgid "The CSV is empty."
@@ -1428,13 +1484,16 @@ msgstr "Le CSV est vide."
 msgid "The CSV row could not be written."
 msgstr "Impossible d’écrire la ligne CSV."
 
-#: includes/class-attachment-writer.php:1165 includes/class-attachment-writer.php:1268
+#: includes/class-attachment-writer.php:1165
+#: includes/class-attachment-writer.php:1268
 msgid "The SVG file could not be copied into uploads."
 msgstr "Le fichier SVG n’a pas pu être copié dans les téléversements."
 
 #: includes/class-importer.php:1328
 msgid "The URL points to this local uploads folder, but the file is missing on disk."
-msgstr "L’URL pointe vers ce dossier uploads local, mais le fichier est absent du disque."
+msgstr ""
+"L’URL pointe vers ce dossier uploads local, mais le fichier est absent du "
+"disque."
 
 #: includes/class-filesystem.php:90
 msgid "The appended file data could not be flushed to disk."
@@ -1518,54 +1577,59 @@ msgstr "Impossible de repositionner le flux du fichier."
 
 #: admin/class-admin.php:428
 msgid ""
-"The free plugin stays focused on straightforward CSV export/import with preview and "
-"duplicate prevention. Pro adds reusable profiles, background workflows, and controlled "
-"rules for matching and updating existing media."
+"The free plugin stays focused on straightforward CSV export/import with "
+"preview and duplicate prevention. Pro adds reusable profiles, background "
+"workflows, and controlled rules for matching and updating existing media."
 msgstr ""
-"Le plugin gratuit reste axé sur une exportation/importation CSV directe avec "
-"prévisualisation et prévention des doublons. Pro ajoute des profils réutilisables, des "
-"flux en arrière-plan et des règles contrôlées pour faire correspondre et mettre à jour "
-"des médias existants."
+"Le plugin gratuit reste axé sur une exportation/importation CSV directe avec"
+" prévisualisation et prévention des doublons. Pro ajoute des profils "
+"réutilisables, des flux en arrière-plan et des règles contrôlées pour faire "
+"correspondre et mettre à jour des médias existants."
 
 #: admin/class-admin.php:944
 msgid ""
-"The free plugin stays intentionally focused on clean one-off CSV import and export. Pro"
-" adds controlled matching against existing attachments, rollback restore points before "
-"imports, image conversion to WebP or AVIF where supported, safer replace-file "
-"workflows, and reusable setups for larger libraries."
+"The free plugin stays intentionally focused on clean one-off CSV import and "
+"export. Pro adds controlled matching against existing attachments, rollback "
+"restore points before imports, image conversion to WebP or AVIF where "
+"supported, safer replace-file workflows, and reusable setups for larger "
+"libraries."
 msgstr ""
-"L’extension gratuite reste volontairement centrée sur les imports et exports CSV "
-"ponctuels et propres. Pro ajoute la correspondance contrôlée avec les pièces jointes "
-"existantes, des points de restauration avant import, la conversion d’images en WebP ou "
-"AVIF lorsque l’environnement le permet, des flux de remplacement de fichiers plus sûrs "
-"et des configurations réutilisables pour les grandes médiathèques."
+"L’extension gratuite reste volontairement centrée sur les imports et exports"
+" CSV ponctuels et propres. Pro ajoute la correspondance contrôlée avec les "
+"pièces jointes existantes, des points de restauration avant import, la "
+"conversion d’images en WebP ou AVIF lorsque l’environnement le permet, des "
+"flux de remplacement de fichiers plus sûrs et des configurations "
+"réutilisables pour les grandes médiathèques."
 
 #: admin/class-admin.php:692
 msgid ""
-"The free plugin stays intentionally focused on clean one-off CSV import and export. Pro"
-" adds controlled matching against existing attachments, selective metadata refreshes, "
-"safer replace-file workflows, and reusable setups for larger libraries."
+"The free plugin stays intentionally focused on clean one-off CSV import and "
+"export. Pro adds controlled matching against existing attachments, selective"
+" metadata refreshes, safer replace-file workflows, and reusable setups for "
+"larger libraries."
 msgstr ""
-"Le plugin gratuit reste volontairement axé sur des importations et exportations CSV "
-"ponctuelles et propres. Pro ajoute un rapprochement contrôlé avec les pièces jointes "
-"existantes, des actualisations sélectives des métadonnées, des flux plus sûrs pour "
-"remplacer des fichiers et des configurations réutilisables pour des bibliothèques plus "
-"importantes."
+"Le plugin gratuit reste volontairement axé sur des importations et "
+"exportations CSV ponctuelles et propres. Pro ajoute un rapprochement "
+"contrôlé avec les pièces jointes existantes, des actualisations sélectives "
+"des métadonnées, des flux plus sûrs pour remplacer des fichiers et des "
+"configurations réutilisables pour des bibliothèques plus importantes."
 
 #: admin/class-admin.php:730
 msgid ""
-"The free version stays clean on purpose. Pro adds a few stronger tools when you need "
-"controlled updates, repeatable workflows, and more operational confidence."
+"The free version stays clean on purpose. Pro adds a few stronger tools when "
+"you need controlled updates, repeatable workflows, and more operational "
+"confidence."
 msgstr ""
-"La version gratuite reste volontairement simple. Pro ajoute quelques outils plus "
-"puissants lorsque vous avez besoin de mises à jour contrôlées, de flux répétables et "
-"d’une plus grande confiance opérationnelle."
+"La version gratuite reste volontairement simple. Pro ajoute quelques outils "
+"plus puissants lorsque vous avez besoin de mises à jour contrôlées, de flux "
+"répétables et d’une plus grande confiance opérationnelle."
 
 #: includes/class-importer.php:2052
 msgid "The remote file could not be downloaded."
 msgstr "Impossible de télécharger le fichier distant."
 
-#: includes/class-attachment-writer.php:594 includes/class-attachment-writer.php:603
+#: includes/class-attachment-writer.php:594
+#: includes/class-attachment-writer.php:603
 msgid "The replacement file could not be copied into uploads."
 msgstr "Le fichier de remplacement n'a pas pu être copié dans les téléchargements."
 
@@ -1575,11 +1639,11 @@ msgstr "Le fichier source de remplacement est manquant."
 
 #: includes/class-importer.php:28
 msgid ""
-"The selected file is a ZIP archive. The simple import tool expects a plain CSV file, "
-"not a ZIP or export bundle."
+"The selected file is a ZIP archive. The simple import tool expects a plain "
+"CSV file, not a ZIP or export bundle."
 msgstr ""
-"Le fichier sélectionné est une archive ZIP. L’outil d’importation simple attend un "
-"fichier CSV brut, pas un ZIP ni un bundle d’exportation."
+"Le fichier sélectionné est une archive ZIP. L’outil d’importation simple "
+"attend un fichier CSV brut, pas un ZIP ni un bundle d’exportation."
 
 #: includes/class-importer.php:449
 msgid "The server temporary upload folder is missing."
@@ -1610,36 +1674,43 @@ msgid "The uploaded file was only partially uploaded."
 msgstr "Le fichier n’a été téléversé que partiellement."
 
 #: admin/class-admin.php:473
-msgid "These CSV headers are not recognized automatically. Assign a source column to continue."
+msgid ""
+"These CSV headers are not recognized automatically. Assign a source column "
+"to continue."
 msgstr ""
-"Ces en-têtes CSV ne sont pas reconnus automatiquement. Associez une colonne source pour"
-" continuer."
+"Ces en-têtes CSV ne sont pas reconnus automatiquement. Associez une colonne "
+"source pour continuer."
 
 #: includes/class-importer.php:41
 msgid ""
-"This CSV relies on Relative Path. Use Local Import Mode or make sure the referenced "
-"files already exist in uploads."
+"This CSV relies on Relative Path. Use Local Import Mode or make sure the "
+"referenced files already exist in uploads."
 msgstr ""
-"Ce CSV s'appuie sur Relative Path. Utilisez le mode d'importation locale ou assurez-"
-"vous que les fichiers référencés existent déjà dans les téléchargements."
+"Ce CSV s'appuie sur Relative Path. Utilisez le mode d'importation locale ou "
+"assurez-vous que les fichiers référencés existent déjà dans les "
+"téléchargements."
 
 #: includes/class-importer.php:1151
 msgid ""
-"This import action requires Absolute URL or Relative Path when no existing media match "
-"is found."
+"This import action requires Absolute URL or Relative Path when no existing "
+"media match is found."
 msgstr ""
-"Cette action d'importation nécessite une URL absolue ou un chemin relatif lorsqu'aucune"
-" correspondance multimédia existante n'est trouvée."
+"Cette action d'importation nécessite une URL absolue ou un chemin relatif "
+"lorsqu'aucune correspondance multimédia existante n'est trouvée."
 
 #: includes/class-importer.php:200
-msgid "This import has already started. Upload the CSV again to change its column mapping."
+msgid ""
+"This import has already started. Upload the CSV again to change its column "
+"mapping."
 msgstr ""
-"Cette importation a déjà commencé. Téléversez de nouveau le CSV pour modifier la "
-"correspondance des colonnes."
+"Cette importation a déjà commencé. Téléversez de nouveau le CSV pour "
+"modifier la correspondance des colonnes."
 
 #: includes/class-importer.php:260
 msgid "This import has already started. Upload the CSV again to preview it."
-msgstr "Cette importation a déjà commencé. Téléversez de nouveau le CSV pour le prévisualiser."
+msgstr ""
+"Cette importation a déjà commencé. Téléversez de nouveau le CSV pour le "
+"prévisualiser."
 
 #: admin/class-admin.php:427
 msgid "This premium workspace is available in Export/Import Media Pro."
@@ -1649,8 +1720,8 @@ msgstr "Cet espace de travail premium est disponible dans Export/Import Media Pr
 msgid "This row did not pass import validation."
 msgstr "Cette ligne n'a pas réussi la validation de l'importation."
 
-#: admin/class-admin.php:507 admin/class-admin.php:713 includes/class-exporter.php:48
-#: includes/class-importer.php:37
+#: admin/class-admin.php:507 admin/class-admin.php:713
+#: includes/class-exporter.php:48 includes/class-importer.php:37
 msgid "Title"
 msgstr "Titre"
 
@@ -1695,16 +1766,17 @@ msgstr "Passer à Pro"
 #: admin/class-admin.php:943
 msgid "Upgrade when you need to work with existing media, not just import new rows."
 msgstr ""
-"Passez à Pro lorsque vous devez travailler avec des médias existants, et pas seulement "
-"importer de nouvelles lignes."
+"Passez à Pro lorsque vous devez travailler avec des médias existants, et pas"
+" seulement importer de nouvelles lignes."
 
 #: admin/class-admin.php:745
 msgid ""
-"Upload a CSV, validate it first, review the preview, and import media in batches while "
-"the free workflow skips existing matches it detects."
+"Upload a CSV, validate it first, review the preview, and import media in "
+"batches while the free workflow skips existing matches it detects."
 msgstr ""
-"Téléversez un CSV, validez-le d’abord, examinez l’aperçu, puis importez les médias par "
-"lots pendant que le flux gratuit ignore les correspondances existantes qu’il détecte."
+"Téléversez un CSV, validez-le d’abord, examinez l’aperçu, puis importez les "
+"médias par lots pendant que le flux gratuit ignore les correspondances "
+"existantes qu’il détecte."
 
 #: admin/class-admin.php:700
 msgid "Use my selected columns"
@@ -1712,11 +1784,12 @@ msgstr "Utiliser mes colonnes sélectionnées"
 
 #: includes/class-config.php:31
 msgid ""
-"Use the \"Relative Path\" column to locate files that already exist in this site's "
-"uploads folder. No remote download is attempted."
+"Use the \"Relative Path\" column to locate files that already exist in this "
+"site's uploads folder. No remote download is attempted."
 msgstr ""
-"Utilisez la colonne \"Relative Path\" pour localiser les fichiers qui existent déjà "
-"dans le dossier uploads de ce site. Aucun téléchargement distant n’est tenté."
+"Utilisez la colonne \"Relative Path\" pour localiser les fichiers qui "
+"existent déjà dans le dossier uploads de ce site. Aucun téléchargement "
+"distant n’est tenté."
 
 #: admin/class-admin.php:659
 msgid "Useful for migrations, audits, and content cleanup."
@@ -1751,10 +1824,12 @@ msgid "View History"
 msgstr "Afficher l'historique"
 
 #: admin/class-admin.php:521
-msgid "Want to refresh alt text, title, caption, or description on media that already exists?"
+msgid ""
+"Want to refresh alt text, title, caption, or description on media that "
+"already exists?"
 msgstr ""
-"Vous souhaitez actualiser le texte alternatif, le titre, la légende ou la description "
-"de médias déjà existants ?"
+"Vous souhaitez actualiser le texte alternatif, le titre, la légende ou la "
+"description de médias déjà existants ?"
 
 #: admin/class-admin.php:465
 msgid "Warning"
@@ -1766,7 +1841,7 @@ msgstr "Avertissements"
 
 #: admin/class-admin.php:976
 msgid "When Free is not enough"
-msgstr "Quand Free ne suffit plus"
+msgstr "Quand la version gratuite ne suffit plus"
 
 #: admin/class-admin.php:717 includes/class-exporter.php:64
 msgid "Width (px)"
@@ -1780,7 +1855,8 @@ msgstr "WordPress n’a pas pu initialiser l’accès au système de fichiers."
 msgid "You do not have permission to dismiss this notice."
 msgstr "Vous n’avez pas l’autorisation de fermer cet avis."
 
-#: admin/class-admin.php:449 includes/class-importer.php:197 includes/class-importer.php:257
+#: admin/class-admin.php:449 includes/class-importer.php:197
+#: includes/class-importer.php:257
 msgid "You do not have permission to run this import."
 msgstr "Vous n'êtes pas autorisé à exécuter cette importation."
 
@@ -1800,7 +1876,989 @@ msgstr "à"
 msgid "unknown content"
 msgstr "contenu inconnu"
 
-
 #: QA maintenance
 msgid "The local replacement file could not be prepared."
 msgstr "Impossible de préparer le fichier local de remplacement."
+
+#: admin/class-setup.php
+msgid "Setup wizard"
+msgstr "Assistant de configuration"
+
+#: admin/class-setup.php
+msgid "Your goal"
+msgstr "Votre objectif"
+
+#: admin/class-setup.php
+msgid "Site analysis"
+msgstr "Analyse du site"
+
+#: admin/class-setup.php
+msgid "Your workflow"
+msgstr "Votre processus"
+
+#: admin/class-setup.php
+msgid "Discover Pro"
+msgstr "Découvrez Pro"
+
+#: admin/class-setup.php
+msgid "Ready to go"
+msgstr "Tout est prêt"
+
+#: admin/class-setup.php
+msgid "Choose what you want to do."
+msgstr "Choisissez ce que vous voulez faire."
+
+#: admin/class-setup.php
+msgid "Check your library and server."
+msgstr "Vérifiez votre bibliothèque et votre serveur."
+
+#: admin/class-setup.php
+msgid "Prepare your first operation."
+msgstr "Préparez votre première opération."
+
+#: admin/class-setup.php
+msgid "See what else is possible."
+msgstr "Découvrez les autres possibilités."
+
+#: admin/class-setup.php
+msgid "Open the right tool."
+msgstr "Ouvrez le bon outil."
+
+#: admin/class-setup.php
+msgid "Your WordPress media library, made easier."
+msgstr "Votre médiathèque WordPress, simplifiée."
+
+#: admin/class-setup.php
+msgid "Initial setup"
+msgstr "Configuration initiale"
+
+#: admin/class-setup.php
+msgid "GETTING STARTED"
+msgstr "PREMIERS PAS"
+
+#: admin/class-setup.php
+msgid "Setup progress"
+msgstr "Progression de la configuration"
+
+#: admin/class-setup.php
+msgid "Your media stays yours."
+msgstr "Vos médias restent à vous."
+
+#: admin/class-setup.php
+msgid "This assistant does not change files, send data or start an import."
+msgstr ""
+"Cet assistant ne modifie pas les fichiers, n’envoie pas de données et ne "
+"lance pas d’importation."
+
+#: admin/class-setup.php
+#, php-format
+msgid "STEP %1$d OF %2$d"
+msgstr "ÉTAPE %1$d SUR %2$d"
+
+#: admin/class-setup.php
+msgid "Welcome! What would you like to do?"
+msgstr "Bienvenue ! Que souhaitez-vous faire ?"
+
+#: admin/class-setup.php
+msgid "Let us prepare the right workflow for your media library in just a few steps."
+msgstr "Préparons le processus adapté à votre médiathèque en quelques étapes."
+
+#: admin/class-setup.php
+msgid "Export my media"
+msgstr "Exporter mes médias"
+
+#: admin/class-setup.php
+msgid "Create a CSV with URLs, paths and metadata."
+msgstr "Créez un CSV avec les URL, chemins et métadonnées."
+
+#: admin/class-setup.php
+msgid "Import new media"
+msgstr "Importer de nouveaux médias"
+
+#: admin/class-setup.php
+msgid "Add files from a CSV without unnecessary duplicates."
+msgstr "Ajoutez des fichiers depuis un CSV sans doublons inutiles."
+
+#: admin/class-setup.php
+msgid "Move to another WordPress site"
+msgstr "Migrer vers un autre site WordPress"
+
+#: admin/class-setup.php
+msgid "Prepare a source export or a destination import."
+msgstr "Préparez un export source ou un import de destination."
+
+#: admin/class-setup.php
+msgid "Explore the plugin"
+msgstr "Explorer l’extension"
+
+#: admin/class-setup.php
+msgid "Discover the tools before making changes."
+msgstr "Découvrez les outils avant toute modification."
+
+#: admin/class-setup.php
+msgid "Let us check your media library."
+msgstr "Vérifions votre médiathèque."
+
+#: admin/class-setup.php
+msgid ""
+"A quick, local check helps you understand your files and server limits "
+"before you start."
+msgstr ""
+"Une analyse locale rapide vous aide à comprendre vos fichiers et les limites"
+" du serveur."
+
+#: admin/class-setup.php
+msgid "Local, read-only analysis"
+msgstr "Analyse locale en lecture seule"
+
+#: admin/class-setup.php
+msgid ""
+"Count attachments, check image formats, sample local file sizes and inspect "
+"server limits. No full disk scan is performed."
+msgstr ""
+"Comptez les pièces jointes, vérifiez les formats, mesurez un échantillon et "
+"consultez les limites du serveur. Aucun scan complet du disque."
+
+#: admin/class-setup.php
+msgid "Analyze my site"
+msgstr "Analyser mon site"
+
+#: admin/class-setup.php
+msgid "Media attachments"
+msgstr "Pièces jointes multimédias"
+
+#: admin/class-setup.php
+msgid "Measured attached files"
+msgstr "Fichiers joints mesurés"
+
+#: admin/class-setup.php
+msgid "Unavailable"
+msgstr "Indisponible"
+
+#: admin/class-setup.php
+msgid "Free space on volume"
+msgstr "Espace libre du volume"
+
+#: admin/class-setup.php
+#, php-format
+msgid ""
+"Measured %1$s of %2$s attachments (up to 100 recent records). Thumbnails, "
+"unregistered files and remote storage are excluded. Volume free space is not"
+" your hosting account quota."
+msgstr ""
+"%1$s pièces jointes mesurées sur %2$s (100 entrées récentes maximum). "
+"Miniatures, fichiers non enregistrés et stockage distant exclus. L’espace "
+"libre du volume n’est pas le quota de votre hébergement."
+
+#: admin/class-setup.php
+#, php-format, python-format
+msgid ""
+"Rough size estimate: %s if the measured sample is representative. Actual "
+"usage may be very different."
+msgstr ""
+"Estimation approximative : %s si l’échantillon est représentatif. L’usage "
+"réel peut être très différent."
+
+#: admin/class-setup.php
+msgid "Image formats"
+msgstr "Formats d’image"
+
+#: admin/class-setup.php
+msgid "Server readiness"
+msgstr "État du serveur"
+
+#: admin/class-setup.php
+msgid "PHP memory"
+msgstr "Mémoire PHP"
+
+#: admin/class-setup.php
+msgid "Upload limit"
+msgstr "Limite de téléversement"
+
+#: admin/class-setup.php
+msgid "Available"
+msgstr "Disponible"
+
+#: admin/class-setup.php
+msgid "Not detected"
+msgstr "Non détecté"
+
+#: admin/class-setup.php
+msgid "Your library is empty. Importing new media may be the best starting point."
+msgstr ""
+"Votre médiathèque est vide. Importer de nouveaux médias peut être le "
+"meilleur point de départ."
+
+#: admin/class-setup.php
+msgid "Check again"
+msgstr "Vérifier à nouveau"
+
+#: admin/class-setup.php
+msgid "Prepare your first workflow."
+msgstr "Préparez votre premier processus."
+
+#: admin/class-setup.php
+msgid ""
+"We will preselect your choices in the main tool. You can still change them "
+"before running anything."
+msgstr ""
+"Nous présélectionnerons vos choix dans l’outil principal. Vous pourrez les "
+"modifier avant toute opération."
+
+#: admin/class-setup.php
+msgid "Which site is this?"
+msgstr "De quel site s’agit-il ?"
+
+#: admin/class-setup.php
+msgid "Source site — export CSV"
+msgstr "Site source — exporter le CSV"
+
+#: admin/class-setup.php
+msgid "Destination site — import CSV"
+msgstr "Site de destination — importer le CSV"
+
+#: admin/class-setup.php
+msgid ""
+"A CSV contains media data, not the files themselves. Keep source URLs "
+"reachable or copy the files to the destination uploads folder first."
+msgstr ""
+"Un CSV contient les données des médias, pas les fichiers. Gardez les URL "
+"source accessibles ou copiez d’abord les fichiers dans le dossier uploads de"
+" destination."
+
+#: admin/class-setup.php
+msgid "Export scope"
+msgstr "Périmètre de l’export"
+
+#: admin/class-setup.php
+msgid ""
+"The standard CSV includes URLs, relative paths, titles, alt text, captions "
+"and descriptions."
+msgstr ""
+"Le CSV standard contient URL, chemins relatifs, titres, textes alternatifs, "
+"légendes et descriptions."
+
+#: admin/class-setup.php
+msgid "Import source"
+msgstr "Source de l’import"
+
+#: admin/class-setup.php
+msgid "Download from media URLs"
+msgstr "Télécharger depuis les URL des médias"
+
+#: admin/class-setup.php
+msgid "Files already exist in this site’s uploads folder."
+msgstr "Les fichiers existent déjà dans le dossier uploads de ce site."
+
+#: admin/class-setup.php
+msgid ""
+"Start with small batches on shared hosting. Preview the CSV before importing"
+" and keep the browser tab open in Free."
+msgstr ""
+"Commencez avec de petits lots en hébergement partagé. Prévisualisez le CSV "
+"et gardez l’onglet ouvert avec la version gratuite."
+
+#: admin/class-setup.php
+msgid "No configuration required."
+msgstr "Aucune configuration nécessaire."
+
+#: admin/class-setup.php
+msgid ""
+"Explore export, CSV validation, column mapping and duplicate prevention in "
+"the main workspace."
+msgstr ""
+"Explorez l’export, la validation CSV, la correspondance des colonnes et la "
+"prévention des doublons dans l’espace principal."
+
+#: admin/class-setup.php
+msgid "You are ready to go!"
+msgstr "Tout est prêt !"
+
+#: admin/class-setup.php
+msgid "Your workflow is prepared. Nothing has been imported or changed yet."
+msgstr "Votre processus est prêt. Aucun fichier n’a été importé ni modifié."
+
+#: admin/class-setup.php
+msgid "Next: upload a CSV and review its preview."
+msgstr "Ensuite : téléversez un CSV et vérifiez son aperçu."
+
+#: admin/class-setup.php
+msgid "Next: review your export filters and download the CSV."
+msgstr "Ensuite : vérifiez les filtres et téléchargez le CSV."
+
+#: admin/class-setup.php
+msgid "Next: explore your media workspace."
+msgstr "Ensuite : explorez votre espace médias."
+
+#: admin/class-setup.php
+msgid "Back"
+msgstr "Retour"
+
+#: admin/class-setup.php
+msgid "Skip setup"
+msgstr "Ignorer la configuration"
+
+#: admin/class-setup.php
+msgid "Open my workspace"
+msgstr "Ouvrir mon espace de travail"
+
+#: admin/class-setup.php
+msgid "Continue with Free"
+msgstr "Continuer avec la version gratuite"
+
+#: admin/class-setup.php
+msgid "Continue"
+msgstr "Continuer"
+
+#: admin/class-setup.php
+msgid "Update existing media and selected metadata fields"
+msgstr "Mettre à jour les médias existants et les champs de métadonnées sélectionnés"
+
+#: admin/class-setup.php
+msgid "Replace files while keeping attachment IDs"
+msgstr "Remplacer les fichiers en conservant les ID des pièces jointes"
+
+#: admin/class-setup.php
+msgid "Restore points and rollback for supported operations"
+msgstr "Points de restauration et annulation des opérations prises en charge"
+
+#: admin/class-setup.php
+msgid "Background processing for larger jobs"
+msgstr "Traitement en arrière-plan pour les tâches volumineuses"
+
+#: admin/class-setup.php
+msgid "WebP and AVIF conversion where supported"
+msgstr "Conversion WebP et AVIF lorsque compatible"
+
+#: admin/class-setup.php
+msgid "Saved workflows, remote CSV sources and history"
+msgstr "Processus enregistrés, sources CSV distantes et historique"
+
+#: admin/class-setup.php
+msgid "Move larger libraries with background jobs and restore points."
+msgstr ""
+"Déplacez de grandes médiathèques avec des tâches en arrière-plan et des "
+"points de restauration."
+
+#: admin/class-setup.php
+msgid "Turn your CSV into a powerful way to update existing media and SEO metadata."
+msgstr ""
+"Transformez votre CSV en outil de mise à jour des médias existants et des "
+"métadonnées SEO."
+
+#: admin/class-setup.php
+msgid "Handle larger media jobs with more control and fewer repetitive steps."
+msgstr ""
+"Gérez de grands travaux médias avec plus de contrôle et moins de tâches "
+"répétitives."
+
+#: admin/class-setup.php
+msgid "More control. Less manual work."
+msgstr "Plus de contrôle. Moins de travail manuel."
+
+#: admin/class-setup.php
+msgid "One WordPress site"
+msgstr "Un site WordPress"
+
+#: admin/class-setup.php
+msgid "Get Personal Pro"
+msgstr "Obtenir Personal Pro"
+
+#: admin/class-setup.php
+msgid "Unlimited WordPress sites"
+msgstr "Sites WordPress illimités"
+
+#: admin/class-setup.php
+msgid "Get Agency Pro"
+msgstr "Obtenir Agency Pro"
+
+#: admin/class-setup.php
+msgid ""
+"365 days of updates and support. Manual renewal only. No recurring charges. "
+"7-day money-back guarantee."
+msgstr ""
+"365 jours de mises à jour et assistance. Renouvellement manuel uniquement. "
+"Aucun prélèvement récurrent. Garantie de remboursement de 7 jours."
+
+#: admin/class-setup.php
+msgid "Compare Free and Pro"
+msgstr "Comparer la version gratuite et Pro"
+
+#: admin/class-setup.php
+msgid ""
+"Free remains fully available for CSV exports and new media imports. "
+"Upgrading is optional."
+msgstr ""
+"La version gratuite reste disponible pour exporter des CSV et importer de "
+"nouveaux médias. La mise à niveau est facultative."
+
+#: admin/class-setup.php
+msgid "Optional scheduled automations"
+msgstr "Automatisations planifiées facultatives"
+
+#: admin/class-setup.php
+msgid "Priority email support"
+msgstr "Assistance prioritaire par e-mail"
+
+msgid "Export is temporarily unavailable."
+msgstr "L’exportation est temporairement indisponible."
+
+msgid "Need help?"
+msgstr "Besoin d’aide ?"
+
+msgid "Visit CalliopeWP"
+msgstr "Visiter CalliopeWP"
+
+msgid ""
+"Choose your filters now. You can download your CSV at the end or open the "
+"main tool to continue."
+msgstr ""
+"Choisissez vos filtres. À la fin, vous pourrez télécharger votre CSV ou "
+"ouvrir l’outil principal pour continuer."
+
+msgid "Start date"
+msgstr "Date de début"
+
+msgid "End date"
+msgstr "Date de fin"
+
+msgid "The end date must be on or after the start date."
+msgstr "La date de fin doit être égale ou postérieure à la date de début."
+
+msgid "Your export selection"
+msgstr "Votre sélection d’exportation"
+
+msgid ""
+"Download your filtered CSV and import it on the destination WordPress site. "
+"The CSV contains media URLs and metadata, not the binary files."
+msgstr ""
+"Téléchargez votre CSV filtré et importez-le sur le site WordPress de "
+"destination. Le CSV contient les URL et métadonnées des médias, pas les "
+"fichiers eux-mêmes."
+
+msgid "No media match these filters. Go back to change your selection."
+msgstr ""
+"Aucun média ne correspond à ces filtres. Revenez en arrière pour modifier "
+"votre sélection."
+
+msgid "Download CSV"
+msgstr "Télécharger le CSV"
+
+msgid "Specific file formats (optional)"
+msgstr "Formats de fichiers spécifiques (facultatif)"
+
+msgid ""
+"Select one or more formats to include only matching media in the CSV. These "
+"selections override the media type above."
+msgstr ""
+"Sélectionnez un ou plusieurs formats pour n’inclure que les médias "
+"correspondants dans le CSV. Cette sélection prévaut sur le type de média ci-"
+"dessus."
+
+msgid ""
+"Choose how to import. At the end you can upload your CSV, preview it and "
+"start the import."
+msgstr ""
+"Choisissez comment importer. À la fin, vous pourrez charger votre CSV, le "
+"prévisualiser et lancer l’importation."
+
+msgid "Detected file formats"
+msgstr "Formats de fichiers détectés"
+
+msgid ""
+"Edit existing media in bulk instead of opening files one by one. Replace "
+"images without losing their attachment IDs, and use supported restore points"
+" before risky changes."
+msgstr ""
+"Modifiez les médias existants en masse plutôt que fichier par fichier. "
+"Remplacez les images sans perdre leurs identifiants et utilisez les points "
+"de restauration compatibles avant les modifications risquées."
+
+msgid "Export CSV and import new media"
+msgstr "Exporter le CSV et importer de nouveaux médias"
+
+msgid "Get all Pro tools from US$19"
+msgstr "Tous les outils Pro à partir de 19 $ US"
+
+msgid "Import your CSV"
+msgstr "Importez votre CSV"
+
+msgid "Included"
+msgstr "Inclus"
+
+msgid "Make every media task easier with Pro."
+msgstr "Simplifiez chaque tâche multimédia avec Pro."
+
+msgid "No files of this media type were found in your library."
+msgstr "Aucun fichier de ce type n’a été trouvé dans votre bibliothèque."
+
+msgid "Not included"
+msgstr "Non inclus"
+
+msgid "One upgrade, many hours saved."
+msgstr "Une mise à niveau, de nombreuses heures gagnées."
+
+msgid ""
+"Only formats found in your library are listed. Leave all unchecked to export"
+" every format in the selected media type."
+msgstr ""
+"Seuls les formats présents dans votre bibliothèque sont affichés. Ne cochez "
+"rien pour exporter tous les formats du type de média sélectionné."
+
+msgid "Preview CSV, map columns and skip duplicates"
+msgstr "Prévisualiser le CSV, associer les colonnes et ignorer les doublons"
+
+msgid "See what you can do with Free and Pro"
+msgstr "Comparez les possibilités de la version gratuite et Pro"
+
+msgid "Start again"
+msgstr "Recommencer"
+
+msgid "Update alt text, titles and descriptions on existing media"
+msgstr ""
+"Mettre à jour les textes alternatifs, titres et descriptions des médias "
+"existants"
+
+msgid ""
+"Upload your CSV below, review its preview, then start importing when you are"
+" ready."
+msgstr ""
+"Chargez votre CSV ci-dessous, vérifiez son aperçu, puis lancez l’importation"
+" lorsque vous êtes prêt."
+
+msgid "What you can do"
+msgstr "Ce que vous pouvez faire"
+
+msgid "Select CSV file"
+msgstr "Sélectionner un fichier CSV"
+
+msgid "Add files from a CSV or a list of direct URLs."
+msgstr "Ajoutez des fichiers depuis un CSV ou une liste d’URL directes."
+
+msgid "Learn how to use the tools with a practical guide and sample CSV."
+msgstr "Apprenez à utiliser les outils avec un guide pratique et un exemple de CSV."
+
+msgid ""
+"Choose how you will provide your media. Preview the selection before "
+"importing."
+msgstr ""
+"Choisissez comment fournir vos médias. Vérifiez la sélection avant "
+"l’importation."
+
+msgid "Discover how to use the tools with a practical guide."
+msgstr "Découvrez comment utiliser les outils avec un guide pratique."
+
+msgid "Choose whether this is the source or destination site."
+msgstr "Indiquez s’il s’agit du site source ou de destination."
+
+msgid "Upload a CSV with remote URLs"
+msgstr "Charger un CSV avec des URL distantes"
+
+msgid "Download files listed in your CSV from another website."
+msgstr "Téléchargez les fichiers répertoriés dans votre CSV depuis un autre site."
+
+msgid "Paste direct media URLs"
+msgstr "Coller les URL directes des médias"
+
+msgid "Enter one direct file URL per line. No CSV needed."
+msgstr "Saisissez une URL directe par ligne. Aucun CSV nécessaire."
+
+msgid "Upload a CSV for local files"
+msgstr "Charger un CSV pour les fichiers locaux"
+
+msgid ""
+"Start with small batches on shared hosting. Review the preview before "
+"importing and keep the browser tab open in Free."
+msgstr ""
+"Commencez par de petits lots sur un hébergement mutualisé. Vérifiez l’aperçu"
+" et gardez l’onglet ouvert avec la version gratuite."
+
+msgid ""
+"Choose a media type, narrow by format or date, and download a CSV of URLs "
+"and metadata."
+msgstr ""
+"Choisissez un type de média, filtrez par format ou date et téléchargez un "
+"CSV avec les URL et métadonnées."
+
+msgid ""
+"Upload a CSV, check its column mapping and preview, then import in batches. "
+"Free skips existing matches."
+msgstr ""
+"Chargez un CSV, vérifiez la correspondance des colonnes et l’aperçu, puis "
+"importez par lots. La version gratuite ignore les correspondances "
+"existantes."
+
+msgid ""
+"Export on the source site, install this plugin on the destination, and "
+"import the CSV while source URLs are reachable."
+msgstr ""
+"Exportez sur le site source, installez le plugin sur le site cible et "
+"importez le CSV tant que les URL source sont accessibles."
+
+msgid "Read the product documentation before making changes."
+msgstr "Consultez la documentation du produit avant toute modification."
+
+msgid "Import from direct URLs"
+msgstr "Importer depuis des URL directes"
+
+msgid "Paste direct media URLs below and review the preview before importing."
+msgstr "Collez les URL directes ci-dessous et vérifiez l’aperçu avant l’importation."
+
+msgid "Direct media URLs (one per line)"
+msgstr "URL directes des médias (une par ligne)"
+
+msgid ""
+"Use direct HTTP or HTTPS file addresses, not web pages. Up to 500 URLs per "
+"list."
+msgstr ""
+"Utilisez des adresses HTTP ou HTTPS directes vers les fichiers, pas des "
+"pages web. Jusqu’à 500 URL par liste."
+
+msgid "Enter 1 to 500 valid HTTP or HTTPS URLs, one per line, without credentials."
+msgstr ""
+"Saisissez de 1 à 500 URL HTTP ou HTTPS valides, une par ligne, sans "
+"identifiants."
+
+msgid "This browser cannot prepare a URL list. Go back and choose CSV import."
+msgstr ""
+"Ce navigateur ne peut pas préparer une liste d’URL. Revenez en arrière et "
+"choisissez l’importation CSV."
+
+msgid "Validate URLs and preview"
+msgstr "Valider les URL et prévisualiser"
+
+#: admin/class-setup.php
+msgid "Open the user guide without continuing setup."
+msgstr "Ouvrez le guide d’utilisation sans poursuivre la configuration."
+
+#: admin/class-setup.php:274
+msgid "Your guide to the media library"
+msgstr "Votre guide de la médiathèque"
+
+#: admin/class-setup.php:274
+msgid ""
+"Learn how to export, import and move media between WordPress sites, with "
+"practical examples and answers to common problems."
+msgstr ""
+"Apprenez à exporter, importer et transférer des médias entre sites "
+"WordPress, avec des exemples pratiques et des solutions aux problèmes "
+"courants."
+
+#: admin/class-setup.php:274
+msgid "On this page"
+msgstr "Sur cette page"
+
+#: admin/class-setup.php:274
+msgid "Before you start"
+msgstr "Avant de commencer"
+
+#: admin/class-setup.php:274
+msgid ""
+"A CSV is a spreadsheet of media records, not a ZIP backup. It contains "
+"addresses and metadata. Remote import downloads the actual files; local "
+"import registers files already present in uploads."
+msgstr ""
+"Un CSV est un tableau de données multimédias, pas une sauvegarde ZIP. Il "
+"contient les adresses et les métadonnées. L’importation distante télécharge "
+"les fichiers ; l’importation locale enregistre ceux déjà présents dans "
+"uploads."
+
+#: admin/class-setup.php:274
+msgid ""
+"Make a backup before a large import. Check that the destination has enough "
+"storage and that you have permission to use the source files."
+msgstr ""
+"Effectuez une sauvegarde avant une importation importante. Vérifiez l’espace"
+" disponible sur le site de destination et vos droits d’utilisation des "
+"fichiers sources."
+
+#: admin/class-setup.php:274
+msgid ""
+"Open Export/Import Media and choose the export section. Select the media "
+"category and, where available, the formats detected in your library. Leave "
+"the format selection empty to include the entire selected category."
+msgstr ""
+"Ouvrez Export/Import Media et la section d’exportation. Choisissez la "
+"catégorie et, si disponibles, les formats détectés dans votre médiathèque. "
+"Ne cochez aucun format pour inclure toute la catégorie choisie."
+
+#: admin/class-setup.php:274
+msgid ""
+"Optionally narrow the results by upload date or attachment context. Product "
+"attachment filters are available when WooCommerce is active. Download the "
+"CSV and keep it for the destination site or your own audit."
+msgstr ""
+"Affinez éventuellement les résultats par date de téléversement ou "
+"rattachement. Les filtres produits sont disponibles lorsque WooCommerce est "
+"actif. Téléchargez le CSV pour le site de destination ou votre audit."
+
+#: admin/class-setup.php:274
+msgid ""
+"Example: choose Images, select PNG and WebP if present, and download only "
+"those records. The CSV does not contain the image binaries."
+msgstr ""
+"Exemple : choisissez Images, cochez PNG et WebP s’ils existent, puis "
+"téléchargez uniquement ces données. Le CSV ne contient pas les fichiers "
+"image."
+
+#: admin/class-setup.php:274
+msgid "Choose the right import method"
+msgstr "Choisir la bonne méthode d’importation"
+
+#: admin/class-setup.php:274
+msgid ""
+"For a CSV exported from another website, choose remote CSV import. Upload "
+"the file, map its URL column to Absolute URL and review the preview before "
+"starting. The source files must be accessible from the destination server."
+msgstr ""
+"Pour un CSV exporté d’un autre site, choisissez l’importation CSV distante. "
+"Chargez-le, associez la colonne URL à Absolute URL et vérifiez l’aperçu. Les"
+" fichiers sources doivent être accessibles au serveur de destination."
+
+#: admin/class-setup.php:274
+msgid ""
+"For a list of file addresses without a spreadsheet, select direct URLs and "
+"paste one HTTP or HTTPS file address per line (up to 500). Validate the list"
+" and review the generated preview. Use file URLs, not gallery pages."
+msgstr ""
+"Si vous avez des adresses sans tableau, choisissez les URL directes et "
+"collez une adresse HTTP ou HTTPS de fichier par ligne (500 maximum). Validez"
+" la liste et vérifiez l’aperçu. Utilisez des URL de fichiers, pas des pages "
+"de galerie."
+
+#: admin/class-setup.php:274
+msgid ""
+"For files already copied to the destination uploads directory, enable Local "
+"Import Mode and map Relative Path. For example, a path of /2026/12/photo.png"
+" refers to that file inside uploads. No remote download is attempted."
+msgstr ""
+"Si les fichiers sont déjà copiés dans uploads sur le site de destination, "
+"activez le mode local et associez Relative Path. Par exemple, "
+"/2026/12/photo.png désigne ce fichier dans uploads. Aucun téléchargement "
+"distant n’est tenté."
+
+#: admin/class-setup.php:274
+msgid "Prepare and map your CSV"
+msgstr "Préparer et associer votre CSV"
+
+#: admin/class-setup.php:274
+msgid ""
+"Keep the header row. Map unfamiliar column names to the corresponding fields"
+" in the preview. The following are examples; not every optional field is "
+"required."
+msgstr ""
+"Conservez la ligne d’en-tête. Associez les noms de colonnes inconnus aux "
+"champs correspondants dans l’aperçu. Voici des exemples ; tous les champs "
+"facultatifs ne sont pas requis."
+
+#: admin/class-setup.php:274
+msgid "CSV column"
+msgstr "Colonne CSV"
+
+#: admin/class-setup.php:274
+msgid "Example value"
+msgstr "Exemple de valeur"
+
+#: admin/class-setup.php:274
+msgid "Purpose"
+msgstr "Utilité"
+
+#: admin/class-setup.php:274
+msgid "Source file address for remote import."
+msgstr "Adresse du fichier source pour l’importation distante."
+
+#: admin/class-setup.php:274
+msgid "Path within uploads for local import or folder preservation."
+msgstr ""
+"Chemin dans uploads pour l’importation locale ou la conservation des "
+"dossiers."
+
+#: admin/class-setup.php:274
+msgid "Attachment title and descriptive alternative text."
+msgstr "Titre du média et texte alternatif descriptif."
+
+#: admin/class-setup.php:274
+msgid "Optional caption and longer description."
+msgstr "Légende et description longue facultatives."
+
+#: admin/class-setup.php:274
+msgid "Import safely"
+msgstr "Importer en toute sécurité"
+
+#: admin/class-setup.php:274
+msgid ""
+"Review the preview and sample-based checks. Choose a small batch (10 rows is"
+" a conservative starting point on shared hosting). Start the import and keep"
+" the browser tab open in Free until processing finishes."
+msgstr ""
+"Vérifiez l’aperçu et les contrôles sur échantillon. Choisissez un petit lot "
+"(10 lignes est un début prudent en hébergement mutualisé). Lancez "
+"l’importation et gardez l’onglet ouvert avec la version gratuite jusqu’à la "
+"fin."
+
+#: admin/class-setup.php:274
+msgid ""
+"Keep folder paths if needed, skip thumbnail generation only if you plan to "
+"regenerate thumbnails later, and leave SVG import disabled unless you need "
+"it. Enabled SVGs must pass sanitization."
+msgstr ""
+"Conservez les chemins si nécessaire, ignorez les miniatures uniquement si "
+"vous prévoyez de les régénérer, et laissez le SVG désactivé sauf besoin. Les"
+" SVG activés doivent être assainis."
+
+#: admin/class-setup.php:274
+msgid ""
+"Check imported, skipped and failed rows in the final summary and download "
+"the import log. Free skips detected duplicates; it does not update existing "
+"attachments or provide rollback."
+msgstr ""
+"Vérifiez les lignes importées, ignorées et en échec dans le résumé final et "
+"téléchargez le journal. La version gratuite ignore les doublons détectés ; "
+"il ne met pas à jour les médias existants et ne permet pas l’annulation."
+
+#: admin/class-setup.php:274
+msgid ""
+"On the source site, export the media you need. On the destination, install "
+"the plugin and import that CSV in remote mode while the source URLs remain "
+"reachable, or copy the files first and use local mode."
+msgstr ""
+"Sur le site source, exportez les médias nécessaires. Sur le site de "
+"destination, installez l’extension et importez ce CSV en mode distant tant "
+"que les URL sources sont accessibles, ou copiez les fichiers et utilisez le "
+"mode local."
+
+#: admin/class-setup.php:274
+msgid ""
+"Verify the new attachments and metadata before taking the old site offline. "
+"Media import is not a full website migration: it does not migrate posts, "
+"recreate galleries or assign imported images to WooCommerce products."
+msgstr ""
+"Vérifiez les nouveaux médias et leurs métadonnées avant de mettre l’ancien "
+"site hors ligne. L’importation de médias ne migre pas tout le site : elle ne"
+" transfère pas les articles, ne recrée pas les galeries et n’associe pas les"
+" images aux produits WooCommerce."
+
+#: admin/class-setup.php:274
+msgid "Troubleshooting"
+msgstr "Dépannage"
+
+#: admin/class-setup.php:274
+msgid "No files in the export?"
+msgstr "Aucun fichier dans l’export ?"
+
+#: admin/class-setup.php:274
+msgid ""
+"Check the selected category, formats, dates and attachment context. Try "
+"removing filters to confirm that the library contains matching records."
+msgstr ""
+"Vérifiez la catégorie, les formats, les dates et le rattachement. Retirez "
+"les filtres pour confirmer la présence de médias correspondants."
+
+#: admin/class-setup.php:274
+msgid "Remote files fail to download?"
+msgstr "Échec du téléchargement distant ?"
+
+#: admin/class-setup.php:274
+msgid ""
+"Verify the direct URL, access permissions and source availability. Check the"
+" import log for HTTP errors, unsupported file types or server limits. Do not"
+" bypass access restrictions."
+msgstr ""
+"Vérifiez l’URL directe, les autorisations et la disponibilité de la source. "
+"Consultez le journal pour les erreurs HTTP, formats non pris en charge ou "
+"limites serveur. Ne contournez pas les restrictions d’accès."
+
+#: admin/class-setup.php:274
+msgid "Import stops or runs slowly?"
+msgstr "Importation lente ou interrompue ?"
+
+#: admin/class-setup.php:274
+msgid ""
+"Reduce the batch size, check storage and PHP limits, and inspect the log "
+"before retrying. Confirm the imported attachments before restarting a large "
+"job."
+msgstr ""
+"Réduisez la taille du lot, vérifiez le stockage et les limites PHP, puis "
+"consultez le journal avant de réessayer. Contrôlez les médias importés avant"
+" de relancer une tâche importante."
+
+#: admin/class-setup.php:274
+msgid "Why were rows skipped?"
+msgstr "Pourquoi certaines lignes ont-elles été ignorées ?"
+
+#: admin/class-setup.php:274
+msgid ""
+"Free skips detected matches to prevent duplicates. Review the summary and "
+"log to distinguish skipped duplicates from errors. Updating existing records"
+" is a Pro workflow."
+msgstr ""
+"La version gratuite ignore les correspondances détectées pour éviter les "
+"doublons. Consultez le résumé et le journal pour distinguer les doublons des"
+" erreurs. La mise à jour des médias existants est une fonction Pro."
+
+#: admin/class-setup.php:274
+msgid "Back to setup wizard"
+msgstr "Retour à l’assistant de configuration"
+
+#: admin/class-admin.php
+msgid "CSV validation timed out. Try a smaller file or try again later."
+msgstr ""
+"La validation du CSV a dépassé le délai autorisé. Essayez un fichier plus "
+"petit ou réessayez plus tard."
+
+#: admin/class-admin.php
+msgid ""
+"No response was received from the server. Check your connection and try "
+"again."
+msgstr "Aucune réponse du serveur. Vérifiez votre connexion et réessayez."
+
+#: admin/class-admin.php
+msgid ""
+"The server denied the validation request. Refresh this page, check your "
+"session and permissions, and try again."
+msgstr ""
+"Le serveur a refusé la demande de validation. Actualisez la page, vérifiez "
+"votre session et vos autorisations, puis réessayez."
+
+#: admin/class-admin.php
+msgid ""
+"The server rejected the upload because it is too large. Check the upload "
+"limit or split the CSV."
+msgstr ""
+"Le serveur a refusé le fichier trop volumineux. Vérifiez la limite de "
+"téléversement ou divisez le CSV."
+
+#: admin/class-admin.php
+msgid "The server is limiting requests. Wait a moment and retry validation."
+msgstr ""
+"Le serveur limite les requêtes. Patientez un instant, puis relancez la "
+"validation."
+
+#: admin/class-admin.php
+msgid ""
+"The server could not complete CSV validation. Retry and check the hosting "
+"error logs if the problem persists."
+msgstr ""
+"Le serveur n’a pas pu terminer la validation du CSV. Réessayez et consultez "
+"les journaux d’erreurs de l’hébergeur si le problème persiste."
+
+#: admin/class-admin.php
+msgid ""
+"The server returned an unexpected response instead of CSV validation "
+"results. Refresh the page and try again."
+msgstr ""
+"Le serveur a renvoyé une réponse inattendue au lieu du résultat de "
+"validation. Actualisez la page et réessayez."
+
+#: admin/class-admin.php
+msgid ""
+"The server rejected the validation request without providing details. Check "
+"the CSV and upload limits, then retry."
+msgstr ""
+"Le serveur a refusé la validation sans préciser la raison. Vérifiez le CSV "
+"et les limites de téléversement, puis réessayez."
+
+#: admin/class-setup.php
+msgid "Free"
+msgstr "Gratuit"
+
