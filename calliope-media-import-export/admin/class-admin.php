@@ -546,6 +546,13 @@ class EIM_Admin {
             'skipped_upgrade_plural'      => esc_html__( '%d existing media items were skipped by Free.', 'calliope-media-import-export' ),
             'skipped_upgrade_description' => esc_html__( 'Need to update those items instead? Pro can update selected metadata or replace existing files while keeping the attachment record intact.', 'calliope-media-import-export' ),
             'skipped_upgrade_cta'         => esc_html__( 'See how Pro handles existing media', 'calliope-media-import-export' ),
+            'summary_updated'             => esc_html__( 'Updated', 'calliope-media-import-export' ),
+            'log_status_updated'          => esc_html_x( 'Updated', 'log status', 'calliope-media-import-export' ),
+            'outcome_completed'           => esc_html__( 'Import completed.', 'calliope-media-import-export' ),
+            /* translators: %%d: number of rows. */
+            'outcome_cancelled'           => esc_html__( 'Import cancelled. Pending rows: %d.', 'calliope-media-import-export' ),
+            /* translators: %%d: number of rows. */
+            'outcome_interrupted'         => esc_html__( 'Import interrupted. Unconfirmed rows: %d.', 'calliope-media-import-export' ),
         ];
     }
 
@@ -640,6 +647,11 @@ class EIM_Admin {
             'skipped_upgrade_plural'      => '%d existing media items were skipped by Free.',
             'skipped_upgrade_description' => 'Need to update those items instead? Pro can update selected metadata or replace existing files while keeping the attachment record intact.',
             'skipped_upgrade_cta'         => 'See how Pro handles existing media',
+            'summary_updated'             => 'Updated',
+            'log_status_updated'          => 'Updated',
+            'outcome_completed'           => 'Import completed.',
+            'outcome_cancelled'           => 'Import cancelled. Pending rows: %d.',
+            'outcome_interrupted'         => 'Import interrupted. Unconfirmed rows: %d.',
         ];
     }
 

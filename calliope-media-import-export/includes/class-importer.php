@@ -2382,6 +2382,9 @@ class EIM_Importer {
         return [
             'processed'   => 0,
             'imported'    => 0,
+            'imported_new' => 0,
+            'updated_actual' => 0,
+            'would_update' => 0,
             'skipped'     => 0,
             'errors'      => 0,
             'processable' => 0,
@@ -2405,8 +2408,17 @@ class EIM_Importer {
 
         $status = isset( $result['status'] ) ? strtoupper( (string) $result['status'] ) : '';
         $reason = isset( $result['context']['reason'] ) ? (string) $result['context']['reason'] : '';
+        // Updates of existing attachments keep the IMPORTED item status (public contract
+        // used by filters and add-ons) but are counted apart from new imports.
+        $is_update = in_array( $reason, [ 'updated_metadata_only', 'updated_selected_fields_only', 'replaced_existing_file' ], true );
+
         if ( 'IMPORTED' === $status ) {
-            $summary['imported']++;
+            $summary['imported']++; // Legacy total of successful IMPORTED results.
+            if ( $is_update ) {
+                $summary['updated_actual']++;
+            } else {
+                $summary['imported_new']++;
+            }
         } elseif ( 'SKIPPED' === $status ) {
             $summary['skipped']++;
         } elseif ( 'ERROR' === $status ) {
@@ -2420,7 +2432,10 @@ class EIM_Importer {
         }
 
         if ( in_array( $reason, [ 'dry_run_update_metadata', 'updated_metadata_only', 'dry_run_update_selected_fields', 'updated_selected_fields_only', 'dry_run_replace_file', 'replaced_existing_file' ], true ) ) {
-            $summary['updated']++;
+            $summary['updated']++; // Legacy includes previews.
+            if ( 0 === strpos( $reason, 'dry_run_' ) ) {
+                $summary['would_update']++;
+            }
         }
 
         $context = isset( $result['context'] ) && is_array( $result['context'] ) ? $result['context'] : [];

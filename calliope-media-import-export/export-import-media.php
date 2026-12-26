@@ -2,7 +2,7 @@
 /*
 Plugin Name: Export/Import Media - CSV Media Library Import & Export
 Description: CSV export/import for your media library with preview, batch processing, duplicate prevention, and core metadata columns.
-Version: 2.0.0
+Version: 2.0.1
 Requires at least: 5.6
 Requires PHP: 7.4
 Author: CalliopeWP
@@ -28,7 +28,7 @@ if ( ! defined( 'EIM_FILE' ) ) {
 }
 
 if ( ! defined( 'EIM_VERSION' ) ) {
-    define( 'EIM_VERSION', '2.0.0' );
+    define( 'EIM_VERSION', '2.0.1' );
 }
 
 if ( ! defined( 'EIM_PUBLIC_SLUG' ) ) {

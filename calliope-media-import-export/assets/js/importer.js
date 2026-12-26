@@ -39,6 +39,8 @@ jQuery(document).ready(function($) {
     let lockRetryCount = 0;
     let runtimeBatchSize = 0;
     let importSummary = createEmptySummary();
+    let importOutcome = null;
+    let batchUnconfirmed = false;
     let progressPollTimer = null;
     let progressPollInFlight = false;
     let progressCursor = 0;
@@ -67,6 +69,10 @@ jQuery(document).ready(function($) {
         return {
             processed: 0,
             imported: 0,
+            imported_new: 0,
+            updated: 0,
+            updated_actual: 0,
+            would_update: 0,
             skipped: 0,
             errors: 0
         };
@@ -367,6 +373,7 @@ jQuery(document).ready(function($) {
 
     function resetImportSummaryUI() {
         importSummary = createEmptySummary();
+        importOutcome = null;
         resultSummaryContainer.hide().empty();
     }
 
@@ -442,6 +449,8 @@ jQuery(document).ready(function($) {
                 return t('log_status_skipped');
             case 'IMPORTED':
                 return t('log_status_imported');
+            case 'UPDATED':
+                return t('log_status_updated');
             case 'ERROR':
                 return t('log_status_error');
             case 'WARN':
@@ -466,6 +475,7 @@ jQuery(document).ready(function($) {
                 statusClass += ' eim-log-status-skipped';
                 break;
             case 'IMPORTED':
+            case 'UPDATED':
                 statusClass += ' eim-log-status-imported';
                 break;
             case 'ERROR':
@@ -531,7 +541,11 @@ jQuery(document).ready(function($) {
             displayedResultKeys[key] = true;
         }
 
-        logMessage(result.file || '', result.status || 'INFO', result.message || '');
+        const reason = String((result.context && result.context.reason) || '');
+        const isUpdate = result.status === 'IMPORTED' &&
+            ['updated_metadata_only', 'updated_selected_fields_only', 'replaced_existing_file'].indexOf(reason) !== -1;
+
+        logMessage(result.file || '', isUpdate ? 'UPDATED' : (result.status || 'INFO'), result.message || '');
         return true;
     }
 
@@ -651,7 +665,7 @@ jQuery(document).ready(function($) {
     }
 
     function renderImportSummary() {
-        if (!resultSummaryContainer.length || importSummary.processed <= 0) {
+        if (!resultSummaryContainer.length || (importSummary.processed <= 0 && !importOutcome)) {
             resultSummaryContainer.hide().empty();
             return;
         }
@@ -659,9 +673,14 @@ jQuery(document).ready(function($) {
         const wrapper = $('<div>').addClass('eim-import-summary');
         wrapper.append($('<h4>').text(t('summary_title')));
 
+        if (importOutcome) {
+            wrapper.append($('<p>').addClass('eim-summary-outcome').text(getOutcomeMessage(importOutcome)));
+        }
+
         const chips = $('<div>').addClass('eim-summary-chips');
         chips.append(createSummaryChip(t('summary_processed'), importSummary.processed, 'processed'));
-        chips.append(createSummaryChip(t('summary_imported'), importSummary.imported, 'imported'));
+        chips.append(createSummaryChip(t('summary_imported'), importSummary.imported_new, 'imported'));
+        chips.append(createSummaryChip(t('summary_updated'), getDisplayedUpdates(importSummary), 'updated'));
         chips.append(createSummaryChip(t('summary_skipped'), importSummary.skipped, 'skipped'));
         chips.append(createSummaryChip(t('summary_errors'), importSummary.errors, 'errors'));
 
@@ -856,10 +875,24 @@ jQuery(document).ready(function($) {
         previewPanel.show();
     }
 
+    // A dry run writes nothing, so it must not report attachments as updated.
+    function getDisplayedUpdates(summary) {
+        if (activeImportOptions && activeImportOptions.dry_run) {
+            return 0;
+        }
+
+        return parseInt(summary.updated_actual || 0, 10) || 0;
+    }
+
+    function getOutcomeMessage(outcome) {
+        return t(`outcome_${outcome.state}`).replace('%d', String(outcome.pendingRows));
+    }
+
     function formatSummaryLine(summary) {
         const parts = [
             `${t('summary_processed')}: ${summary.processed || 0}`,
-            `${t('summary_imported')}: ${summary.imported || 0}`,
+            `${t('summary_imported')}: ${summary.imported_new || 0}`,
+            `${t('summary_updated')}: ${getDisplayedUpdates(summary)}`,
             `${t('summary_skipped')}: ${summary.skipped || 0}`,
             `${t('summary_errors')}: ${summary.errors || 0}`
         ];
@@ -870,6 +903,10 @@ jQuery(document).ready(function($) {
     function mergeSummary(target, source) {
         target.processed += parseInt(source.processed || 0, 10);
         target.imported += parseInt(source.imported || 0, 10);
+        target.imported_new += parseInt(source.imported_new || 0, 10);
+        target.updated += parseInt(source.updated || 0, 10);
+        target.updated_actual += parseInt(source.updated_actual || 0, 10);
+        target.would_update += parseInt(source.would_update || 0, 10);
         target.skipped += parseInt(source.skipped || 0, 10);
         target.errors += parseInt(source.errors || 0, 10);
         return target;
@@ -1043,6 +1080,8 @@ jQuery(document).ready(function($) {
         lockRetryCount = 0;
         runtimeBatchSize = getSelectedBatchSize();
         importSummary = createEmptySummary();
+        importOutcome = null;
+        batchUnconfirmed = false;
         resetProgressTracking();
 
         showProgressUI();
@@ -1086,7 +1125,7 @@ jQuery(document).ready(function($) {
 
     function processBatch() {
         if (isImportStopped || currentRow >= totalRows) {
-            finishImport(false);
+            finishImport(batchUnconfirmed);
             return;
         }
 
@@ -1124,6 +1163,7 @@ jQuery(document).ready(function($) {
         })
             .done(function(response) {
                 if (!(response && response.success && response.data)) {
+                    batchUnconfirmed = true;
                     logMessage(
                         t('batch_failed'),
                         'ERROR',
@@ -1135,6 +1175,7 @@ jQuery(document).ready(function($) {
 
                 batchRetryCount = 0;
                 lockRetryCount = 0;
+                batchUnconfirmed = false;
                 processResultsSequentially(
                     response.data.results || [],
                     response.data.summary || createEmptySummary(),
@@ -1142,6 +1183,11 @@ jQuery(document).ready(function($) {
                 );
             })
             .fail(function(xhr, status, error) {
+                batchUnconfirmed = true;
+                if (isImportStopped) {
+                    finishImport(true);
+                    return;
+                }
                 const fallback = error || status || t('server_error');
                 const ajaxError = extractAjaxError(xhr || null, fallback);
 
@@ -1220,6 +1266,8 @@ jQuery(document).ready(function($) {
                 }
 
                 if (batchMeta.is_finished || currentRow >= totalRows) {
+                    // The server has no more rows, even if Stop was pressed during this batch.
+                    currentRow = totalRows;
                     const completionHasErrors = parseInt(importSummary.errors || 0, 10) > 0;
                     const completionMessage = completionHasErrors
                         ? `${String(t('process_complete') || '').replace(/\.$/, '')} — ${t('summary_errors')}: ${importSummary.errors}`
@@ -1227,7 +1275,6 @@ jQuery(document).ready(function($) {
                     logMessage(completionMessage, completionHasErrors ? 'WARN' : 'FIN');
                     finishImport(false);
                 } else if (isImportStopped) {
-                    logMessage(t('process_stopped'), 'FIN');
                     finishImport(false);
                 } else {
                     const conversionFormat = String(batchMeta.convert_images_format || $('#eim_pro_convert_images_format').val() || 'keep');
@@ -1270,23 +1317,36 @@ jQuery(document).ready(function($) {
         stopButton.hide().prop('disabled', false);
         downloadLogBtn.show();
 
+        const pendingRows = Math.max(0, totalRows - currentRow);
+        const isCancelled = !isError && isImportStopped && pendingRows > 0;
+        importOutcome = {
+            state: isError ? 'interrupted' : (isCancelled ? 'cancelled' : 'completed'),
+            pendingRows: pendingRows
+        };
+
         if (isError) {
             setProgressState('error');
-        } else if (!isImportStopped && totalRows > 0) {
+        } else if (isCancelled) {
+            setProgressState('info');
+            logMessage(getOutcomeMessage(importOutcome), 'WARN');
+        } else if (totalRows > 0) {
             setProgressState('finished');
             updateProgress(100);
         }
 
         if (importSummary.processed > 0) {
             logMessage(t('summary_title'), 'FIN', formatSummaryLine(importSummary));
-            renderImportSummary();
         }
+        renderImportSummary();
 
         $(document).trigger(isError ? 'eim:importFailed' : 'eim:importFinished', [{
             file: currentFile,
             totalRows: totalRows,
             summary: $.extend({}, importSummary),
-            stopped: !!isImportStopped
+            stopped: isCancelled,
+            outcome: importOutcome.state,
+            pendingRows: isError ? 0 : pendingRows,
+            unconfirmedRows: isError ? pendingRows : 0
         }]);
 
         currentFile = '';

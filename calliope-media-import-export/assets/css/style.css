@@ -660,7 +660,8 @@ input[type="date"] {
     font-size: 18px;
 }
 
-.eim-summary-chip-processed {
+.eim-summary-chip-processed,
+.eim-summary-chip-updated {
     background: #eef6ff;
     border-color: #cbe3ff;
     color: #175ea8;

@@ -2831,3 +2831,23 @@ msgstr ""
 msgid "Free"
 msgstr "Gratuito"
 
+#: admin/class-admin.php
+msgid "Updated"
+msgstr "Aggiornati"
+
+#: admin/class-admin.php
+msgctxt "log status"
+msgid "Updated"
+msgstr "Aggiornato"
+
+#. translators: %d: number of rows.
+#: admin/class-admin.php
+#, php-format
+msgid "Import cancelled. Pending rows: %d."
+msgstr "Importazione annullata. Righe in sospeso: %d."
+
+#. translators: %d: number of rows.
+#: admin/class-admin.php
+#, php-format
+msgid "Import interrupted. Unconfirmed rows: %d."
+msgstr "Importazione interrotta. Righe non confermate: %d."

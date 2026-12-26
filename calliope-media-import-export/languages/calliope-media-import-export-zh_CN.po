@@ -2537,3 +2537,23 @@ msgstr "服务器拒绝验证且未提供详细原因。请检查 CSV 和上传�
 msgid "Free"
 msgstr "免费版"
 
+#: admin/class-admin.php
+msgid "Updated"
+msgstr "已更新"
+
+#: admin/class-admin.php
+msgctxt "log status"
+msgid "Updated"
+msgstr "已更新"
+
+#. translators: %d: number of rows.
+#: admin/class-admin.php
+#, php-format
+msgid "Import cancelled. Pending rows: %d."
+msgstr "导入已取消。待处理行数：%d。"
+
+#. translators: %d: number of rows.
+#: admin/class-admin.php
+#, php-format
+msgid "Import interrupted. Unconfirmed rows: %d."
+msgstr "导入已中断。未确认行数：%d。"
