@@ -7,6 +7,8 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
+require_once dirname( __DIR__ ) . '/includes/cross-promotion.php';
+
 class EIM_Admin {
 
     const LOCKED_PRO_EXPORT_PROFILES_PAGE = 'eim-pro-locked-export-profiles';
@@ -1058,6 +1060,8 @@ class EIM_Admin {
                 <a href="<?php echo esc_url( $this->get_pro_tracking_url( $context['pro_url'], 'pro_showcase' ) ); ?>" target="_blank" rel="noopener noreferrer" class="button"><?php esc_html_e( 'See everything included in Pro', 'calliope-media-import-export' ); ?></a>
             </div>
 
+            <p><?php eim_cross_link(); ?></p>
+
             <div class="eim-pro-teaser-grid">
                 <?php foreach ( $features as $feature ) : ?>
                     <div class="eim-pro-teaser-card">
@@ -1118,6 +1122,7 @@ class EIM_Admin {
             <div class="eim-warning-message" hidden><?php esc_html_e( 'Keep this tab open while the current import is running.', 'calliope-media-import-export' ); ?></div>
 
             <div id="eim-import-result-summary" aria-live="polite"></div>
+            <?php eim_cross_card( true ); ?>
 
             <div id="eimp-log" role="log"></div>
 

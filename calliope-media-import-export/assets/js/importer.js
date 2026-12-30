@@ -20,6 +20,13 @@ jQuery(document).ready(function($) {
     const applyMappingButton = $('#eim-apply-mapping');
     const cancelMappingButton = $('#eim-cancel-mapping');
     const changeMappingButton = $('#eim-change-mapping');
+    $(document).on('eim:importFinished', function(event, result) {
+        const card = $('.eim-cross-card');
+        const summary = result && result.summary || {};
+        const show = result && result.outcome === 'completed' &&
+            (Number(summary.imported_new || 0) + Number(summary.updated_actual || 0) > 0);
+        card.prop('hidden', !show).css('display', show ? 'flex' : 'none');
+    });
     const resultSummaryContainer = $('#eim-import-result-summary');
 
     const ajaxUrl = (window.eim_ajax && eim_ajax.ajax_url) ? eim_ajax.ajax_url : (typeof ajaxurl !== 'undefined' ? ajaxurl : '');
